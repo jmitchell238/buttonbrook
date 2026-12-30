@@ -31,6 +31,18 @@ Good code to reuse, read-only: `../antling-hollow` (hub link, retry, styles in t
 
 ## Engine additions asked for by content (29 December 2026)
 
+- **Effects stop by themselves** (29 December 2026). Steam: only from something cooking, or food or a drink just off the
+  heat or hot, for 6 s; never dolls, toys, cloth, cookies or furniture. Drips 2 s, only after real water; never food in a
+  hand. `emits` passes on only while on and shows no particles; furniture reaches only what is in or on it, and a thing that can be picked up also what it touches. Qualities wear off in
+  15 s unless the step says `stays: true`; `wet` and `warm` are cleared on load. A source puts what it gives in clear
+  view. A tap on food in a doll's hand, or on the doll, is a bite.
+- **Stepping pictures:** `cycle: ['base', 'a', ...]` shows the next art state on each tap.
+- **Rugs:** `flat: true` is drawn under everything that stands on the floor.
+- **Wall boards:** a scene's `board: [[x1, y1, x2, y2]]` keeps `wall` and `hanging` things where they are let go there.
+- **Screen art sheets:** a `content/ui` entry with `sheet: 'start'` or `'store'` is packed apart and held only on that
+  screen.
+- **Opening view:** a place first opens with its first doll a third in from the left, then keeps the view you left until
+  the town is closed.
 - **Dressing up:** `dress: {kind, piece, color?}` on an item (`kind` is outfit, shoes, hat or extra). Dropped anywhere
   on a doll the piece goes on. What comes off appears beside them as the item with that `dress`, if one is loaded;
   otherwise it is just off, and still at the sewing table. `color` is an outfit color number and recolors outfits only

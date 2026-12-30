@@ -33,6 +33,13 @@ export function artState(def: ItemDef, inst: Inst): string {
 /** Where a scene's nth doll starts when the scene file does not say. tools/contact.mjs uses the same. */
 export const dollStart = (n: number, width: number): Pt => ({ x: Math.min(width - 100, 420 + n * 260), y: 1050 + (n % 2) * 60 });
 
+/** Where a place first opens: its first doll a third in from the left, never past either end. */
+export function openingScroll(dolls: number[], viewW: number, width: number): number {
+  const spare = width - viewW;
+  if (spare <= 0) return spare / 2;
+  return Math.max(0, Math.min(spare, dolls.length ? Math.min(...dolls) - viewW / 3 : spare / 2));
+}
+
 /** Furniture this wide with seats or room inside catches whatever is dropped anywhere on its picture. */
 export const BIG_CATCH = 250;
 

@@ -12,7 +12,7 @@ function room(f) {
     for (let x = 0, c = 0; x < W; x += 110, c++) s += f.flat(f.d.rect(x, y, 110, h), (r + c) % 2 ? '#a9c9cd' : '#f0e6d2');
     y += h;
   }
-  const lamp = x => f.flat(f.d.rect(x - 8, 196, 16, 44, 6), '#d99c3c') + f.path(`M${x - 46} 254q4-56 46-56t46 56z`, '#fbe0a0', 1.5);
+  const lamp = x => f.line(`M${x} 0v200`, '#d99c3c', 4) + f.flat(f.d.rect(x - 8, 196, 16, 44, 6), '#d99c3c') + f.path(`M${x - 46} 254q4-56 46-56t46 56z`, '#fbe0a0', 1.5);
   return s + lamp(660) + f.line('M1960 0v150', '#d99c3c', 4) + f.path('M1900 204q6-60 60-60t60 60z', '#fbe0a0', 1.5);
 }
 

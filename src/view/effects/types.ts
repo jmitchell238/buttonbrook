@@ -1,5 +1,5 @@
 /** A burst of little felt bits. One file per effect; a new file is picked up by itself. */
-export type Shape = 'dot' | 'ring' | 'heart' | 'note' | 'star' | 'flake' | 'drop' | 'rect';
+export type Shape = 'dot' | 'ring' | 'heart' | 'note' | 'star' | 'flake' | 'drop' | 'rect' | 'puff';
 
 export interface Particle {
   x: number;

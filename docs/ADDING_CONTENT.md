@@ -27,6 +27,9 @@ Behaviour that items and rules can ask for (full list in `content/lib/vocab.mjs`
 | want | write |
 |---|---|
 | clothes that go straight on a doll | `parts.dress: { kind: 'outfit', piece: '<piece id>', color: 2 }` |
+| tap to flip through pictures | `parts.cycle: ['base', 'two', 'three']` |
+| a rug | `parts.flat: true` |
+| stickers that stay on a wall | scene `board: [[x1, y1, x2, y2]]` |
 | balloons, swings, rockers | `parts.bob: true`, `parts.swing: true`, `parts.rock: true` |
 | a rule that depends on a picture state | `when.itemState: 'full'`, `when.onState: 'base'` |
 | everyone cheers | `{ react: 'wow', all: true }` |

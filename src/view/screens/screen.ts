@@ -65,6 +65,19 @@ export abstract class Screen extends Phaser.Scene {
     }
   }
 
+  /** A place's own picture, else the patch its set drew, else the signpost with the name under it. */
+  protected placePicture(scene: { id: string; name: string; sets: string[] }, px: number): HTMLElement[] {
+    const stand = (): HTMLElement[] => {
+      const s = h('span', { class: 'ph' });
+      s.innerHTML = svgIcon('home');
+      return [s, h('span', { class: 'patch-name' }, scene.name)];
+    };
+    const frame = [`ui/place_${scene.id}`, `patch/${scene.id}`, 'ui/place_new'].find((f) => this.app.art.box(f));
+    if (!frame) return stand();
+    const picture = this.app.art.picture(frame, px, frame.startsWith('patch/') ? scene.sets : ['ui'], () => picture.replaceWith(...stand()));
+    return frame === 'ui/place_new' ? [picture, h('span', { class: 'patch-name over' }, scene.name)] : [picture];
+  }
+
   /** Shown while something is fetched, with Try again if it fails. */
   protected async busy(work: () => Promise<void>): Promise<boolean> {
     const retry = h('button', { type: 'button', class: 'btn big', 'aria-label': 'Try again', 'data-id': 'retry' });

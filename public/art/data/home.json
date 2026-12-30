@@ -512,7 +512,7 @@
    ],
    "parts": {
     "tap": {
-     "sound": "boing"
+     "sound": "croak"
     },
     "bounce": true,
     "weight": "light"
@@ -535,6 +535,7 @@
     "soft"
    ],
    "parts": {
+    "flat": true,
     "tap": {
      "sound": "cloth"
     }
@@ -1314,7 +1315,7 @@
      "on": "open"
     },
     "tap": {
-     "sound": "lullaby",
+     "sound": "music_box",
      "effect": "notes"
     },
     "weight": "light"
@@ -1972,7 +1973,7 @@
     "cooking"
    ],
    "parts": {
-    "cook": "bake",
+    "cook": "toast",
     "container": {
      "slots": [
       [

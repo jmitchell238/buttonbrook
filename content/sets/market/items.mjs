@@ -144,7 +144,7 @@ export default [
   item('straw_hat', 'Straw hat', [160, 92], strawHat, ['clothing', 'wearable'], { wear: 'hat', weight: 'light' }),
 
   item('fox_puppet', 'Fox puppet', [98, 146], foxPuppet, ['toy', 'soft', 'fabric'], { wear: 'hand', weight: 'light', tap: { sound: 'giggle' } }),
-  item('frog_puppet', 'Frog puppet', [98, 130], frogPuppet, ['toy', 'soft', 'fabric'], { wear: 'hand', weight: 'light', tap: { sound: 'boing' } }),
+  item('frog_puppet', 'Frog puppet', [98, 130], frogPuppet, ['toy', 'soft', 'fabric'], { wear: 'hand', weight: 'light', tap: { sound: 'croak' } }),
   item('market_cat', 'Market cat', [150, 146], { base: cat(false), sleep: cat(true) }, ['animal', 'soft'], { tap: { sound: 'meow' } }),
   item('pigeon', 'Pigeon', [132, 94], pigeon, ['animal'], { tap: { sound: 'tweet' }, weight: 'light' }),
   item('busy_bee', 'Bee', [100, 90], bee, ['animal', 'toy'], { tap: { sound: 'whistle', effect: 'sparkle' }, weight: 'light' }, { pad: 20 }),

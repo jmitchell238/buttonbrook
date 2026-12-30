@@ -14,7 +14,7 @@ describe('parts', () => {
     const part = PARTS.find((p) => p.key === file.slice(0, -3))!;
     expect(part, 'a part is named after its file').toBeTruthy();
     // It does something when touched, or it moves (view/motions).
-    expect(part.tap ?? part.aim ?? part.tick ?? MOTIONS.find((m) => m.id === part.key)?.apply).toBeTypeOf('function');
+    if (!part.marker) expect(part.tap ?? part.aim ?? part.tick ?? MOTIONS.find((m) => m.id === part.key)?.apply).toBeTypeOf('function');
   });
 });
 

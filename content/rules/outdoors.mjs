@@ -18,7 +18,7 @@ export default [
   rule('od_chick_in', 'tap', { id: 'od_birdhouse_bird' }, null, [...to('od_birdhouse', 'item'), { sound: 'tweet' }, { effect: 'notes' }]),
   rule('od_hog_out', 'tap', { id: 'od_leaf_pile' }, null, [...to('od_leaf_pile_hog', 'item'), { sound: 'squeak' }, { effect: 'hearts' }, { react: 'giggle' }]),
   rule('od_hog_in', 'tap', { id: 'od_leaf_pile_hog' }, null, [...to('od_leaf_pile', 'item'), { sound: 'rustle' }]),
-  rule('od_owl_wakes', 'tap', { id: 'od_owl_tree' }, null, [...to('od_owl_tree_owl', 'item'), { sound: 'magic' }, { effect: 'sparkle' }, { react: 'wow' }]),
+  rule('od_owl_wakes', 'tap', { id: 'od_owl_tree' }, null, [...to('od_owl_tree_owl', 'item'), { sound: 'hoot' }, { effect: 'sparkle' }, { react: 'wow' }]),
   rule('od_owl_naps', 'tap', { id: 'od_owl_tree_owl' }, null, [...to('od_owl_tree', 'item'), { sound: 'yawn' }]),
 
   /* the pond */

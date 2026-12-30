@@ -2,7 +2,7 @@
 import Phaser from 'phaser';
 import { goHub } from '../../platform/hub';
 import { SLOTS, type Slot } from '../../platform/storage';
-import { ALWAYS_SETS } from '../art';
+import { ALWAYS_SETS, SCREEN_SETS } from '../art';
 import type { SlotState } from '../app';
 import { h, holdable, svgIcon } from '../dom';
 import { Fx } from '../fx';
@@ -65,7 +65,7 @@ export class StartScene extends Screen {
     this.root.append(corner, logo, this.play, this.places);
 
     void this.busy(async () => {
-      await this.app.art.useSets(ALWAYS_SETS.filter((s) => this.app.art.art.setData[s]));
+      await this.app.art.useSets([...ALWAYS_SETS.filter((s) => this.app.art.art.setData[s]), SCREEN_SETS[0]!]);
     }).then((ok) => {
       if (!ok) return;
       this.picture(logo);

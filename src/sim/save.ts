@@ -69,6 +69,12 @@ export function repair(world: World, content: Content): World {
   const box = (i: Inst): void => {
     i.at = { k: 'box' };
   };
+  // Nothing starts off dripping or steaming: an older game may have left these behind.
+  for (const i of all) {
+    if (!i.q) continue;
+    for (const name of ['wet', 'warm']) if (!i.kept?.includes(name)) delete i.q[name];
+    if (!Object.keys(i.q).length) delete i.q;
+  }
   for (const i of all) {
     // An id that was retired becomes the thing that replaced it.
     for (const key of ['def', 'was'] as const) {

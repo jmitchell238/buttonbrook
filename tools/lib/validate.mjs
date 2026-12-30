@@ -66,6 +66,7 @@ export function validate(c, rig, faces) {
     if (p.cook !== undefined) oneOf(p.cook, cooking, 'parts.cook');
     if (p.emits !== undefined) oneOf(p.emits, QUALITIES, 'parts.emits');
     if (p.weight !== undefined) oneOf(p.weight, WEIGHTS, 'parts.weight');
+    if (p.cycle && !(Array.isArray(p.cycle) && p.cycle.length > 1 && p.cycle.every(s => it.art?.[s]))) bad('parts.cycle must list two or more art states the item has');
     if (p.dress) {
       unknownKeys(e, id, p.dress, ['kind', 'piece', 'color'], 'dress field');
       if (!['outfit', 'shoes', 'hat', 'extra'].includes(p.dress.kind)) bad('parts.dress.kind must be outfit, shoes, hat or extra');
@@ -87,7 +88,8 @@ export function validate(c, rig, faces) {
 
   for (const e of c.scenes) {
     const s = e.def, id = s.id, bad = m => err(e, id, m);
-    unknownKeys(e, id, s, ['id', 'name', 'width', 'sets', 'theme', 'backdrop', 'patch', 'place', 'dolls', 'lights', 'ambient', 'order'], 'scene field');
+    unknownKeys(e, id, s, ['id', 'name', 'width', 'sets', 'theme', 'backdrop', 'patch', 'place', 'dolls', 'lights', 'ambient', 'order', 'board'], 'scene field');
+    if (s.board && !(Array.isArray(s.board) && s.board.every(b => nums(b, 4) && b[0] < b[2] && b[1] < b[3]))) bad('board must be [[x1, y1, x2, y2], ...]');
     if (!s.name) bad('needs a name');
     if (!(s.width >= 2000 && s.width <= 2800)) bad('width must be 2000 to 2800');
     if (!Array.isArray(s.sets) || !s.sets.length) bad('sets must list at least one set, its own first');

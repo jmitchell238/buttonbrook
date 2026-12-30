@@ -55,7 +55,7 @@ export default [
   item('od_bridge', 'Little bridge', [500, 176], bridge, ['furniture'], { fixed: true, surface: [[-70, 70, -84]], seat: [{ x: -100, y: -72, pose: 'sit' }, { x: 100, y: -72, pose: 'sit' }] }),
   item('od_pond', 'Duck pond', [470, 144], pond, ['water', 'fishing', 'wash'], { fixed: true, surface: [[-150, 150, -50]], tap: { sound: 'splash', effect: 'drips' } }),
   item('od_lily_pad', 'Lily pad', [158, 68], pad, ['water', 'plant', 'flower'], { surface: [[-50, 30, -20]], weight: 'light', tap: { sound: 'drip', effect: 'drips' } }),
-  item('od_frog', 'Frog', [122, 88], frog, ['animal', 'critter'], { bounce: true, weight: 'light', tap: { sound: 'boing', effect: 'hearts' } }),
+  item('od_frog', 'Frog', [122, 88], frog, ['animal', 'critter'], { bounce: true, weight: 'light', tap: { sound: 'croak', effect: 'hearts' } }),
   item('od_duck', 'Duck', [150, 120], duck, ['animal', 'duck', 'toy'], { weight: 'light', tap: { sound: 'quack' } }),
   item('od_duckling', 'Duckling', [84, 68], duckling, ['animal', 'duck', 'soft'], { weight: 'light', tap: { sound: 'quack', effect: 'hearts' } }),
   item('od_duck_family', 'Duck family', [300, 122], family, ['animal', 'duck'], { tap: { sound: 'quack', effect: 'hearts' } }),

@@ -1,6 +1,6 @@
 /** Play: one place, its things and dolls, the basket, the item shelf, the undo bird and up to four fingers. */
 import Phaser from 'phaser';
-import { BASKET_SIZE, isDoll, isLying, rootOf, sceneOf, sizeOf } from '../../sim/geometry';
+import { BASKET_SIZE, isDoll, isLying, openingScroll, rootOf, sceneOf, sizeOf } from '../../sim/geometry';
 import type { Game } from '../../sim/game';
 import type { GameEvent, Inst, ItemDef, SceneDef, Time } from '../../sim/types';
 import { ALWAYS_SETS, hex } from '../art';
@@ -86,6 +86,9 @@ export class PlayScene extends Screen {
   private drawerGrid?: VirtualList;
   private drawerItems: ItemDef[] = [];
   private basketKey = '';
+  private moreUp!: HTMLButtonElement;
+  private moreDown!: HTMLButtonElement;
+  private panTo: number | null = null;
   private ghostUid = -1;
 
   constructor() {
@@ -116,6 +119,16 @@ export class PlayScene extends Screen {
     this.fx = new Fx(this, this.app.calm);
     this.marker = this.add.image(0, 0, 'fx-star').setVisible(false).setDepth(9.5e6).setTint(0xe8ae4a);
     this.buildHud();
+    this.panTo = null;
+    const arrow = (dir: 'up' | 'down', label: string): HTMLButtonElement => {
+      const b = this.button('go', label, () => void (this.panTo = dir === 'up' ? 0 : 1200 - this.viewH), `panhint ${dir}`);
+      b.dataset.id = `pan-${dir}`;
+      b.hidden = true;
+      this.root.append(b);
+      return b;
+    };
+    this.moreUp = arrow('up', 'See higher');
+    this.moreDown = arrow('down', 'See lower');
     this.input.enabled = false;
     this.wire();
     void this.busy(async () => {
@@ -135,6 +148,7 @@ export class PlayScene extends Screen {
       this.app.prefetch();
     });
     this.cleanup(() => {
+      if (this.placed) this.app.looks.set(this.def.id, { x: this.scrollX + this.viewW / 2, bottom: this.scrollY + this.viewH });
       for (const v of this.views.values()) v.destroy();
       this.views.clear();
     });
@@ -401,8 +415,10 @@ export class PlayScene extends Screen {
     this.viewW = W / this.zoom;
     this.viewH = avail / this.zoom;
     if (!this.placed) {
-      this.scrollX = (this.def.width - this.viewW) / 2;
-      this.scrollY = 1200 - this.viewH;
+      const last = this.app.looks.get(this.def.id);
+      const dolls = this.sim.inScene(this.def.id).filter(isDoll).map((d) => this.sim.pos(d).x);
+      this.scrollX = last ? last.x - this.viewW / 2 : openingScroll(dolls, this.viewW, this.def.width);
+      this.scrollY = (last?.bottom ?? 1200) - this.viewH;
       this.placed = this.ready;
     } else {
       this.scrollX = centre - this.viewW / 2;
@@ -453,6 +469,7 @@ export class PlayScene extends Screen {
     e.preventDefault();
     this.lively = LIVELY;
     this.velocity = 0;
+    this.panTo = null;
     const w = this.toWorld(e.clientX, e.clientY);
     const inst = this.sim.pickAt(this.def.id, w.x, w.y, this.heldUids());
     this.fingers.set(e.pointerId, { id: e.pointerId, sx: e.clientX, sy: e.clientY, x: e.clientX, y: e.clientY, moved: false, uid: inst?.uid });
@@ -732,13 +749,7 @@ export class PlayScene extends Screen {
       const inst = this.sim.get(v.inst.uid);
       if (!inst || !v.visible) continue;
       const h2 = sizeOf(this.sim.content, inst)[1];
-      if (inst.cook) this.fx.burst('steam', v.x, v.y - h2);
-      else if (inst.q?.warm && Math.random() < 0.5) this.fx.burst('steam', v.x, v.y - h2);
-      if (inst.q?.wet) this.fx.burst('drips', v.x, v.y - h2 * 0.4);
-      if (inst.q?.soapy) this.fx.burst('bubbles', v.x, v.y - h2 * 0.5);
-      if (inst.q?.glowing) this.fx.burst('sparkle', v.x, v.y - h2 * 0.5);
-      if (inst.q?.musical) this.fx.burst('notes', v.x, v.y - h2);
-      if (inst.q?.messy && Math.random() < 0.5) this.fx.burst('crumbs', v.x, v.y - h2 * 0.5);
+      for (const id of this.sim.effectsOn(inst)) this.fx.burst(id, v.x, v.y - h2 * (id === 'steam' || id === 'notes' ? 1 : 0.5), v);
       // What a doll is feeling shows on its face; so does being tucked up at night.
       const asleep = !!inst.q?.sleepy || (this.sim.world.time === 'night' && inst.at.k === 'seat' && isLying(this.sim.content, this.sim.world, inst));
       if (v.doll && asleep) v.doll.react('sleepy', 1.2);
@@ -772,6 +783,14 @@ export class PlayScene extends Screen {
 
     // Held things follow their fingers; the room moves along when one nears an edge.
     this.lively = Math.max(0, this.lively - dt);
+    if (this.panTo !== null) {
+      this.scrollY += (this.panTo - this.scrollY) * (this.app.calm ? 1 : Math.min(1, dt * 8));
+      if (Math.abs(this.panTo - this.scrollY) < 2) this.panTo = null;
+      this.clampScroll();
+    }
+    const spareY = 1200 - this.viewH;
+    this.moreUp.hidden = !(spareY > 60 && this.scrollY > 40);
+    this.moreDown.hidden = !(spareY > 60 && this.scrollY < spareY - 40);
     let carried: ThingView | undefined;
     for (const f of this.fingers.values()) {
       const held = f.holding;

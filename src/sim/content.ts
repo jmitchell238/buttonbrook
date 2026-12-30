@@ -130,6 +130,7 @@ export function addData(content: Content, art: Art, json: any, set = ''): void {
       theme: s.theme ?? old?.theme ?? 'day',
       place: s.place ?? old?.place ?? [],
       dolls: s.dolls ?? old?.dolls ?? [],
+      board: s.board ?? old?.board ?? [],
       lights: s.lights ?? old?.lights ?? [],
       ambient: s.ambient ?? old?.ambient ?? 'indoor',
     } satisfies SceneDef;

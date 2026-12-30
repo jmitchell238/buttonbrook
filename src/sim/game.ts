@@ -27,8 +27,10 @@ export const UNDO_STEPS = 20;
 export const MAX_LOOSE = 150;
 export const MAX_SEWN = 24;
 export const MAKE_LIMIT = 3;
-const FADE: Record<string, number> = { wet: 20, warm: 30, soapy: 15, cold: 20 };
-const DEFAULT_FADE = 30;
+/** Seconds until a quality has worn off, unless a rule says it stays. */
+const FADE = 15;
+/** What a quality shows when a thing gets it, and for how long. Nothing goes on puffing by itself. */
+const SHOWS: Record<string, [effect: string, seconds: number]> = { warm: ['steam', 6], wet: ['drips', 2], soapy: ['bubbles', 2], messy: ['crumbs', 2], glowing: ['sparkle', 2], musical: ['notes', 2] };
 const SEAT_REACH = 140;
 
 export function newWorld(content: Content): World {
@@ -125,6 +127,8 @@ export class Game {
   depth(inst: Inst): number {
     const root = rootOf(this.world, inst);
     const base = root.at.k === 'scene' ? root.at.y : 0;
+    // A rug lies under everything that stands, but over the room behind it.
+    if (root.at.k === 'scene' && this.content.items[root.def]?.parts.flat) return -5 + base / 10_000 + (inst.uid % 1000) / 1_000_000;
     let n = 0;
     let cur: Inst | undefined = inst;
     while (cur && cur.uid !== root.uid && n < 50) {
@@ -250,6 +254,7 @@ export class Game {
     this.emit({ type: 'sound', id });
   }
   effect(id: string, inst: Inst, dy = 0): void {
+    if (id === 'steam' && !this.steams(inst)) return;
     const scene = sceneOf(this.world, inst);
     if (!scene) return;
     const p = this.pos(inst);
@@ -429,6 +434,13 @@ export class Game {
         this.emit({ type: 'react', uid: inst.uid, face: 'happy' });
         return done();
       }
+    }
+
+    // A wall board keeps wall things just where they are let go.
+    const pinned = !!defOf(this.content, inst)?.tags.some((t) => t === 'wall' || t === 'hanging');
+    if (pinned && scene.board?.some(([x1, y1, x2, y2]) => [mid, p].some((q) => q.x >= x1 && q.x <= x2 && q.y >= y1 && q.y <= y2))) {
+      inst.at = { k: 'scene', scene: scene.id, x: p.x, y: Math.max(h, p.y) };
+      return done();
     }
 
     // 5. A surface.
@@ -683,7 +695,57 @@ export class Game {
 
   /* ------------------------------------------------------------ qualities and rules */
 
-  setQuality(inst: Inst, quality: string, to: number): void {
+  /** Seconds each thing has left to steam, drip and so on. Never saved: a game always opens quiet. */
+  private showing = new Map<number, Record<string, number>>();
+
+  /** Hot food and drink steam; dolls, toys, cloth, cookies and furniture never do. */
+  steams(inst: Inst): boolean {
+    const def = isDoll(inst) ? undefined : this.content.items[inst.def];
+    if (!def || /cookie|biscuit|gingerbread/i.test(def.id)) return false;
+    if (def.tags.some((t) => ['toy', 'fabric', 'clothing', 'furniture', 'soft'].includes(t))) return false;
+    return !!(def.parts.food || def.parts.drink) || def.tags.some((t) => ['food', 'drink', 'cup', 'cocoa'].includes(t));
+  }
+
+  /** Let a thing show a quality for its few seconds. */
+  puff(inst: Inst, quality: string): void {
+    const shows = SHOWS[quality];
+    if (!shows || isDoll(inst) || (quality === 'warm' && !this.steams(inst))) return;
+    const now = this.showing.get(inst.uid) ?? {};
+    now[quality] = shows[1];
+    this.showing.set(inst.uid, now);
+  }
+
+  /** The effects coming off a thing right now. */
+  effectsOn(inst: Inst): string[] {
+    if (isDoll(inst)) return [];
+    const out = inst.cook ? ['steam'] : [];
+    for (const quality of Object.keys(this.showing.get(inst.uid) ?? {})) {
+      // Food in a doll's hand never drips.
+      if (quality === 'wet' && inst.at.k === 'doll' && this.content.items[inst.def]?.parts.food) continue;
+      const id = SHOWS[quality]![0];
+      if (inst.q?.[quality] && !out.includes(id)) out.push(id);
+    }
+    return out;
+  }
+
+  private settleDown(seconds: number): void {
+    for (const [uid, now] of this.showing) {
+      for (const quality of Object.keys(now)) if ((now[quality]! -= seconds) <= 0) delete now[quality];
+      if (!Object.keys(now).length) this.showing.delete(uid);
+    }
+  }
+
+  /** Whether two things' pictures overlap, or one is inside the other. */
+  touching(a: Inst, b: Inst): boolean {
+    if (isInside(this.world, a, b.uid) || isInside(this.world, b, a.uid)) return true;
+    const x = boxAt(this.content, a, this.pos(a));
+    const y = boxAt(this.content, b, this.pos(b));
+    return x.l < y.r && y.l < x.r && x.t < y.b && y.t < x.b;
+  }
+
+  /** `spread`: passed on by being touched, which shows nothing. */
+  setQuality(inst: Inst, quality: string, to: number, spread = false): void {
+    if (to >= 1 && !spread) this.puff(inst, quality);
     const q = (inst.q ??= {});
     if (to > 0) q[quality] = Math.min(1, to);
     else delete q[quality];
@@ -733,6 +795,7 @@ export class Game {
         const target = pick(t.set);
         if (target) {
           this.setQuality(target, t.quality, Number(t.to ?? 1));
+          if (t.stays) target.kept = [...new Set([...(target.kept ?? []), t.quality])];
           changed.push(target);
         }
       } else if (t.state) {
@@ -805,6 +868,15 @@ export class Game {
     this.begin();
     const scene = sceneOf(this.world, inst);
     this.emit({ type: 'wobble', uid });
+    // Food or drink in a doll's hand: tapping it, or the doll, is a mouthful.
+    const edible = (i: Inst): boolean => !!(this.partsOf(i).food || this.partsOf(i).drink);
+    const holder = isDoll(inst) ? inst : inst.at.k === 'doll' ? this.world.things[inst.at.of] : undefined;
+    const bite = isDoll(inst) ? this.childrenOf(uid).find((c) => c.at.k === 'doll' && c.at.at.startsWith('hand') && edible(c)) : holder && edible(inst) ? inst : undefined;
+    if (holder && bite && !holder.look?.fig) {
+      this.remember();
+      this.eat(holder, bite);
+      return this.finish();
+    }
     if (isDoll(inst)) {
       this.emit({ type: 'react', uid, face: 'giggle' });
       this.sound('giggle');
@@ -830,6 +902,46 @@ export class Game {
     const width = this.content.scenes[scene]?.width ?? 2000;
     const side = p.x > width / 2 ? -1 : 1;
     return { k: 'scene', scene, x: Math.max(60, Math.min(width - 60, p.x + side * (sizeOf(this.content, inst)[0] / 2 + 60 + this.random() * 60))), y: Math.max(900, Math.min(FLOOR_BOTTOM, p.y + 60)) };
+  }
+
+  /** Put something just given out where it can be seen: beside its source, with nothing drawn over it. */
+  inFront(made: Inst, source: Inst, scene: string): void {
+    const width = this.content.scenes[scene]?.width ?? 2000;
+    const from = this.pos(source);
+    const [sw] = sizeOf(this.content, source);
+    const toward = from.x > width / 2 ? -1 : 1;
+    const hidden = (): boolean => {
+      const mine = boxAt(this.content, made, this.pos(made));
+      return this.inScene(scene).some((o) => {
+        if (o.uid === made.uid || !this.visible(o)) return false;
+        const b = boxAt(this.content, o, this.pos(o));
+        // Two given-out things never land on top of each other, or only one could be picked up.
+        if (o.born && o.at.k !== 'doll' && Math.abs(b.l + b.r - mine.l - mine.r) / 2 < (mine.r - mine.l) * 0.7 && Math.abs(b.b - mine.b) < 50) return true;
+        if (this.depth(o) <= this.depth(made)) return false;
+        return mine.l < b.r && b.l < mine.r && mine.t < b.b && b.t < mine.b;
+      });
+    };
+    const xs = [70, 150, 230, 320].flatMap((d) => [toward * (sw / 2 + d), -toward * (sw / 2 + d)]).map((d) => Math.max(60, Math.min(width - 60, from.x + d)));
+    // First along whatever the source stands on, then on the floor in front.
+    const under = source.at.k === 'on' ? this.world.things[source.at.of] : undefined;
+    if (under) {
+      const o = this.pos(under);
+      for (const [x1, x2, sy] of this.partsOf(under).surface ?? []) {
+        if (Math.abs(o.y + sy - from.y) > 30) continue;
+        for (const x of xs.filter((v) => v >= o.x + x1 && v <= o.x + x2)) {
+          made.at = { k: 'on', of: under.uid, dx: x - o.x, dy: sy };
+          if (!hidden()) return;
+        }
+      }
+    }
+    const front = Math.max(960, Math.min(FLOOR_BOTTOM, rootOf(this.world, source).at.k === 'scene' ? (rootOf(this.world, source).at as { y: number }).y + 60 : from.y + 60));
+    for (const y of [front, Math.min(FLOOR_BOTTOM, front + 70), FLOOR_BOTTOM]) {
+      for (const x of xs) {
+        made.at = { k: 'scene', scene, x, y };
+        if (!hidden()) return;
+      }
+    }
+    made.at = { k: 'scene', scene, x: xs[0]!, y: FLOOR_BOTTOM };
   }
 
   settle(inst: Inst, scene: string): void {
@@ -928,9 +1040,10 @@ export class Game {
   /** Called several times a second while playing. */
   tick(seconds: number): GameEvent[] {
     this.begin();
+    this.settleDown(seconds);
     for (const inst of this.all()) {
       if (inst.q) {
-        for (const [name, v] of Object.entries(inst.q)) this.setQuality(inst, name, v - seconds / (FADE[name] ?? DEFAULT_FADE));
+        for (const [name, v] of Object.entries(inst.q)) if (!inst.kept?.includes(name)) this.setQuality(inst, name, v - seconds / FADE);
         if (!inst.q) this.revision++;
       }
       const parts = this.partsOf(inst);
@@ -951,6 +1064,7 @@ export class Game {
         if (rule) this.apply(rule, inst, by);
         else this.setQuality(inst, style.quality, 1);
         const still = this.world.things[inst.uid];
+        if (still) this.puff(still, 'warm');
         if (this.partsOf(by).container?.opens) by.open = true;
         this.sound(style.done);
         if (still) this.effect(style.effect, still);

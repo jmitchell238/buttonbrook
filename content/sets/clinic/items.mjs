@@ -93,7 +93,8 @@ export default [
   item('clinic_basin', 'Washing basin', [190, 232], { base: basin(false), on: basin(true) }, ['furniture', 'water', 'wash'],
     { fixed: true, surface: [[-80, 80, -174]], toggle: { on: 'on' }, source: { gives: 'wet' }, tap: { sound: 'water', effect: 'drips' } }),
 
-  xray('clinic_xray', f => boxFrame(f, false, '')),
+  // Tap it to look through the pictures.
+  item('clinic_xray', 'Picture box', [224, 244], { base: f => boxFrame(f, false, ''), teddy: xTeddy, fish: xFish, robot: xRobot, sock: xSock }, ['medical', 'machine', 'wall', 'clinic_xray'], { fixed: true, cycle: ['base', 'teddy', 'fish', 'robot', 'sock'] }),
   xray('clinic_xray_teddy', xTeddy),
   xray('clinic_xray_fish', xFish),
   xray('clinic_xray_robot', xRobot),

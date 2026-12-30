@@ -54,6 +54,10 @@ export default [
   // a wrapped present
   icon('store', f => rect(f, -36, -58, 72, 52, 6, BERRY, 5) + rect(f, -43, -74, 86, 22, 7, '#d96c86', 5) + f.flat(f.d.rect(-9, -72, 18, 64, 0), HONEY) +
     felt(f, 'M0-74C-14-100-40-96-32-80q6 10 32 6z', HONEY, 4) + felt(f, 'M0-74C14-100 40-96 32-80q-6 10-32 6z', HONEY, 4) + oval(f, 0, -76, 9, 8, HONEY, 4)),
+  // open this present: the lid flies off and stars burst out
+  icon('get', f => rect(f, -32, -40, 64, 34, 6, BERRY, 5) + rect(f, -38, -52, 76, 16, 6, '#d96c86', 5) + f.flat(f.d.rect(-8, -50, 16, 42, 0), HONEY) +
+    `<g transform="translate(-8 -76) rotate(-22)">${rect(f, -28, -7, 56, 15, 6, '#d96c86', 4.5) + felt(f, 'M0-7C-8-24-27-19-20-10q4 5 20 3ZM0-7C8-24 27-19 20-10q-4 5-20 3Z', HONEY, 3.5)}</g>` +
+    star(f, 27, -76, 15) + star(f, -36, -63, 9, BLUE) + star(f, 40, -54, 8, MOSS)),
   // a needle with its thread through the eye, on a button
   icon('sew', f => oval(f, 18, -30, 26, 26, BLUE, 4.5) + [[10, -38], [26, -38], [10, -22], [26, -22]].map(([x, y]) => f.dot(x, y, 4.2, PLUM)).join('') +
     f.line('M25-77C50-70 36-52 18-30C-4-6-46-10-38-36C-30-60-4-40-14-66', PLUM, 10) + f.line('M25-77C50-70 36-52 18-30C-4-6-46-10-38-36C-30-60-4-40-14-66', BERRY, 5) +

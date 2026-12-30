@@ -1886,10 +1886,21 @@
     "clinic_xray"
    ],
    "parts": {
-    "fixed": true
+    "fixed": true,
+    "cycle": [
+     "base",
+     "teddy",
+     "fish",
+     "robot",
+     "sock"
+    ]
    },
    "states": [
-    "base"
+    "base",
+    "teddy",
+    "fish",
+    "robot",
+    "sock"
    ]
   },
   {
@@ -4285,6 +4296,34 @@
    "sheet": "clinic-0"
   },
   "item/clinic_xray/base": {
+   "x": -113.667,
+   "y": -249,
+   "w": 238,
+   "h": 253.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_xray/fish": {
+   "x": -113.667,
+   "y": -249,
+   "w": 238,
+   "h": 253.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_xray/robot": {
+   "x": -113.667,
+   "y": -249,
+   "w": 238,
+   "h": 253.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_xray/sock": {
+   "x": -113.667,
+   "y": -249,
+   "w": 238,
+   "h": 253.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_xray/teddy": {
    "x": -113.667,
    "y": -249,
    "w": 238,

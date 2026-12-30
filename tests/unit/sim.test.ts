@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { Game, MAX_SEWN, UNDO_STEPS, defaultLook, newWorld } from '../../src/sim/game';
+import { openingScroll } from '../../src/sim/geometry';
 import { findRule } from '../../src/sim/rules';
 import { deserialize, serialize } from '../../src/sim/save';
 import type { Inst } from '../../src/sim/types';
@@ -421,5 +422,50 @@ describe('a rule on a container', () => {
     const events = g.drop(photo, 'kitchen', 1500, 1060);
     expect(events.some((e) => e.type === 'effect')).toBe(true);
     expect(g.get(photo)!.at).toMatchObject({ k: 'slot', of: board });
+  });
+});
+
+describe('where a place opens', () => {
+  it('puts the first doll a third in from the left, never past an end', () => {
+    expect(openingScroll([1500, 900], 900, 2800)).toBe(600);
+    expect(openingScroll([100], 900, 2800)).toBe(0);
+    expect(openingScroll([2750], 900, 2800)).toBe(1900);
+    expect(openingScroll([], 900, 2800)).toBe(950);
+    expect(openingScroll([500], 3000, 2800)).toBe(-100);
+  });
+});
+
+describe('cycle, flat and board', () => {
+  const extra = fixture();
+  const thing = (id: string, parts: object, tags: string[] = [], states = ['base'], size: [number, number] = [100, 100]) => (extra.items[id] = { id, name: id, set: 'home', size, tags, parts: parts as never, states });
+  thing('viewer', { cycle: ['base', 'one', 'two'] }, [], ['base', 'one', 'two']);
+  thing('rug', { flat: true }, [], ['base'], [300, 60]);
+  thing('sticker', {}, ['wall'], ['base'], [80, 80]);
+  extra.scenes.kitchen!.board = [[900, 200, 1600, 700]];
+  const game = () => {
+    const g = new Game(extra, newWorld(extra), () => 0.5);
+    g.ensureScene('kitchen');
+    return g;
+  };
+  const put = (g: Game, id: string, x: number, y: number) => g.get(g.takeFromDrawer(id, 'kitchen', x, y)!.uid)!;
+
+  it('steps through art states on each tap', () => {
+    const g = game();
+    const v = put(g, 'viewer', 1500, 1100);
+    const seen = [1, 2, 3].map(() => (g.tap(v.uid), v.art ?? 'base'));
+    expect(seen).toEqual(['one', 'two', 'base']);
+  });
+  it('draws a rug behind everything that stands on the floor', () => {
+    const g = game();
+    const rug = put(g, 'rug', 1500, 1150);
+    const back = put(g, 'viewer', 1500, 900);
+    expect(g.depth(rug)).toBeLessThan(g.depth(back));
+    expect(g.depth(rug)).toBeGreaterThan(-10);
+  });
+  it('keeps a wall thing where it is let go on a board', () => {
+    const g = game();
+    const s = put(g, 'sticker', 100, 1100);
+    g.drop(s.uid, 'kitchen', 1200, 640);
+    expect(s.at).toEqual({ k: 'scene', scene: 'kitchen', x: 1200, y: 640 });
   });
 });

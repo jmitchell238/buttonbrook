@@ -20,6 +20,8 @@ interface Loaded {
 
 /** Sheets that are always wanted while playing. */
 export const ALWAYS_SETS = ['dolls', 'ui'];
+/** Big screen art kept apart, so it is only in memory on its own screen. Listed by the ui set's data. */
+export const SCREEN_SETS = ['ui_start', 'ui_store'];
 
 export interface Layer {
   kind: DollPieceKind;
@@ -226,9 +228,15 @@ export class ArtStore {
       draw(cached);
       canvas.dataset.ready = '1';
     } else {
+      // A soft pulsing patch stands there until the picture arrives.
+      canvas.classList.add('wait');
+      const none = (): void => {
+        canvas.classList.remove('wait');
+        fallback?.();
+      };
       void this.atlasFor(frame, sets)
         .then((found) => {
-          if (!found) return fallback?.();
+          if (!found) return none();
           const small = document.createElement('canvas');
           small.width = small.height = size;
           const src = found.f.sourceSize ?? found.f.frame;
@@ -238,8 +246,9 @@ export class ArtStore {
           if (this.thumbs.size > 500) this.thumbs.delete(this.thumbs.keys().next().value!);
           draw(small);
           canvas.dataset.ready = '1';
+          canvas.classList.remove('wait');
         })
-        .catch(() => fallback?.());
+        .catch(none);
     }
     return canvas;
   }
@@ -290,6 +299,7 @@ export class ArtStore {
     const views = { full: { x: -225, y: -450, s: 460 }, head: { x: -120, y: -440, s: 240 }, body: { x: -125, y: -260, s: 250 }, feet: { x: -75, y: -115, s: 150 } };
     const view = look.fig ? { x: -150, y: -215, s: 280 } : views[crop];
     const layers = this.layers(look, look.face, false);
+    canvas.classList.add('wait');
     void Promise.all(layers.map((l) => this.atlasFor(l.frame, ALWAYS_SETS).catch(() => undefined))).then((found) => {
       const ctx = canvas.getContext('2d')!;
       const k = size / view.s;
@@ -322,7 +332,41 @@ export class ArtStore {
         }
       });
       canvas.dataset.ready = '1';
+      canvas.classList.remove('wait');
     });
+    return canvas;
+  }
+
+  /**
+   * A screen picture placed by its frame box: a canvas sized and offset so that putting it at a point puts the art's
+   * origin there, `scale` CSS pixels to a unit. `tint` colors a near-white picture. Null when the art has none.
+   */
+  placed(frame: string, scale: number, tint?: string): HTMLCanvasElement | null {
+    const box = this.box(frame);
+    if (!box) return null;
+    const canvas = document.createElement('canvas');
+    canvas.className = 'placed';
+    canvas.dataset.frame = frame;
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    canvas.width = Math.max(1, Math.round(box.w * scale * dpr));
+    canvas.height = Math.max(1, Math.round(box.h * scale * dpr));
+    canvas.style.cssText = `left:${box.x * scale}px;top:${box.y * scale}px;width:${box.w * scale}px;height:${box.h * scale}px`;
+    void this.atlasFor(frame, ['ui'])
+      .then((found) => {
+        if (!found) return;
+        const ctx = canvas.getContext('2d')!;
+        const draw = (): void => this.paint(ctx, found.loaded, found.f, 0, 0, canvas.width, canvas.height);
+        draw();
+        if (tint) {
+          ctx.globalCompositeOperation = 'multiply';
+          ctx.fillStyle = tint;
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+          ctx.globalCompositeOperation = 'destination-in';
+          draw();
+        }
+        canvas.dataset.ready = '1';
+      })
+      .catch(() => undefined);
     return canvas;
   }
 

@@ -93,7 +93,9 @@ function play(content: Content, steps: number, seed: number): void {
   }
   // The world survives a trip through a save.
   const back = deserialize(serialize(g.world), content);
-  expect(back.things).toEqual(JSON.parse(JSON.stringify(g.world.things)));
+  // Water and warmth are not carried over a save.
+  const dry = (key: string, value: any) => (key === 'q' && value ? (({ wet, warm, ...rest }) => (Object.keys(rest).length ? rest : undefined))(value) : value);
+  expect(back.things).toEqual(JSON.parse(JSON.stringify(g.world.things, dry)));
   expect(g.dolls().every(isDoll)).toBe(true);
 }
 

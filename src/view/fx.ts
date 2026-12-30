@@ -9,7 +9,7 @@ export const EFFECTS: Record<string, Effect> = Object.fromEntries(
 const POOL = 160;
 const SIZE = 64;
 
-const SHAPES: Record<Shape, (g: CanvasRenderingContext2D) => void> = {
+const SHAPES: Record<Exclude<Shape, 'puff'>, (g: CanvasRenderingContext2D) => void> = {
   dot: (g) => g.arc(32, 32, 30, 0, Math.PI * 2),
   ring: (g) => {
     g.arc(32, 32, 30, 0, Math.PI * 2);
@@ -67,7 +67,7 @@ export function makeFxTextures(textures: Phaser.Textures.TextureManager): void {
     g.fill('nonzero');
     t.refresh();
   }
-  for (const [key, inner, outer] of [['fx-glow', 'rgba(255,255,255,0.9)', 'rgba(255,255,255,0)'], ['fx-shadow', 'rgba(61,34,54,0.42)', 'rgba(61,34,54,0)']] as const) {
+  for (const [key, inner, outer] of [['fx-glow', 'rgba(255,255,255,0.9)', 'rgba(255,255,255,0)'], ['fx-shadow', 'rgba(61,34,54,0.42)', 'rgba(61,34,54,0)'], ['fx-puff', 'rgba(255,255,255,0.95)', 'rgba(255,255,255,0)']] as const) {
     if (textures.exists(key)) continue;
     const t = textures.createCanvas(key, 128, 128)!;
     const g = t.context;
@@ -82,7 +82,7 @@ export function makeFxTextures(textures: Phaser.Textures.TextureManager): void {
 }
 
 export class Fx {
-  private live: { p: Particle; img: Phaser.GameObjects.Image }[] = [];
+  private live: { p: Particle; img: Phaser.GameObjects.Image; follow?: { x: number; y: number }; fx: number; fy: number }[] = [];
   private free: Phaser.GameObjects.Image[] = [];
   private clock: Record<string, number> = {};
 
@@ -95,7 +95,8 @@ export class Fx {
     return this.live.length;
   }
 
-  burst(id: string, x: number, y: number): void {
+  /** `follow`: particles move along with whatever they are coming from. */
+  burst(id: string, x: number, y: number, follow?: { x: number; y: number }): void {
     const effect = EFFECTS[id] ?? EFFECTS.sparkle!;
     const count = this.calm ? Math.ceil(effect.count / 4) : effect.count;
     for (let i = 0; i < count; i++) {
@@ -104,7 +105,7 @@ export class Fx {
       const p: Particle = { vx: 0, vy: 0, gravity: 0, life: 1, age: 0, color: 0xffffff, size: 20, grow: 0, spin: 0, alpha: 1, ...made, x: x + (made.x ?? 0), y: y + (made.y ?? 0) };
       const img = this.free.pop() ?? this.scene.add.image(0, 0, `fx-${p.shape}`);
       img.setTexture(`fx-${p.shape}`).setVisible(true).setTint(p.color).setDepth(9e6).setRotation(0).setPosition(p.x, p.y).setDisplaySize(p.size, p.size);
-      this.live.push({ p, img });
+      this.live.push({ p, img, follow, fx: follow?.x ?? 0, fy: follow?.y ?? 0 });
     }
   }
 
@@ -132,6 +133,13 @@ export class Fx {
       p.vy += p.gravity * seconds;
       p.x += p.vx * seconds;
       p.y += p.vy * seconds;
+      const one = this.live[i]!;
+      if (one.follow) {
+        p.x += one.follow.x - one.fx;
+        p.y += one.follow.y - one.fy;
+        one.fx = one.follow.x;
+        one.fy = one.follow.y;
+      }
       const size = p.size * (1 + p.grow * p.age);
       img.setPosition(p.x, p.y).setDisplaySize(size, size);
       img.rotation += p.spin * seconds;

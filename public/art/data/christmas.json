@@ -421,7 +421,7 @@
      "opens": true
     },
     "tap": {
-     "sound": "music",
+     "sound": "music_box",
      "effect": "notes"
     }
    },

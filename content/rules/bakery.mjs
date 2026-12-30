@@ -20,7 +20,7 @@ export default [
   top('sprinkles', { id: 'sprinkle_shaker' }, 'sprinkles', [{ effect: 'confetti' }]),
   top('chocolate', { id: 'chocolate_pot' }, 'choc'),
   top('berries', { id: 'strawberry' }, 'berry', [{ consume: 'item' }]),
-  drop('birthday', { tag: 'candle' }, { id: 'sponge_cake' }, [{ make: 'birthday_cake' }, { consume: 'on' }, { sound: 'carol' }, { effect: 'party' }, { react: 'love' }]),
+  drop('birthday', { tag: 'candle' }, { id: 'sponge_cake' }, [{ make: 'birthday_cake' }, { consume: 'item' }, { consume: 'on' }, { sound: 'carol' }, { effect: 'party' }, { react: 'love' }]),
   // shop
   drop('pay', { tag: 'money' }, { tag: 'money_till' }, [{ state: 'on', to: 'on' }, { sound: 'bell' }, { effect: 'sparkle' }, { react: 'happy' }]),
   // surprises

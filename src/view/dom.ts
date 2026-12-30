@@ -122,7 +122,10 @@ export function virtualGrid(o: { direction: 'x' | 'y'; cell: () => [number, numb
       c.remove();
       live.delete(i);
     }
-    for (let i = first; i < last; i++) {
+    // What can be seen is made first, so its pictures are asked for first.
+    const seen = Math.max(0, Math.floor(pos / step)) * lanes;
+    const order = Array.from({ length: Math.max(0, last - first) }, (_, n) => first + n).sort((a, b) => Number(a < seen) - Number(b < seen) || a - b);
+    for (const i of order) {
       if (live.has(i)) continue;
       const c = o.make(i);
       const line = Math.floor(i / lanes);

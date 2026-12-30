@@ -1694,6 +1694,9 @@
      "make": "birthday_cake"
     },
     {
+     "consume": "item"
+    },
+    {
      "consume": "on"
     },
     {

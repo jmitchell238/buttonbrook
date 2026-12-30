@@ -48,6 +48,8 @@ export interface Outcome {
   make?: string;
   set?: 'item' | 'on';
   quality?: string;
+  /** With set and quality: it does not fade. */
+  stays?: boolean;
   /** A quality level, or an art state. */
   to?: number | string;
   state?: 'item' | 'on';
@@ -89,6 +91,8 @@ export interface SceneDef {
   place: Placement[];
   /** A cast id, or one with the spot it starts at. */
   dolls: (string | { id: string; x: number; y: number })[];
+  /** Wall areas [x1, y1, x2, y2] where wall things stay wherever they are let go. */
+  board?: [number, number, number, number][];
   lights: [number, number, number, string][];
   ambient: 'indoor' | 'garden' | 'snow' | 'party';
 }
@@ -189,6 +193,8 @@ export interface Inst {
   start?: { open?: boolean; on?: boolean; art?: string };
   /** For dolls: the sets their pieces come from. */
   uses?: string[];
+  /** Qualities that do not fade. */
+  kept?: string[];
   bites?: number;
   left?: number;
   q?: Record<string, number>;

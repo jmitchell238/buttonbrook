@@ -144,7 +144,7 @@ export async function build({ root, out, sets: only, check = false, log = consol
     for (const entry of content.scenes.filter(e => e.owner === owner)) {
       const s = entry.def;
       if (typeof s.backdrop !== 'function' || typeof s.patch !== 'function') continue;
-      const data = { format: FORMAT, set: owner, scenes: [{ ...pick(s, ['id', 'name', 'width', 'sets', 'theme', 'place', 'dolls', 'lights', 'ambient', 'order']), height: 1200 }], backdrops: { [s.id]: {} }, frames: {}, sheets: {} };
+      const data = { format: FORMAT, set: owner, scenes: [{ ...pick(s, ['id', 'name', 'width', 'sets', 'theme', 'place', 'dolls', 'lights', 'ambient', 'order', 'board']), height: 1200 }], backdrops: { [s.id]: {} }, frames: {}, sheets: {} };
       scenes.push(data);
       picture(entry, s.id, `map_${owner}`, `patch/${s.id}`, s.patch, { x: 0, y: 0, w: 220, h: 220 }, false, data.frames);
       for (const time of TIMES) jobs.push(backdrop(entry, time, data.backdrops[s.id], previous, state));
@@ -158,7 +158,7 @@ export async function build({ root, out, sets: only, check = false, log = consol
     for (const entry of content.ui.filter(e => e.owner === owner)) {
       const u = entry.def, name = u.name || u.id, [w, h] = u.size || [100, 100], pad = u.pad ?? 40;
       set.ui.push({ name, size: [w, h] });
-      picture(entry, name, 'ui', `ui/${name}`, u.art, { x: -Math.ceil(w / 2) - pad, y: -h - pad, w: w + pad * 2, h: h + pad * 2 }, true, set.frames, { scale: u.scale });
+      picture(entry, name, u.sheet ? `ui_${u.sheet}` : 'ui', `ui/${name}`, u.art, { x: -Math.ceil(w / 2) - pad, y: -h - pad, w: w + pad * 2, h: h + pad * 2 }, true, set.frames, { scale: u.scale });
     }
     set.rules = content.rules.filter(e => e.owner === owner).map(e => ({ priority: 0, ...e.def }));
     set.cast = content.cast.filter(e => e.owner === owner).map(e => { const { type, ...rest } = e.def; return rest; });
@@ -169,7 +169,8 @@ export async function build({ root, out, sets: only, check = false, log = consol
     const sheetsOf = new Map();
     for (const [group, list] of [...groups].sort()) sheetsOf.set(group, await atlas(owner, group, list, previous, state));
     // sheets this owner no longer makes
-    for (const group of [owner, `dolls_${owner}`, `map_${owner}`]) {
+    const own = owner === 'ui' ? [...new Set([...listFiles(artDir).map(f => /^(ui_[a-z]+)-\d+\./.exec(f)?.[1]).filter(Boolean), ...sheetsOf.keys()])] : [];
+    for (const group of [...new Set([owner, `dolls_${owner}`, `map_${owner}`, ...own])]) {
       const keep = new Set((sheetsOf.get(group) || []).flatMap(s => [s.image, s.data]));
       const pattern = new RegExp(`^${group}-\\d+\\.(webp|json)$`);
       for (const f of listFiles(artDir)) if (pattern.test(f) && !keep.has(f)) remove(path.join(artDir, f));
@@ -188,6 +189,8 @@ export async function build({ root, out, sets: only, check = false, log = consol
     }
     if (content.sets.includes(owner) || owner === 'dolls' || owner === 'ui') {
       set.sheets[owner] = [...(sheetsOf.get(owner) || []), ...(sheetsOf.get(`dolls_${owner}`) || [])];
+      // screen art with its own sheets (ui entries with `sheet`), loaded only on that screen
+      if (owner === 'ui') for (const [group, list] of sheetsOf) if (group.startsWith('ui_')) set.sheets[group] = list;
       set.frames = sorted(set.frames);
       for (const key of ['items', 'pieces', 'cast', 'rules']) set[key].sort((a, b) => `${a.type ?? ''}/${a.id}` < `${b.type ?? ''}/${b.id}` ? -1 : 1);
       writeAtomic(path.join(dataDir, `${owner}.json`), json(set));

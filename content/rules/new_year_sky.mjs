@@ -43,5 +43,5 @@ export default [
   drop('sky_glow_doll', { tag: 'glow' }, doll, [{ react: 'wow' }, { sound: 'sparkle' }, { effect: 'sparkle' }]),
   drop('sky_wish_doll', { tag: 'resolution' }, doll, [{ react: 'love' }, { sound: 'chime' }, { effect: 'hearts' }]),
   near('sky_glows_meet', { tag: 'glow' }, { tag: 'glow' }, [{ sound: 'ting' }, { effect: 'sparkle' }]),
-  near('sky_owl_moon', { id: 'sky_owl' }, { id: 'sky_moon_lamp' }, [{ sound: 'tweet' }, { effect: 'hearts' }]),
+  near('sky_owl_moon', { id: 'sky_owl' }, { id: 'sky_moon_lamp' }, [{ sound: 'hoot' }, { effect: 'hearts' }]),
 ];

@@ -134,7 +134,7 @@ export default [
   item('home_star_lamp', 'Star lamp', [100, 108], { base: stars(false), on: stars(true) }, ['bedroom', 'light', 'toy'],
     { toggle: { on: 'on', light: [0, -70, 300, '#b9a8ff'] }, tap: { sound: 'magic', effect: 'sparkle' }, weight: 'light' }, { pad: 160 }),
   item('home_music_box', 'Music box', [134, 132], { base: musicBox(false), open: musicBox(true) }, ['bedroom', 'music', 'toy'],
-    { toggle: { on: 'open' }, tap: { sound: 'lullaby', effect: 'notes' }, weight: 'light' }),
+    { toggle: { on: 'open' }, tap: { sound: 'music_box', effect: 'notes' }, weight: 'light' }),
   item('home_alarm_clock', 'Alarm clock', [106, 114], alarmClock, ['bedroom', 'toy'], { tap: { sound: 'bell', effect: 'notes' }, weight: 'light' }),
   item('home_drum', 'Drum', [124, 126], drum, ['bedroom', 'toy', 'music'], { tap: { sound: 'drum', effect: 'notes' } }),
   item('home_xylophone', 'Xylophone', [180, 106], xylophone, ['bedroom', 'toy', 'music'], { tap: { sound: 'xylophone', effect: 'notes' } }),

@@ -134,7 +134,7 @@ export default [
     { container: { slots: [[-36, -66], [34, -66]], accepts: ['toy', 'food', 'sweet', 'gift', 'ornament'] }, surface: [[-60, 60, -90]], tap: { sound: 'click' } }, { layers: { front: carriage.front } }),
   item('toy_caboose', 'Toy caboose', [160, 140], caboose, ['toy', 'vehicle'], { tap: { sound: 'whistle', effect: 'notes' } }),
   item('christmas_music_box', 'Music box', [150, 108], { base: musicBox(false), open: musicBox(true) }, ['toy', 'music', 'container'],
-    { container: { slots: [[0, -60]], accepts: ['ornament'], opens: true }, tap: { sound: 'music', effect: 'notes' } }, { pad: 130 }),
+    { container: { slots: [[0, -60]], accepts: ['ornament'], opens: true }, tap: { sound: 'music_box', effect: 'notes' } }, { pad: 130 }),
   item('snow_globe', 'Snow globe', [126, 146], { base: globe(''), on: globe('flurry'), reindeer: globe('reindeer') }, ['toy', 'decoration', 'round'],
     { toggle: { on: 'on' }, wear: 'hand', tap: { sound: 'chime', effect: 'sparkle' } }),
   item('nutcracker', 'Nutcracker', [104, 204], { base: nutcracker(false), open: nutcracker(true) }, ['toy', 'decoration'], { toggle: { on: 'open' }, tap: { sound: 'crunch' }, wear: 'hand' }),

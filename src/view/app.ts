@@ -5,7 +5,7 @@ import { NewerSaveError, deserialize, repair, serialize } from '../sim/save';
 import { sceneOf, isDoll } from '../sim/geometry';
 import type { Audio } from '../platform/audio';
 import type { SaveStore, Slot } from '../platform/storage';
-import { ALWAYS_SETS, type ArtStore } from './art';
+import { ALWAYS_SETS, SCREEN_SETS, type ArtStore } from './art';
 import { makeFxTextures } from './fx';
 import { PerfMeter } from './perf';
 
@@ -153,6 +153,9 @@ export class App {
     return [...sets];
   }
 
+  /** Where each place was last looked at, for as long as this town stays open. */
+  readonly looks = new Map<string, { x: number; bottom: number }>();
+
   async open(slot: Slot): Promise<boolean> {
     const state = await this.peek(slot);
     if (state.status === 'broken' || state.status === 'newer') return false;
@@ -164,6 +167,7 @@ export class App {
       repair(game.world, this.art.content);
     }
     if (!game.places().some((p) => p.id === game.world.scene)) game.world.scene = game.homeScene;
+    this.looks.clear();
     this.game = game;
     this.slot = slot;
     this.saved = state.status === 'ok' ? game.revision : -1;
@@ -183,7 +187,7 @@ export class App {
     const game = this.game;
     if (!game) return;
     const places = game.places().map((p) => p.id);
-    const sets = [...ALWAYS_SETS, ...game.ownedSets()];
+    const sets = [...ALWAYS_SETS, ...SCREEN_SETS, ...game.ownedSets()];
     void (async () => {
       for (const s of sets) if (!this.prefetched.has(s)) await this.art.keepSet(s).then(() => this.prefetched.add(s));
       for (const s of places) if (!this.prefetched.has(`scene:${s}`)) await this.art.keepScene(s).then(() => this.prefetched.add(`scene:${s}`));

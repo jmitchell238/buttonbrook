@@ -305,7 +305,7 @@ test('keeps playing through rotation', async ({ page }) => {
 test('fits a phone held upright', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await start(page);
-  for (const el of await page.locator('.screen.play .btn, .screen.play .slot').all()) {
+  for (const el of await page.locator('.screen.play .btn:visible, .screen.play .slot').all()) {
     const b = (await el.boundingBox())!;
     expect(b.width).toBeGreaterThanOrEqual(44);
     expect(b.x).toBeGreaterThanOrEqual(0);
@@ -405,5 +405,59 @@ test('the scene fills the screen and the basket sits at the bottom', async ({ pa
       return [s.toScreen(0, 0).y, s.toScreen(0, 1200).y];
     });
     expect(Math.min(bottom, height) - Math.max(top, 0)).toBeGreaterThan(height * 0.6);
+  }
+});
+
+test('every place opens with a doll in view, and keeps the view you left', async ({ page }) => {
+  await page.setViewportSize({ width: 1024, height: 768 });
+  await start(page);
+  const show = async (scene: string): Promise<void> => {
+    await page.evaluate((s) => (window as any).__buttonbrook.show('play', { scene: s }), scene);
+    await ready(page, 'play');
+  };
+  // Where the dolls are on the screen, and where the view is.
+  const look = (): Promise<{ dolls: number[]; left: number }> =>
+    page.evaluate(() => {
+      const app = (window as any).__buttonbrook;
+      const s = app.phaser.scene.getScene('play');
+      const g = app.game;
+      return { dolls: g.inScene(g.world.scene).filter((i: any) => i.look).map((i: any) => s.screenOf(i.uid).x), left: s.toScreen(0, 0).x };
+    });
+  const places: string[] = await page.evaluate(() => (window as any).__buttonbrook.game.places().map((p: any) => p.id));
+  for (const id of places) {
+    await show(id);
+    const { dolls } = await look();
+    if (dolls.length) expect(dolls.some((x) => x > 0 && x < 1024), id).toBe(true);
+  }
+  await show(places[0]!);
+  // Drag the bare wall sideways, leave, and come back.
+  await drag(page, [{ x: 800, y: 120 }, { x: 300, y: 120 }]);
+  await page.waitForTimeout(1500);
+  const before = (await look()).left;
+  await page.click('[data-id="map"]');
+  await ready(page, 'map');
+  await show(places[0]!);
+  expect(Math.abs((await look()).left - before)).toBeLessThan(3);
+});
+
+test('unwrapping shows things flying out and the new places to tap', async ({ page }) => {
+  for (const motion of ['no-preference', 'reduce'] as const) {
+    await page.emulateMedia({ reducedMotion: motion });
+    await start(page, motion === 'reduce' ? 3 : 1);
+    await page.click('[data-id="map"]');
+    await ready(page, 'map');
+    await page.click('[data-id="store"]');
+    await ready(page, 'store');
+    await page.click('.gift[data-pack="fx_party"]');
+    await page.click('[data-id="get"]');
+    await expect(page.locator('.unwrap .flyer').first()).toBeVisible();
+    expect(await page.locator('.unwrap .flyer').count()).toBeLessThanOrEqual(10);
+    const places = page.locator('.unwrap .place');
+    const scene = (await places.first().getAttribute('data-scene'))!;
+    // Once it has finished popping up, it is a big thing to tap.
+    await expect.poll(async () => (await places.first().boundingBox())!.width).toBeGreaterThanOrEqual(88);
+    await places.first().click();
+    await ready(page, 'play');
+    expect(await page.evaluate(() => (window as any).__buttonbrook.game.world.scene)).toBe(scene);
   }
 });

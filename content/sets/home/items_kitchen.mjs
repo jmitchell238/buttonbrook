@@ -77,7 +77,7 @@ export default [
   item('home_soup', 'Bowl of soup', [124, 100], soup, ['kitchen', 'food', 'dish'], food(1), { pad: 130 }),
   item('home_soup_pot', 'Soup pot', [164, 96], soupPot, ['kitchen', 'dish', 'cooking', 'tool'], { cook: 'boil', surface: [[-40, 40, -90]] }),
   item('home_toaster', 'Toaster', [150, 102], toaster, ['kitchen', 'machine', 'cooking'],
-    { cook: 'bake', container: { slots: [[-27, -70], [27, -70]], accepts: ['food', 'baking'] } }, { layers: { front: toasterBody } }),
+    { cook: 'toast', container: { slots: [[-27, -70], [27, -70]], accepts: ['food', 'baking'] } }, { layers: { front: toasterBody } }),
   item('home_juice', 'Juice', [86, 134], juice('#f2a23c', 82), ['kitchen', 'drink', 'dish', 'sweet'], { drink: true, weight: 'light' }),
   item('home_cocoa_tin', 'Cocoa tin', [78, 136], cocoaTin, ['kitchen', 'sweet'], { tap: { sound: 'clink' }, weight: 'light' }),
   item('home_cookie_jar', 'Cookie jar', [110, 136], cookieJar, ['kitchen', 'container'], { source: { gives: 'home_cookie', max: 5 }, tap: { sound: 'china' } }),

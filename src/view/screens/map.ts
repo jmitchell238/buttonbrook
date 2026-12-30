@@ -5,6 +5,7 @@ import { Screen } from './screen';
 
 export class MapScene extends Screen {
   private grid?: VirtualList;
+  private hint: () => void = () => undefined;
 
   constructor() {
     super('map');
@@ -12,7 +13,11 @@ export class MapScene extends Screen {
 
   create(): void {
     this.setup('map');
-    const places = this.app.game!.places();
+    const game = this.app.game!;
+    const fresh = (id: string): boolean => !game.world.visited.includes(id);
+    // A new pack's places come first until they have been visited.
+    const arrived = new Set(Object.values(game.content.packs).flatMap((p) => p.scenes).filter(fresh));
+    const places = [...game.places()].sort((a, b) => Number(arrived.has(b.id)) - Number(arrived.has(a.id)));
     const cell = (): [number, number] => {
       const w = this.app.width;
       const across = w < 520 ? 2 : w < 900 ? 3 : 4;
@@ -37,24 +42,24 @@ export class MapScene extends Screen {
             this.app.audio.play('rustle');
             this.app.show('play', { scene: scene.id });
           } });
-          const stand = (): void => {
-            const s = h('span', { class: 'ph' });
-            s.innerHTML = svgIcon('home');
-            // Color is not the only difference: each stand-in patch carries its own count of stitches.
-            b.replaceChildren(s, h('span', { class: 'patch-name' }, scene.name));
-          };
-          // The place's own picture, else the patch its set drew, else the signpost with the name under it.
-          const frame = [`ui/place_${scene.id}`, `patch/${scene.id}`, 'ui/place_new'].find((f) => this.app.art.box(f));
-          if (!frame) stand();
-          else {
-            b.append(this.app.art.picture(frame, side - 16, frame.startsWith('patch/') ? scene.sets : ['ui'], stand));
-            if (frame === 'ui/place_new') b.append(h('span', { class: 'patch-name over' }, scene.name));
+          b.append(...this.placePicture(scene, side - 16));
+          if (fresh(scene.id)) {
+            const star = h('span', { class: 'new' });
+            star.innerHTML = '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6l11 33 33 11-33 11-11 33-11-33-33-11 33-11z" fill="#ffe28a" stroke="#5b3a52" stroke-width="7" stroke-linejoin="round"/></svg>';
+            b.append(star);
           }
           return h('div', { class: 'cell', style: `width:${cell()[0]}px;height:${cell()[1]}px` }, b);
         },
       });
-      holder.append(this.grid.el);
+      // A soft arrow while there are places further down.
+      const more = h('span', { class: 'scroll-hint', 'aria-hidden': 'true' });
+      more.innerHTML = svgIcon('go');
+      const el = this.grid.el;
+      this.hint = (): void => void (more.hidden = el.scrollTop + el.clientHeight >= el.scrollHeight - 12);
+      el.addEventListener('scroll', this.hint, { passive: true });
+      holder.append(el, more);
       this.grid.set(places.length);
+      requestAnimationFrame(() => this.hint());
       this.root.dataset.ready = '1';
     });
   }
@@ -62,5 +67,6 @@ export class MapScene extends Screen {
   override layout(): void {
     super.layout();
     this.grid?.refresh();
+    this.hint();
   }
 }

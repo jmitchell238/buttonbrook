@@ -962,7 +962,7 @@
    "parts": {
     "wear": "hand",
     "tap": {
-     "sound": "tweet",
+     "sound": "hoot",
      "effect": "hearts"
     },
     "weight": "light"
@@ -2297,7 +2297,7 @@
    },
    "then": [
     {
-     "sound": "tweet"
+     "sound": "hoot"
     },
     {
      "effect": "hearts"

@@ -127,7 +127,7 @@ const starWand = item('sky_star_wand', 'Wishing wand', [90, 150], { base: f => w
 /* ---------- friends of the night ---------- */
 const owl = f => f.shade(0, -2, 40, 7) + f.path('M-38-44q-6-60 6-70l14 10q18-8 36 0l14-10q12 10 6 70q-4 40-38 40t-38-40z', '#a9785a') + f.oval(0, -34, 23, 27, C.cream) + f.line('M-10-42q5 5 10 0t10 0M-10-28q5 5 10 0t10 0', C.woodDark, 2.4) +
   f.path('M-36-58q-14 30 8 44q6-24 2-42zM36-58q14 30-8 44q-6-24-2-42z', C.woodDark) + f.oval(-15, -80, 16, 16, C.cream) + f.oval(15, -80, 16, 16, C.cream) + awake(f, 0, -81, 15).replace(/<path[^>]*stroke="#3d2a40"[^>]*\/>/, '') + f.path('M-7-71h14l-7 13z', C.honey, 1.4) + f.path('M-22-6h14l-7 8zM8-6h14l-7 8z', C.honey, 1.2);
-const feltOwl = item('sky_owl', 'Little felt owl', [90, 120], owl, ['animal', 'toy', 'soft'], { wear: 'hand', tap: { sound: 'tweet', effect: 'hearts' }, ...light });
+const feltOwl = item('sky_owl', 'Little felt owl', [90, 120], owl, ['animal', 'toy', 'soft'], { wear: 'hand', tap: { sound: 'hoot', effect: 'hearts' }, ...light });
 const house = (f, open) => f.shade(0, -2, 66, 9) + f.rect(-56, -130, 112, 128, 14, C.teal, 1) + f.path('M-74-122L0-182l74 60q-6 12-18 6L0-160l-56 44q-12 6-18-6z', C.berry) + f.path('M-56-124L0-170l56 46z', C.teal, 0) +
   (open ? f.rect(-38, -112, 76, 100, 30, '#4a3350') : f.rect(-38, -112, 76, 100, 30, C.wood, 1) + f.button(22, -60, 7, C.honey) + moon(f, -6, -76, 16));
 const owlHouse = item('sky_owl_house', 'Owl house', [150, 184], { base: f => house(f, false), open: f => house(f, true) + f.at(52, 0, f.rect(-10, -112, 22, 100, 9, C.wood, 1)) + twinkle(f, -72, -150, 11) },

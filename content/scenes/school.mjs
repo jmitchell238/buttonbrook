@@ -60,6 +60,7 @@ export default {
   theme: 'day',
   ambient: 'indoor',
   lights: LIGHTS,
+  board: [[920, 170, 1620, 590]], // the chalkboard
   backdrop: (f, time) => room(f) + f.wash(W, H, time, LIGHTS) + windowArt(f, time) +
     (time === 'night' ? [420, 1800].map(x => f.glow(x, 214, 120, '#ffd998', .7)).join('') : ''),
   patch: f => f.rect(6, 6, 208, 208, 34, '#f8ecc9', 1) + f.rect(20, 156, 180, 44, 14, '#dcae78') + f.rect(32, 36, 156, 104, 12, '#b57c52') + f.rect(44, 48, 132, 80, 6, '#47705f') + f.line('M62 110v-26l18-16l18 16v26z', '#f6f4ec', 4) + f.star(142, 80, 20, '#e9bd57') +

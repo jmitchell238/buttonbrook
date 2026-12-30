@@ -299,7 +299,7 @@
     "bakery-1.webp",
     "bakery-1.json"
    ],
-   "bytes": 612407
+   "bytes": 612443
   },
   {
    "id": "christmas",
@@ -336,7 +336,7 @@
     "dolls_christmas-0.webp",
     "dolls_christmas-0.json"
    ],
-   "bytes": 1207863
+   "bytes": 1207867
   },
   {
    "id": "christmas_village",
@@ -419,7 +419,7 @@
     "dolls_clinic-0.webp",
     "dolls_clinic-0.json"
    ],
-   "bytes": 898546
+   "bytes": 900022
   },
   {
    "id": "dolls",
@@ -494,7 +494,7 @@
     "home-3.webp",
     "home-3.json"
    ],
-   "bytes": 1156335
+   "bytes": 1156356
   },
   {
    "id": "market",
@@ -605,7 +605,7 @@
     "dolls_new_year_sky-0.webp",
     "dolls_new_year_sky-0.json"
    ],
-   "bytes": 1582340
+   "bytes": 1582338
   },
   {
    "id": "outdoors",
@@ -642,7 +642,7 @@
     "outdoors-2.webp",
     "outdoors-2.json"
    ],
-   "bytes": 1029642
+   "bytes": 1029641
   },
   {
    "id": "school",
@@ -718,25 +718,22 @@
      "name": "ui-0",
      "image": "ui-0.webp",
      "data": "ui-0.json",
-     "w": 2044,
-     "h": 2047
-    },
-    {
-     "name": "ui-1",
-     "image": "ui-1.webp",
-     "data": "ui-1.json",
-     "w": 2035,
-     "h": 1339
+     "w": 2047,
+     "h": 1353
     }
    ],
    "files": [
     "data/ui.json",
     "ui-0.webp",
     "ui-0.json",
-    "ui-1.webp",
-    "ui-1.json"
+    "ui_start-0.webp",
+    "ui_start-0.json",
+    "ui_start-1.webp",
+    "ui_start-1.json",
+    "ui_store-0.webp",
+    "ui_store-0.json"
    ],
-   "bytes": 576915
+   "bytes": 732615
   }
  ],
  "scenes": [
@@ -816,7 +813,7 @@
     "scene-bathroom-night-1.webp",
     "scene-bathroom-night-2.webp"
    ],
-   "bytes": 172021
+   "bytes": 172179
   },
   {
    "id": "garden",
@@ -920,7 +917,7 @@
     "scene-school-night-1.webp",
     "scene-school-night-2.webp"
    ],
-   "bytes": 353790
+   "bytes": 353862
   },
   {
    "id": "clinic",
@@ -972,7 +969,7 @@
     "scene-brook_park-night-1.webp",
     "scene-brook_park-night-2.webp"
    ],
-   "bytes": 379610
+   "bytes": 379538
   },
   {
    "id": "market",
@@ -1193,7 +1190,7 @@
     "scene-snowy_square-night-1.webp",
     "scene-snowy_square-night-2.webp"
    ],
-   "bytes": 3146186
+   "bytes": 3146190
   },
   {
    "id": "new_year",
@@ -1282,7 +1279,7 @@
     "scene-rooftop-night-1.webp",
     "scene-rooftop-night-2.webp"
    ],
-   "bytes": 3297918
+   "bytes": 3297916
   }
  ],
  "order": [

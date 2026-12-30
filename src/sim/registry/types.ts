@@ -7,6 +7,8 @@ export interface PartKind<V = any> {
   key: string;
   /** Lower goes first when an item has several parts. */
   order: number;
+  /** The engine reads this part itself: it has no behaviour of its own. */
+  marker?: boolean;
   /** A tap on the thing. Return true when something happened. */
   tap?(game: Game, inst: Inst, value: V, scene: string): boolean;
   /** Something dropped straight onto the thing. Return true when it has found its place there. */

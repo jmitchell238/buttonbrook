@@ -699,7 +699,7 @@
     "bounce": true,
     "weight": "light",
     "tap": {
-     "sound": "boing",
+     "sound": "croak",
      "effect": "hearts"
     }
    },
@@ -2733,7 +2733,7 @@
      "consume": "item"
     },
     {
-     "sound": "magic"
+     "sound": "hoot"
     },
     {
      "effect": "sparkle"

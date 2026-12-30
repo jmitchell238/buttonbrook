@@ -380,7 +380,7 @@
     "wear": "hand",
     "weight": "light",
     "tap": {
-     "sound": "boing"
+     "sound": "croak"
     }
    },
    "states": [

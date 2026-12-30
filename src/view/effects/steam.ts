@@ -1,3 +1,4 @@
 import type { Effect } from './types';
 
-export default { id: 'steam', count: 3, make: (_i, r) => ({ shape: 'dot', color: 0xffffff, alpha: 0.6, x: (r() - 0.5) * 50, y: r() * -20, vx: (r() - 0.5) * 40, vy: -80 - r() * 40, size: 34, grow: 1.2, life: 1.3 }) } satisfies Effect;
+/** Two small soft wisps that rise a little way and are gone within a second. */
+export default { id: 'steam', count: 2, make: (_i, r) => ({ shape: 'puff', color: 0xffffff, alpha: 0.5, x: (r() - 0.5) * 24, y: r() * -6, vx: (r() - 0.5) * 12, vy: -30 - r() * 18, size: 18, grow: 0.8, life: 0.9 }) } satisfies Effect;

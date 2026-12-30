@@ -3,8 +3,8 @@
 import { sky, hills, town, front } from './lib/town.mjs';
 
 export default [
-  { name: 'start_sky', size: [2400, 1200], scale: .7, art: sky },
-  { name: 'start_hills', size: [2400, 700], scale: .75, art: hills },
-  { name: 'start_town', size: [2400, 660], scale: .85, art: town },
-  { name: 'start_front', size: [2400, 320], scale: .85, art: front },
+  { sheet: 'start', name: 'start_sky', size: [2400, 1200], scale: .7, art: sky },
+  { sheet: 'start', name: 'start_hills', size: [2400, 700], scale: .75, art: hills },
+  { sheet: 'start', name: 'start_town', size: [2400, 660], scale: .85, art: town },
+  { sheet: 'start', name: 'start_front', size: [2400, 320], scale: .85, art: front },
 ];

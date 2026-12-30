@@ -2,7 +2,7 @@
 import { BASKET_SIZE } from './geometry';
 import type { Content, Inst, World } from './types';
 
-export const SCHEMA = 1;
+export const SCHEMA = 2;
 
 export interface SaveData {
   app: 'buttonbrook';
@@ -13,7 +13,13 @@ export interface SaveData {
 
 /** upgrades[n] turns a version n save into version n + 1. Keep a sample save of each released version in the tests. */
 export type Upgrades = Record<number, (data: any) => any>;
-export const UPGRADES: Upgrades = {};
+export const UPGRADES: Upgrades = {
+  // Pip used to look worried all the time, and children thought he was scared. Happens once, so the chilly face can still be chosen.
+  1: (data) => {
+    for (const i of Object.values(data.world.things ?? {}) as Inst[]) if (i.look?.name === 'Pip' && i.look.face === 'brr') i.look.face = 'happy';
+    return data;
+  },
+};
 
 export class NewerSaveError extends Error {
   constructor() {

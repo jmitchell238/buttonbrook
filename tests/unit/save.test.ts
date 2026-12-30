@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { Game, newWorld } from '../../src/sim/game';
-import { DamagedSaveError, NewerSaveError, checksum, deserialize, serialize } from '../../src/sim/save';
+import { DamagedSaveError, NewerSaveError, SCHEMA, checksum, deserialize, serialize } from '../../src/sim/save';
 import { fixture } from '../fixtures/content';
 
 const content = fixture();
@@ -16,14 +16,22 @@ describe('saving', () => {
     expect(deserialize(serialize(w), content)).toEqual(JSON.parse(JSON.stringify(w)));
   });
   it('upgrades an older version one step at a time', () => {
-    const text = serialize(world());
+    const text = serialize(world()).replace(`"schema":${SCHEMA}`, '"schema":1');
     const out = deserialize(text, content, { 1: (d) => ({ ...d, world: { ...d.world, time: 'dusk' } }), 2: (d) => ({ ...d, world: { ...d.world, scene: 'bedroom' } }) }, 3);
     expect(out.time).toBe('dusk');
     expect(out.scene).toBe('bedroom');
   });
+  it('cheers Pip up once in games from version 1, and leaves a chilly face chosen later', () => {
+    const w = world();
+    const doll = Object.values(w.things).find((i) => i.look)!;
+    Object.assign(doll.look!, { name: 'Pip', face: 'brr' });
+    const now = serialize(w);
+    expect(deserialize(now.replace(`"schema":${SCHEMA}`, '"schema":1'), content).things[doll.uid]!.look!.face).toBe('happy');
+    expect(deserialize(now, content).things[doll.uid]!.look!.face).toBe('brr');
+  });
   it('refuses a newer or damaged save', () => {
     const text = serialize(world());
-    expect(() => deserialize(text.replace('"schema":1', '"schema":99'), content)).toThrow(NewerSaveError);
+    expect(() => deserialize(text.replace(`"schema":${SCHEMA}`, '"schema":99'), content)).toThrow(NewerSaveError);
     expect(() => deserialize(text.slice(0, 100), content)).toThrow(DamagedSaveError);
     expect(() => deserialize('{}', content)).toThrow(DamagedSaveError);
   });

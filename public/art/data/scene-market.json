@@ -1,0 +1,319 @@
+{
+ "format": 1,
+ "set": "market",
+ "scenes": [
+  {
+   "id": "market",
+   "name": "Market square",
+   "width": 2800,
+   "sets": [
+    "market"
+   ],
+   "theme": "day",
+   "place": [
+    {
+     "item": "balloon_stand",
+     "x": 100,
+     "y": 930
+    },
+    {
+     "item": "fruit_stall",
+     "x": 450,
+     "y": 884
+    },
+    {
+     "item": "veg_stall",
+     "x": 1000,
+     "y": 884
+    },
+    {
+     "item": "honey_stall",
+     "x": 1550,
+     "y": 884
+    },
+    {
+     "item": "fountain",
+     "x": 2060,
+     "y": 900
+    },
+    {
+     "item": "puppet_stand",
+     "x": 2470,
+     "y": 884
+    },
+    {
+     "item": "street_lamp",
+     "x": 2730,
+     "y": 930,
+     "state": "on"
+    },
+    {
+     "item": "orange",
+     "x": 300,
+     "y": 672
+    },
+    {
+     "item": "pear",
+     "x": 390,
+     "y": 672
+    },
+    {
+     "item": "pineapple",
+     "x": 500,
+     "y": 672
+    },
+    {
+     "item": "grapes",
+     "x": 600,
+     "y": 672
+    },
+    {
+     "item": "tomato",
+     "x": 840,
+     "y": 672
+    },
+    {
+     "item": "cabbage",
+     "x": 945,
+     "y": 672
+    },
+    {
+     "item": "broccoli",
+     "x": 1060,
+     "y": 672
+    },
+    {
+     "item": "bell_pepper",
+     "x": 1160,
+     "y": 672
+    },
+    {
+     "item": "honey_jar",
+     "x": 1390,
+     "y": 672
+    },
+    {
+     "item": "honeycomb",
+     "x": 1520,
+     "y": 672
+    },
+    {
+     "item": "round_cheese",
+     "x": 1665,
+     "y": 672
+    },
+    {
+     "item": "market_scales",
+     "x": 1280,
+     "y": 985
+    },
+    {
+     "item": "crate",
+     "x": 870,
+     "y": 1100,
+     "has": [
+      "sweetcorn",
+      "aubergine",
+      "onion"
+     ]
+    },
+    {
+     "item": "pumpkin",
+     "x": 1020,
+     "y": 1130
+    },
+    {
+     "item": "market_basket",
+     "x": 1190,
+     "y": 1105,
+     "has": [
+      "banana",
+      "cherries"
+     ]
+    },
+    {
+     "item": "toy_drum",
+     "x": 1340,
+     "y": 1110
+    },
+    {
+     "item": "market_bench",
+     "x": 1700,
+     "y": 1070
+    },
+    {
+     "item": "guitar",
+     "x": 1890,
+     "y": 1100
+    },
+    {
+     "item": "market_cat",
+     "x": 2030,
+     "y": 1120
+    },
+    {
+     "item": "pigeon",
+     "x": 2180,
+     "y": 1040
+    },
+    {
+     "item": "flower_cart",
+     "x": 2500,
+     "y": 1140
+    },
+    {
+     "item": "seed_pot",
+     "x": 1455,
+     "y": 1135
+    },
+    {
+     "item": "busy_bee",
+     "x": 2290,
+     "y": 1010
+    },
+    {
+     "item": "market_coin",
+     "x": 1980,
+     "y": 1000
+    },
+    {
+     "item": "straw_hat",
+     "x": 560,
+     "y": 1150
+    },
+    {
+     "item": "wagon",
+     "x": 200,
+     "y": 1140,
+     "has": [
+      "watermelon",
+      "potted_sunflower"
+     ]
+    }
+   ],
+   "dolls": [
+    "marlo",
+    "fig"
+   ],
+   "lights": [
+    [
+     2730,
+     380,
+     480,
+     "#ffd27a"
+    ],
+    [
+     440,
+     520,
+     330,
+     "#ffc870"
+    ],
+    [
+     990,
+     520,
+     330,
+     "#ffc870"
+    ],
+    [
+     1540,
+     520,
+     330,
+     "#ffc870"
+    ],
+    [
+     2470,
+     620,
+     280,
+     "#ffd998"
+    ]
+   ],
+   "ambient": "garden",
+   "order": 10,
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "market": {
+   "day": [
+    {
+     "file": "scene-market-day-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-market-day-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-market-day-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-market-dusk-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-market-dusk-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-market-dusk-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-market-night-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-market-night-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-market-night-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/market": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_market-0"
+  }
+ },
+ "sheets": {
+  "map_market": [
+   {
+    "name": "map_market-0",
+    "image": "map_market-0.webp",
+    "data": "map_market-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ]
+ }
+}

@@ -1,0 +1,2806 @@
+{
+ "format": 1,
+ "set": "shop",
+ "items": [
+  {
+   "id": "shop_ballet_shoes",
+   "name": "Ballet shoes",
+   "set": "shop",
+   "size": [
+    118,
+    52
+   ],
+   "tags": [
+    "shop",
+    "wearable",
+    "shop_shoe"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "dress": {
+     "kind": "shoes",
+     "piece": "shop_ballet"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_beads",
+   "name": "Bead necklace",
+   "set": "shop",
+   "size": [
+    112,
+    84
+   ],
+   "tags": [
+    "shop",
+    "wearable",
+    "decoration"
+   ],
+   "parts": {
+    "wear": "neck",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_bell",
+   "name": "Counter bell",
+   "set": "shop",
+   "size": [
+    82,
+    72
+   ],
+   "tags": [
+    "shop",
+    "tool"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "bell",
+     "effect": "notes"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_beret",
+   "name": "Red beret",
+   "set": "shop",
+   "size": [
+    120,
+    78
+   ],
+   "tags": [
+    "shop",
+    "wearable",
+    "clothing"
+   ],
+   "parts": {
+    "wear": "hat",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_boa",
+   "name": "Fluffy boa",
+   "set": "shop",
+   "size": [
+    152,
+    82
+   ],
+   "tags": [
+    "shop",
+    "wearable",
+    "soft"
+   ],
+   "parts": {
+    "wear": "neck",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_boater",
+   "name": "Boating hat",
+   "set": "shop",
+   "size": [
+    144,
+    68
+   ],
+   "tags": [
+    "shop",
+    "wearable",
+    "clothing"
+   ],
+   "parts": {
+    "wear": "hat",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_booth",
+   "name": "Changing booth",
+   "set": "shop",
+   "size": [
+    336,
+    630
+   ],
+   "tags": [
+    "shop",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": 0,
+      "y": -148,
+      "pose": "sit"
+     }
+    ],
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "shop_bow",
+   "name": "Ribbon bow",
+   "set": "shop",
+   "size": [
+    138,
+    62
+   ],
+   "tags": [
+    "shop",
+    "wearable",
+    "fabric",
+    "decoration"
+   ],
+   "parts": {
+    "wear": "neck",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_button",
+   "name": "Big button",
+   "set": "shop",
+   "size": [
+    62,
+    62
+   ],
+   "tags": [
+    "shop",
+    "round"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "ting"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_button_jar",
+   "name": "Button jar",
+   "set": "shop",
+   "size": [
+    94,
+    104
+   ],
+   "tags": [
+    "shop",
+    "container"
+   ],
+   "parts": {
+    "source": {
+     "gives": "shop_button",
+     "max": 6
+    },
+    "tap": {
+     "sound": "clink"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_button_mouse",
+   "name": "Button mouse",
+   "set": "shop",
+   "size": [
+    110,
+    94
+   ],
+   "tags": [
+    "shop",
+    "toy",
+    "soft",
+    "animal"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "squeak",
+     "effect": "hearts"
+    },
+    "wear": "hand"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_coat",
+   "name": "Yellow coat",
+   "set": "shop",
+   "size": [
+    120,
+    218
+   ],
+   "tags": [
+    "shop",
+    "clothing",
+    "fabric"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "dress": {
+     "kind": "outfit",
+     "piece": "coat",
+     "color": 3
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_coin",
+   "name": "Play coin",
+   "set": "shop",
+   "size": [
+    58,
+    58
+   ],
+   "tags": [
+    "shop",
+    "money",
+    "round",
+    "toy"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "ting"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_counter",
+   "name": "Shop counter",
+   "set": "shop",
+   "size": [
+    448,
+    264
+   ],
+   "tags": [
+    "shop",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -214,
+      214,
+      -262
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_crown",
+   "name": "Dress-up crown",
+   "set": "shop",
+   "size": [
+    128,
+    86
+   ],
+   "tags": [
+    "shop",
+    "wearable",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hat",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_dungarees",
+   "name": "Dungarees",
+   "set": "shop",
+   "size": [
+    100,
+    218
+   ],
+   "tags": [
+    "shop",
+    "clothing",
+    "fabric"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "dress": {
+     "kind": "outfit",
+     "piece": "overalls",
+     "color": 2
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_form",
+   "name": "Dress stand",
+   "set": "shop",
+   "size": [
+    204,
+    428
+   ],
+   "tags": [
+    "shop",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "cloth",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "berry",
+    "blue",
+    "gold"
+   ]
+  },
+  {
+   "id": "shop_frock",
+   "name": "Dotty frock",
+   "set": "shop",
+   "size": [
+    136,
+    218
+   ],
+   "tags": [
+    "shop",
+    "clothing",
+    "fabric"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "dress": {
+     "kind": "outfit",
+     "piece": "dress",
+     "color": 0
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_frog_boots",
+   "name": "Frog wellies",
+   "set": "shop",
+   "size": [
+    124,
+    88
+   ],
+   "tags": [
+    "shop",
+    "wearable",
+    "shop_shoe"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "dress": {
+     "kind": "shoes",
+     "piece": "wellies"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_gift_bag",
+   "name": "Stripy bag",
+   "set": "shop",
+   "size": [
+    108,
+    130
+   ],
+   "tags": [
+    "shop",
+    "container",
+    "gift"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -18,
+       -60
+      ],
+      [
+       20,
+       -62
+      ]
+     ],
+     "accepts": null
+    },
+    "wear": "hand"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_handbag",
+   "name": "Handbag",
+   "set": "shop",
+   "size": [
+    112,
+    118
+   ],
+   "tags": [
+    "shop",
+    "wearable",
+    "container"
+   ],
+   "parts": {
+    "wear": "hand",
+    "container": {
+     "slots": [
+      [
+       -16,
+       -46
+      ],
+      [
+       18,
+       -48
+      ]
+     ],
+     "accepts": null
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_hat_box",
+   "name": "Hat box",
+   "set": "shop",
+   "size": [
+    160,
+    118
+   ],
+   "tags": [
+    "shop",
+    "container",
+    "gift"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -60,
+      60,
+      -102
+     ]
+    ],
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base",
+    "bunny"
+   ]
+  },
+  {
+   "id": "shop_hat_stand",
+   "name": "Hat stand",
+   "set": "shop",
+   "size": [
+    200,
+    488
+   ],
+   "tags": [
+    "shop",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       0,
+       -468
+      ],
+      [
+       -82,
+       -388
+      ],
+      [
+       82,
+       -388
+      ],
+      [
+       -90,
+       -248
+      ],
+      [
+       90,
+       -248
+      ],
+      [
+       -82,
+       -120
+      ],
+      [
+       82,
+       -120
+      ]
+     ],
+     "accepts": [
+      "wearable"
+     ]
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_iron",
+   "name": "Toy iron",
+   "set": "shop",
+   "size": [
+    112,
+    76
+   ],
+   "tags": [
+    "shop",
+    "tool"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "sizzle",
+     "effect": "steam"
+    },
+    "wear": "hand"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_iron_board",
+   "name": "Ironing board",
+   "set": "shop",
+   "size": [
+    284,
+    182
+   ],
+   "tags": [
+    "shop",
+    "furniture"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -120,
+      110,
+      -178
+     ]
+    ],
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_jumper",
+   "name": "Zigzag jumper",
+   "set": "shop",
+   "size": [
+    116,
+    218
+   ],
+   "tags": [
+    "shop",
+    "clothing",
+    "fabric"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "dress": {
+     "kind": "outfit",
+     "piece": "jumper_skirt",
+     "color": 1
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_lamp",
+   "name": "Shop lamp",
+   "set": "shop",
+   "size": [
+    126,
+    176
+   ],
+   "tags": [
+    "shop",
+    "light"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -130,
+      260,
+      "#ffd27a"
+     ]
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "shop_mask",
+   "name": "Fox mask",
+   "set": "shop",
+   "size": [
+    134,
+    80
+   ],
+   "tags": [
+    "shop",
+    "wearable",
+    "toy"
+   ],
+   "parts": {
+    "wear": "face",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_mirror",
+   "name": "Tall mirror",
+   "set": "shop",
+   "size": [
+    204,
+    500
+   ],
+   "tags": [
+    "shop",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "ting",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "shop_perfume",
+   "name": "Scent bottle",
+   "set": "shop",
+   "size": [
+    94,
+    74
+   ],
+   "tags": [
+    "shop",
+    "decoration"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "whoosh",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_pins",
+   "name": "Pin cushion",
+   "set": "shop",
+   "size": [
+    100,
+    104
+   ],
+   "tags": [
+    "shop",
+    "tool",
+    "soft"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "pop"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_plant",
+   "name": "Smiling plant",
+   "set": "shop",
+   "size": [
+    110,
+    150
+   ],
+   "tags": [
+    "shop",
+    "plant",
+    "decoration"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "giggle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_purse",
+   "name": "Coin purse",
+   "set": "shop",
+   "size": [
+    92,
+    80
+   ],
+   "tags": [
+    "shop",
+    "container"
+   ],
+   "parts": {
+    "source": {
+     "gives": "shop_coin",
+     "max": 5
+    },
+    "tap": {
+     "sound": "clink"
+    },
+    "wear": "hand"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_radio",
+   "name": "Radio",
+   "set": "shop",
+   "size": [
+    146,
+    130
+   ],
+   "tags": [
+    "shop",
+    "music",
+    "machine"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "music",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "shop_rail",
+   "name": "Clothes rail",
+   "set": "shop",
+   "size": [
+    496,
+    468
+   ],
+   "tags": [
+    "shop",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -156,
+       -200
+      ],
+      [
+       -52,
+       -200
+      ],
+      [
+       52,
+       -200
+      ],
+      [
+       156,
+       -200
+      ]
+     ],
+     "accepts": [
+      "clothing"
+     ]
+    },
+    "tap": {
+     "sound": "clink"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_red_boots",
+   "name": "Red boots",
+   "set": "shop",
+   "size": [
+    124,
+    82
+   ],
+   "tags": [
+    "shop",
+    "wearable",
+    "shop_shoe"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "dress": {
+     "kind": "shoes",
+     "piece": "boots"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_roll_berry",
+   "name": "Spotty fabric",
+   "set": "shop",
+   "size": [
+    156,
+    80
+   ],
+   "tags": [
+    "shop",
+    "fabric",
+    "shop_cloth",
+    "soft"
+   ],
+   "parts": {},
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_roll_blue",
+   "name": "Stripy fabric",
+   "set": "shop",
+   "size": [
+    156,
+    80
+   ],
+   "tags": [
+    "shop",
+    "fabric",
+    "shop_cloth",
+    "soft"
+   ],
+   "parts": {},
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_roll_gold",
+   "name": "Starry fabric",
+   "set": "shop",
+   "size": [
+    156,
+    80
+   ],
+   "tags": [
+    "shop",
+    "fabric",
+    "shop_cloth",
+    "soft"
+   ],
+   "parts": {},
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_roll_rack",
+   "name": "Fabric shelves",
+   "set": "shop",
+   "size": [
+    308,
+    328
+   ],
+   "tags": [
+    "shop",
+    "furniture",
+    "wall"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -140,
+      140,
+      -302
+     ],
+     [
+      -140,
+      140,
+      -166
+     ],
+     [
+      -140,
+      140,
+      -30
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_scissors",
+   "name": "Play scissors",
+   "set": "shop",
+   "size": [
+    126,
+    72
+   ],
+   "tags": [
+    "shop",
+    "tool"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "snip"
+    },
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_sewing_desk",
+   "name": "Sewing machine table",
+   "set": "shop",
+   "size": [
+    336,
+    384
+   ],
+   "tags": [
+    "shop",
+    "furniture",
+    "sewing"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      40,
+      158,
+      -222
+     ]
+    ],
+    "tap": {
+     "sound": "sew",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_shades",
+   "name": "Big sunglasses",
+   "set": "shop",
+   "size": [
+    136,
+    54
+   ],
+   "tags": [
+    "shop",
+    "wearable"
+   ],
+   "parts": {
+    "wear": "face",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_shoe_box",
+   "name": "Shoe box",
+   "set": "shop",
+   "size": [
+    150,
+    108
+   ],
+   "tags": [
+    "shop",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       0,
+       -30
+      ]
+     ],
+     "accepts": [
+      "shop_shoe"
+     ],
+     "opens": true
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "shop_shoe_shelf",
+   "name": "Shoe shelf",
+   "set": "shop",
+   "size": [
+    288,
+    386
+   ],
+   "tags": [
+    "shop",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -106,
+      106,
+      -384
+     ],
+     [
+      -106,
+      106,
+      -252
+     ],
+     [
+      -106,
+      106,
+      -140
+     ],
+     [
+      -106,
+      106,
+      -28
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_stool",
+   "name": "Round stool",
+   "set": "shop",
+   "size": [
+    134,
+    130
+   ],
+   "tags": [
+    "shop",
+    "furniture"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -56,
+      56,
+      -122
+     ]
+    ],
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_tape",
+   "name": "Measuring tape",
+   "set": "shop",
+   "size": [
+    118,
+    70
+   ],
+   "tags": [
+    "shop",
+    "tool"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "zip"
+    },
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_threads",
+   "name": "Thread basket",
+   "set": "shop",
+   "size": [
+    150,
+    108
+   ],
+   "tags": [
+    "shop",
+    "fabric",
+    "container"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "sew"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_till",
+   "name": "Play till",
+   "set": "shop",
+   "size": [
+    150,
+    118
+   ],
+   "tags": [
+    "shop",
+    "toy",
+    "machine"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "ting"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "shop_trunk",
+   "name": "Dressing-up trunk",
+   "set": "shop",
+   "size": [
+    254,
+    176
+   ],
+   "tags": [
+    "shop",
+    "container",
+    "furniture"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -70,
+       -84
+      ],
+      [
+       0,
+       -90
+      ],
+      [
+       70,
+       -84
+      ],
+      [
+       -36,
+       -66
+      ],
+      [
+       38,
+       -66
+      ]
+     ],
+     "accepts": null,
+     "opens": true
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "shop_wand",
+   "name": "Star wand",
+   "set": "shop",
+   "size": [
+    116,
+    144
+   ],
+   "tags": [
+    "shop",
+    "wearable",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "magic",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "shop_wings",
+   "name": "Dress-up wings",
+   "set": "shop",
+   "size": [
+    178,
+    114
+   ],
+   "tags": [
+    "shop",
+    "wearable",
+    "toy"
+   ],
+   "parts": {
+    "wear": "back",
+    "weight": "light",
+    "tap": {
+     "sound": "whoosh",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "priority": 0,
+   "id": "shop_abracadabra",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "shop_wand"
+    },
+    "on": {
+     "id": "shop_hat_box"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "bunny"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "confetti"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_admire",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "wearable"
+    },
+    "on": {
+     "id": "shop_mirror"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_admire_clothes",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clothing"
+    },
+    "on": {
+     "id": "shop_mirror"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_bare_form",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "shop_form"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "base"
+    },
+    {
+     "sound": "cloth"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_button_mouse",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "shop_button"
+    },
+    "on": {
+     "id": "shop_sewing_desk"
+    }
+   },
+   "then": [
+    {
+     "make": "shop_button_mouse"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "sew"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_gown_berry",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "shop_roll_berry"
+    },
+    "on": {
+     "id": "shop_form"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "berry"
+    },
+    {
+     "sound": "cloth"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_gown_blanket",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "blanket"
+    },
+    "on": {
+     "id": "shop_form"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "blue"
+    },
+    {
+     "sound": "cloth"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_gown_blue",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "shop_roll_blue"
+    },
+    "on": {
+     "id": "shop_form"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "blue"
+    },
+    {
+     "sound": "cloth"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_gown_gold",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "shop_roll_gold"
+    },
+    "on": {
+     "id": "shop_form"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "gold"
+    },
+    {
+     "sound": "cloth"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_hide_bunny",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "shop_hat_box"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "base"
+    },
+    {
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_magic_wand",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "shop_wand"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "fireworks"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_measure",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "shop_tape"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "zip"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "wink"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_new_clothes",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clothing"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "rustle"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_new_shoes",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "shop_shoe"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "boing"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_pay",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "money"
+    },
+    "on": {
+     "id": "shop_till"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "ting"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_press",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "shop_iron"
+    },
+    "on": {
+     "tag": "fabric"
+    }
+   },
+   "then": [
+    {
+     "set": "on",
+     "quality": "warm"
+    },
+    {
+     "sound": "sizzle"
+    },
+    {
+     "effect": "steam"
+    },
+    {
+     "react": "calm"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_pretend_snip",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "shop_scissors"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "snip"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "silly"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_smell_nice",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "shop_perfume"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "whoosh"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_snip_bow",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "shop_scissors"
+    },
+    "on": {
+     "tag": "shop_cloth"
+    }
+   },
+   "then": [
+    {
+     "make": "shop_bow"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "snip"
+    },
+    {
+     "effect": "confetti"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "shop_stitch",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "fabric"
+    },
+    "on": {
+     "id": "shop_sewing_desk"
+    }
+   },
+   "then": [
+    {
+     "sound": "sew"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "type": "extra",
+   "id": "shop_fairy_wings",
+   "name": "Fairy wings",
+   "wear": "back",
+   "set": "shop",
+   "layers": [
+    "back",
+    "front"
+   ]
+  },
+  {
+   "type": "extra",
+   "id": "shop_tape_scarf",
+   "name": "Tailor's tape",
+   "wear": "neck",
+   "set": "shop",
+   "layers": [
+    "front"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "shop_big_bow",
+   "name": "Big head bow",
+   "set": "shop",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "shop_button_beret",
+   "name": "Button beret",
+   "set": "shop",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "shop_feather_hat",
+   "name": "Feather hat",
+   "set": "shop",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "shop_patchwork",
+   "name": "Patchwork dress",
+   "color": "#e0a14a",
+   "set": "shop",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "shop_pinafore",
+   "name": "Pocket pinafore",
+   "color": "#4f9a95",
+   "set": "shop",
+   "layers": [
+    "under",
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "shop_sailor",
+   "name": "Sailor suit",
+   "color": "#5a74b8",
+   "set": "shop",
+   "layers": [
+    "under",
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg",
+    "legDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "shop_star_gown",
+   "name": "Starry gown",
+   "color": "#7a68b8",
+   "set": "shop",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "shop_tutu",
+   "name": "Dancing tutu",
+   "color": "#f09ac0",
+   "set": "shop",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "shop_ballet",
+   "name": "Ballet shoes",
+   "set": "shop",
+   "layers": [
+    "shoe"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "shop_star_boots",
+   "name": "Star boots",
+   "set": "shop",
+   "layers": [
+    "shoe"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "id": "posy",
+   "name": "Posy",
+   "size": "grownup",
+   "head": "person_soft",
+   "skin": "#a26c4d",
+   "hair": "puffs",
+   "hairColor": "#3b2a2c",
+   "face": "happy",
+   "outfit": "shop_pinafore",
+   "outfitColor": "#4f9a95",
+   "shoes": "mary_janes"
+  }
+ ],
+ "ui": [],
+ "frames": {
+  "doll/extra/shop_fairy_wings/back": {
+   "x": -183.333,
+   "y": -299.333,
+   "w": 366.667,
+   "h": 216.667,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/extra/shop_fairy_wings/front": {
+   "x": -46,
+   "y": -234,
+   "w": 92,
+   "h": 72,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/extra/shop_tape_scarf/front": {
+   "x": -55.333,
+   "y": -245.333,
+   "w": 110.667,
+   "h": 144.667,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/hat/shop_big_bow/main": {
+   "x": -80,
+   "y": -398,
+   "w": 160,
+   "h": 68.667,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/hat/shop_button_beret/main": {
+   "x": -82,
+   "y": -400.667,
+   "w": 167.333,
+   "h": 72.667,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/hat/shop_feather_hat/main": {
+   "x": -101.333,
+   "y": -453.333,
+   "w": 202.667,
+   "h": 126.667,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_patchwork/detail": {
+   "x": -77.333,
+   "y": -234,
+   "w": 148,
+   "h": 177.333,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_patchwork/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_patchwork/sleeveDetail": {
+   "x": -110,
+   "y": -178,
+   "w": 60,
+   "h": 74,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_patchwork/torso": {
+   "x": -88.667,
+   "y": -239.333,
+   "w": 177.333,
+   "h": 196.667,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_pinafore/detail": {
+   "x": -71.333,
+   "y": -234.667,
+   "w": 138,
+   "h": 183.333,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_pinafore/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_pinafore/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_pinafore/torso": {
+   "x": -72.667,
+   "y": -201.333,
+   "w": 149.333,
+   "h": 162,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_pinafore/under": {
+   "x": -67.333,
+   "y": -239.333,
+   "w": 134.667,
+   "h": 166,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_sailor/detail": {
+   "x": -66,
+   "y": -233.333,
+   "w": 132,
+   "h": 124,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_sailor/leg": {
+   "x": -44.667,
+   "y": -69.333,
+   "w": 35.333,
+   "h": 22.667,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_sailor/legDetail": {
+   "x": -44.667,
+   "y": -34,
+   "w": 35.333,
+   "h": 8,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_sailor/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_sailor/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_sailor/torso": {
+   "x": -69.333,
+   "y": -239.333,
+   "w": 138.667,
+   "h": 142.667,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_sailor/under": {
+   "x": -67.333,
+   "y": -119.333,
+   "w": 134.667,
+   "h": 68.667,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_star_gown/detail": {
+   "x": -71.333,
+   "y": -236,
+   "w": 139.333,
+   "h": 192,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_star_gown/sleeve": {
+   "x": -76.667,
+   "y": -232,
+   "w": 55.333,
+   "h": 52,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_star_gown/sleeveDetail": {
+   "x": -76,
+   "y": -198,
+   "w": 40,
+   "h": 15.333,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_star_gown/torso": {
+   "x": -96.667,
+   "y": -239.333,
+   "w": 193.333,
+   "h": 232.667,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_tutu/detail": {
+   "x": -70,
+   "y": -226,
+   "w": 140,
+   "h": 134,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_tutu/sleeve": {
+   "x": -76.667,
+   "y": -232,
+   "w": 55.333,
+   "h": 52,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_tutu/sleeveDetail": {
+   "x": -75.333,
+   "y": -197.333,
+   "w": 38.667,
+   "h": 14,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/outfit/shop_tutu/torso": {
+   "x": -89.333,
+   "y": -239.333,
+   "w": 178.667,
+   "h": 170,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/shoes/shop_ballet/shoe": {
+   "x": -59.333,
+   "y": -46,
+   "w": 55.333,
+   "h": 47.333,
+   "sheet": "dolls_shop-0"
+  },
+  "doll/shoes/shop_star_boots/shoe": {
+   "x": -64,
+   "y": -60.667,
+   "w": 60,
+   "h": 62,
+   "sheet": "dolls_shop-0"
+  },
+  "item/shop_ballet_shoes/base": {
+   "x": -62.333,
+   "y": -62,
+   "w": 132,
+   "h": 66.667,
+   "sheet": "shop-0"
+  },
+  "item/shop_beads/base": {
+   "x": -58.667,
+   "y": -78.667,
+   "w": 117.333,
+   "h": 89.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_bell/base": {
+   "x": -41.667,
+   "y": -71.333,
+   "w": 83.333,
+   "h": 74.667,
+   "sheet": "shop-0"
+  },
+  "item/shop_beret/base": {
+   "x": -60.667,
+   "y": -80.667,
+   "w": 123.333,
+   "h": 84,
+   "sheet": "shop-1"
+  },
+  "item/shop_boa/base": {
+   "x": -82.667,
+   "y": -82.667,
+   "w": 165.333,
+   "h": 89.333,
+   "sheet": "shop-0"
+  },
+  "item/shop_boater/base": {
+   "x": -71.667,
+   "y": -63.667,
+   "w": 143.333,
+   "h": 65.333,
+   "sheet": "shop-0"
+  },
+  "item/shop_booth/base": {
+   "x": -173,
+   "y": -591.667,
+   "w": 346,
+   "h": 606,
+   "sheet": "shop-0"
+  },
+  "item/shop_booth/base/front": {
+   "x": -184.333,
+   "y": -640.333,
+   "w": 368.667,
+   "h": 610,
+   "sheet": "shop-0"
+  },
+  "item/shop_booth/on": {
+   "x": -173,
+   "y": -591.667,
+   "w": 346,
+   "h": 606,
+   "sheet": "shop-0"
+  },
+  "item/shop_booth/on/front": {
+   "x": -184.333,
+   "y": -640.333,
+   "w": 368.667,
+   "h": 609.333,
+   "sheet": "shop-0"
+  },
+  "item/shop_bow/base": {
+   "x": -70,
+   "y": -65,
+   "w": 140,
+   "h": 64,
+   "sheet": "shop-0"
+  },
+  "item/shop_button/base": {
+   "x": -31.667,
+   "y": -61.333,
+   "w": 63.333,
+   "h": 62.667,
+   "sheet": "shop-0"
+  },
+  "item/shop_button_jar/base": {
+   "x": -47.667,
+   "y": -103.333,
+   "w": 95.333,
+   "h": 106.667,
+   "sheet": "shop-0"
+  },
+  "item/shop_button_mouse/base": {
+   "x": -45.667,
+   "y": -93.333,
+   "w": 110.667,
+   "h": 96.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_coat/base": {
+   "x": -59.667,
+   "y": -219,
+   "w": 135.333,
+   "h": 217.333,
+   "sheet": "shop-0"
+  },
+  "item/shop_coin/base": {
+   "x": -29.667,
+   "y": -57.333,
+   "w": 59.333,
+   "h": 58.667,
+   "sheet": "shop-0"
+  },
+  "item/shop_counter/base": {
+   "x": -225.333,
+   "y": -265.333,
+   "w": 450.667,
+   "h": 279.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_crown/base": {
+   "x": -65.333,
+   "y": -87.333,
+   "w": 130.667,
+   "h": 82.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_dungarees/base": {
+   "x": -52.333,
+   "y": -219,
+   "w": 104.667,
+   "h": 222.667,
+   "sheet": "shop-0"
+  },
+  "item/shop_form/base": {
+   "x": -82,
+   "y": -428.667,
+   "w": 164,
+   "h": 437.333,
+   "sheet": "shop-0"
+  },
+  "item/shop_form/berry": {
+   "x": -104.667,
+   "y": -428.667,
+   "w": 209.333,
+   "h": 437.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_form/blue": {
+   "x": -104.667,
+   "y": -428.667,
+   "w": 209.333,
+   "h": 437.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_form/gold": {
+   "x": -104.667,
+   "y": -428.667,
+   "w": 209.333,
+   "h": 437.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_frock/base": {
+   "x": -93.667,
+   "y": -219,
+   "w": 147.333,
+   "h": 213.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_frog_boots/base": {
+   "x": -59.333,
+   "y": -99.333,
+   "w": 132.667,
+   "h": 104,
+   "sheet": "shop-1"
+  },
+  "item/shop_gift_bag/base": {
+   "x": -53.667,
+   "y": -133.667,
+   "w": 107.333,
+   "h": 138,
+   "sheet": "shop-1"
+  },
+  "item/shop_gift_bag/base/front": {
+   "x": -52.333,
+   "y": -70.333,
+   "w": 104.667,
+   "h": 70.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_handbag/base": {
+   "x": -58.667,
+   "y": -104,
+   "w": 117.333,
+   "h": 108.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_handbag/base/front": {
+   "x": -58.667,
+   "y": -71.333,
+   "w": 117.333,
+   "h": 70.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_hat_box/base": {
+   "x": -73.333,
+   "y": -122,
+   "w": 146.667,
+   "h": 128.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_hat_box/bunny": {
+   "x": -108,
+   "y": -209.333,
+   "w": 181.333,
+   "h": 216,
+   "sheet": "shop-0"
+  },
+  "item/shop_hat_stand/base": {
+   "x": -97.333,
+   "y": -489.333,
+   "w": 194.667,
+   "h": 498.667,
+   "sheet": "shop-0"
+  },
+  "item/shop_iron/base": {
+   "x": -57.333,
+   "y": -80,
+   "w": 114.667,
+   "h": 83.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_iron_board/base": {
+   "x": -141.667,
+   "y": -181.667,
+   "w": 285.333,
+   "h": 189.333,
+   "sheet": "shop-0"
+  },
+  "item/shop_jumper/base": {
+   "x": -69.667,
+   "y": -219,
+   "w": 139.333,
+   "h": 198.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_lamp/base": {
+   "x": -59.333,
+   "y": -177.667,
+   "w": 118.667,
+   "h": 182,
+   "sheet": "shop-1"
+  },
+  "item/shop_lamp/on": {
+   "x": -124.667,
+   "y": -255,
+   "w": 249.333,
+   "h": 259.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_mask/base": {
+   "x": -67.667,
+   "y": -79.333,
+   "w": 135.333,
+   "h": 77.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_mirror/base": {
+   "x": -104.667,
+   "y": -496,
+   "w": 209.333,
+   "h": 505.333,
+   "sheet": "shop-0"
+  },
+  "item/shop_mirror/on": {
+   "x": -104.667,
+   "y": -496,
+   "w": 209.333,
+   "h": 505.333,
+   "sheet": "shop-0"
+  },
+  "item/shop_perfume/base": {
+   "x": -32.333,
+   "y": -73.333,
+   "w": 92,
+   "h": 76,
+   "sheet": "shop-0"
+  },
+  "item/shop_pins/base": {
+   "x": -45.333,
+   "y": -105.333,
+   "w": 108.667,
+   "h": 108.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_plant/base": {
+   "x": -84,
+   "y": -138.333,
+   "w": 169.333,
+   "h": 144.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_purse/base": {
+   "x": -47.333,
+   "y": -78.667,
+   "w": 94.667,
+   "h": 82,
+   "sheet": "shop-0"
+  },
+  "item/shop_radio/base": {
+   "x": -72.333,
+   "y": -122,
+   "w": 144.667,
+   "h": 127.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_radio/on": {
+   "x": -72.333,
+   "y": -178.667,
+   "w": 145.333,
+   "h": 184,
+   "sheet": "shop-1"
+  },
+  "item/shop_rail/base": {
+   "x": -259,
+   "y": -468.333,
+   "w": 518,
+   "h": 480.667,
+   "sheet": "shop-0"
+  },
+  "item/shop_red_boots/base": {
+   "x": -59.333,
+   "y": -84,
+   "w": 132.667,
+   "h": 88.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_roll_berry/base": {
+   "x": -76.333,
+   "y": -80.333,
+   "w": 160.667,
+   "h": 86,
+   "sheet": "shop-1"
+  },
+  "item/shop_roll_blue/base": {
+   "x": -76.333,
+   "y": -80.333,
+   "w": 160.667,
+   "h": 86,
+   "sheet": "shop-1"
+  },
+  "item/shop_roll_gold/base": {
+   "x": -76.333,
+   "y": -80.333,
+   "w": 160.667,
+   "h": 86,
+   "sheet": "shop-1"
+  },
+  "item/shop_roll_rack/base": {
+   "x": -155.333,
+   "y": -332,
+   "w": 310.667,
+   "h": 327.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_scissors/base": {
+   "x": -60.333,
+   "y": -74,
+   "w": 124.667,
+   "h": 78,
+   "sheet": "shop-1"
+  },
+  "item/shop_sewing_desk/base": {
+   "x": -177,
+   "y": -385.667,
+   "w": 354,
+   "h": 398.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_shades/base": {
+   "x": -70.333,
+   "y": -54.333,
+   "w": 140.667,
+   "h": 52.667,
+   "sheet": "shop-0"
+  },
+  "item/shop_shoe_box/base": {
+   "x": -75.333,
+   "y": -83.667,
+   "w": 150.667,
+   "h": 89.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_shoe_box/open": {
+   "x": -79.333,
+   "y": -114.333,
+   "w": 151.333,
+   "h": 120,
+   "sheet": "shop-1"
+  },
+  "item/shop_shoe_box/open/front": {
+   "x": -67.333,
+   "y": -65.667,
+   "w": 134.667,
+   "h": 65.333,
+   "sheet": "shop-0"
+  },
+  "item/shop_shoe_shelf/base": {
+   "x": -145.333,
+   "y": -387.333,
+   "w": 290.667,
+   "h": 398.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_stool/base": {
+   "x": -70.333,
+   "y": -129.333,
+   "w": 140.667,
+   "h": 136.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_tape/base": {
+   "x": -57,
+   "y": -70,
+   "w": 129.333,
+   "h": 74.667,
+   "sheet": "shop-1"
+  },
+  "item/shop_threads/base": {
+   "x": -75.333,
+   "y": -103.667,
+   "w": 150.667,
+   "h": 109.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_till/base": {
+   "x": -66.667,
+   "y": -107.667,
+   "w": 154,
+   "h": 113.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_till/on": {
+   "x": -66.667,
+   "y": -131.667,
+   "w": 154,
+   "h": 137.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_trunk/base": {
+   "x": -131.667,
+   "y": -173.333,
+   "w": 263.333,
+   "h": 184.667,
+   "sheet": "shop-0"
+  },
+  "item/shop_trunk/open": {
+   "x": -131.667,
+   "y": -225.333,
+   "w": 263.333,
+   "h": 236.667,
+   "sheet": "shop-0"
+  },
+  "item/shop_trunk/open/front": {
+   "x": -119.667,
+   "y": -119.333,
+   "w": 239.333,
+   "h": 116.667,
+   "sheet": "shop-0"
+  },
+  "item/shop_wand/base": {
+   "x": -37,
+   "y": -144.333,
+   "w": 107.333,
+   "h": 145.333,
+   "sheet": "shop-1"
+  },
+  "item/shop_wings/base": {
+   "x": -90,
+   "y": -111,
+   "w": 180,
+   "h": 111.333,
+   "sheet": "shop-0"
+  }
+ },
+ "sheets": {
+  "shop": [
+   {
+    "name": "shop-0",
+    "image": "shop-0.webp",
+    "data": "shop-0.json",
+    "w": 2046,
+    "h": 2048
+   },
+   {
+    "name": "shop-1",
+    "image": "shop-1.webp",
+    "data": "shop-1.json",
+    "w": 2046,
+    "h": 1657
+   },
+   {
+    "name": "dolls_shop-0",
+    "image": "dolls_shop-0.webp",
+    "data": "dolls_shop-0.json",
+    "w": 2044,
+    "h": 633
+   }
+  ]
+ }
+}

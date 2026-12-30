@@ -1,0 +1,243 @@
+{
+ "format": 1,
+ "set": "home",
+ "scenes": [
+  {
+   "id": "bathroom",
+   "name": "Bathroom",
+   "width": 2200,
+   "sets": [
+    "home"
+   ],
+   "theme": "day",
+   "place": [
+    {
+     "item": "home_laundry_basket",
+     "x": 180,
+     "y": 950,
+     "has": [
+      "towel",
+      "home_sock",
+      "blanket"
+     ]
+    },
+    {
+     "item": "home_mirror_cupboard",
+     "x": 660,
+     "y": 560,
+     "has": [
+      "home_hair_brush",
+      "soap",
+      "home_comb",
+      "home_sponge"
+     ]
+    },
+    {
+     "item": "home_washbasin",
+     "x": 660,
+     "y": 940
+    },
+    {
+     "item": "home_frog_stool",
+     "x": 860,
+     "y": 1000
+    },
+    {
+     "item": "wall_shelf",
+     "x": 1220,
+     "y": 440
+    },
+    {
+     "item": "home_shampoo",
+     "x": 1010,
+     "y": 388
+    },
+    {
+     "item": "home_tooth_mug",
+     "x": 1110,
+     "y": 388
+    },
+    {
+     "item": "home_toothpaste",
+     "x": 1205,
+     "y": 388
+    },
+    {
+     "item": "home_toothbrush",
+     "x": 1330,
+     "y": 388
+    },
+    {
+     "item": "home_bubble_pot",
+     "x": 1450,
+     "y": 388
+    },
+    {
+     "item": "home_bathtub",
+     "x": 1230,
+     "y": 1020,
+     "state": "on"
+    },
+    {
+     "item": "home_rubber_duck",
+     "x": 1160,
+     "y": 848
+    },
+    {
+     "item": "home_toy_boat",
+     "x": 1330,
+     "y": 848
+    },
+    {
+     "item": "home_towel_rail",
+     "x": 1600,
+     "y": 560
+    },
+    {
+     "item": "home_towel_stack",
+     "x": 1600,
+     "y": 542
+    },
+    {
+     "item": "home_washing_machine",
+     "x": 1800,
+     "y": 960
+    },
+    {
+     "item": "home_shower_cap",
+     "x": 1800,
+     "y": 692
+    },
+    {
+     "item": "home_bucket",
+     "x": 2100,
+     "y": 1010
+    },
+    {
+     "item": "home_bath_mat",
+     "x": 1230,
+     "y": 1140
+    },
+    {
+     "item": "home_sock",
+     "x": 1690,
+     "y": 1120
+    },
+    {
+     "item": "home_scales",
+     "x": 1950,
+     "y": 1100
+    },
+    {
+     "item": "home_bath_frog",
+     "x": 960,
+     "y": 1130
+    }
+   ],
+   "dolls": [
+    "tumble"
+   ],
+   "lights": [
+    [
+     660,
+     260,
+     330,
+     "#ffe0a0"
+    ],
+    [
+     1700,
+     420,
+     300,
+     "#ffd998"
+    ]
+   ],
+   "ambient": "indoor",
+   "order": 3,
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "bathroom": {
+   "day": [
+    {
+     "file": "scene-bathroom-day-0.webp",
+     "x": 0,
+     "w": 733.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-bathroom-day-1.webp",
+     "x": 733.333,
+     "w": 733.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-bathroom-day-2.webp",
+     "x": 1466.667,
+     "w": 733.333,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-bathroom-dusk-0.webp",
+     "x": 0,
+     "w": 733.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-bathroom-dusk-1.webp",
+     "x": 733.333,
+     "w": 733.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-bathroom-dusk-2.webp",
+     "x": 1466.667,
+     "w": 733.333,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-bathroom-night-0.webp",
+     "x": 0,
+     "w": 733.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-bathroom-night-1.webp",
+     "x": 733.333,
+     "w": 733.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-bathroom-night-2.webp",
+     "x": 1466.667,
+     "w": 733.333,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/bathroom": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_home-0"
+  }
+ },
+ "sheets": {
+  "map_home": [
+   {
+    "name": "map_home-0",
+    "image": "map_home-0.webp",
+    "data": "map_home-0.json",
+    "w": 998,
+    "h": 334
+   }
+  ]
+ }
+}

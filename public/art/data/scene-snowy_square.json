@@ -1,0 +1,277 @@
+{
+ "format": 1,
+ "set": "christmas_village",
+ "scenes": [
+  {
+   "id": "snowy_square",
+   "name": "Snowy square",
+   "width": 2800,
+   "sets": [
+    "christmas_village"
+   ],
+   "theme": "day",
+   "place": [
+    {
+     "item": "xv_shop",
+     "x": 225,
+     "y": 892
+    },
+    {
+     "item": "xv_village_tree",
+     "x": 1030,
+     "y": 935,
+     "state": "on"
+    },
+    {
+     "item": "xv_church",
+     "x": 1540,
+     "y": 908,
+     "state": "on"
+    },
+    {
+     "item": "xv_lamppost",
+     "x": 765,
+     "y": 902,
+     "state": "on"
+    },
+    {
+     "item": "xv_lamppost",
+     "x": 1815,
+     "y": 902,
+     "state": "on"
+    },
+    {
+     "item": "xv_cocoa_stall",
+     "x": 2040,
+     "y": 920
+    },
+    {
+     "item": "xv_cocoa_urn",
+     "x": 1970,
+     "y": 770
+    },
+    {
+     "item": "xv_cocoa_cup",
+     "x": 2130,
+     "y": 770
+    },
+    {
+     "item": "xv_cookie_stall",
+     "x": 2400,
+     "y": 920
+    },
+    {
+     "item": "xv_cookie_tray",
+     "x": 2400,
+     "y": 770
+    },
+    {
+     "item": "xv_bell",
+     "x": 2685,
+     "y": 955
+    },
+    {
+     "item": "xv_brazier",
+     "x": 1395,
+     "y": 975,
+     "state": "on"
+    },
+    {
+     "item": "xv_chestnuts",
+     "x": 2530,
+     "y": 770
+    },
+    {
+     "item": "xv_mail_box",
+     "x": 850,
+     "y": 995
+    },
+    {
+     "item": "xv_snow_pile",
+     "x": 170,
+     "y": 1130
+    },
+    {
+     "item": "xv_snow_base",
+     "x": 940,
+     "y": 1150
+    },
+    {
+     "item": "xv_snow_middle",
+     "x": 940,
+     "y": 1032
+    },
+    {
+     "item": "xv_snow_head",
+     "x": 1100,
+     "y": 1160
+    },
+    {
+     "item": "xv_carrot",
+     "x": 850,
+     "y": 1185
+    },
+    {
+     "item": "xv_coal",
+     "x": 1190,
+     "y": 1180
+    },
+    {
+     "item": "xv_stick_arms",
+     "x": 1215,
+     "y": 1075
+    },
+    {
+     "item": "xv_sled",
+     "x": 1335,
+     "y": 1175
+    },
+    {
+     "item": "xv_song_stand",
+     "x": 1235,
+     "y": 975
+    },
+    {
+     "item": "xv_sleigh",
+     "x": 1600,
+     "y": 1115
+    },
+    {
+     "item": "xv_reindeer",
+     "x": 1860,
+     "y": 1080
+    },
+    {
+     "item": "xv_penguin",
+     "x": 2070,
+     "y": 1100
+    },
+    {
+     "item": "xv_saucer",
+     "x": 2270,
+     "y": 1140
+    },
+    {
+     "item": "xv_bird_feeder",
+     "x": 2460,
+     "y": 1150
+    },
+    {
+     "item": "xv_drift",
+     "x": 2660,
+     "y": 1165
+    },
+    {
+     "item": "xv_letter",
+     "x": 830,
+     "y": 1070
+    }
+   ],
+   "dolls": [
+    "wren",
+    "marlo"
+   ],
+   "lights": [
+    [
+     720,
+     520,
+     260,
+     "#ffd27a"
+    ],
+    [
+     1780,
+     520,
+     260,
+     "#ffd27a"
+    ]
+   ],
+   "ambient": "snow",
+   "order": 12,
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "snowy_square": {
+   "day": [
+    {
+     "file": "scene-snowy_square-day-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-snowy_square-day-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-snowy_square-day-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-snowy_square-dusk-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-snowy_square-dusk-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-snowy_square-dusk-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-snowy_square-night-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-snowy_square-night-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-snowy_square-night-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/snowy_square": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_christmas_village-0"
+  }
+ },
+ "sheets": {
+  "map_christmas_village": [
+   {
+    "name": "map_christmas_village-0",
+    "image": "map_christmas_village-0.webp",
+    "data": "map_christmas_village-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ]
+ }
+}

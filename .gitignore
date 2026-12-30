@@ -5,3 +5,19 @@
 .beads-credential-key
 .beads/proxieddb/
 *.gate.lock*
+
+node_modules/
+dist/
+dist-fixture/
+tests/fixtures/.site/
+art/.cache/
+art/contact/
+test-results/
+playwright-report/
+
+# Planning papers with family notes: kept on this computer only
+docs/01-*.md
+docs/02-*.md
+docs/03-*.md
+docs/04-*.md
+docs/05-*.md

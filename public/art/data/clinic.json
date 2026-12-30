@@ -1,0 +1,4348 @@
+{
+ "format": 1,
+ "set": "clinic",
+ "items": [
+  {
+   "id": "clinic_ambulance",
+   "name": "Toy ambulance",
+   "set": "clinic",
+   "size": [
+    216,
+    150
+   ],
+   "tags": [
+    "clinic",
+    "toy",
+    "vehicle"
+   ],
+   "parts": {
+    "bounce": false,
+    "tap": {
+     "sound": "toot",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_bag",
+   "name": "Doctor bag",
+   "set": "clinic",
+   "size": [
+    176,
+    140
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -42,
+       -44
+      ],
+      [
+       0,
+       -50
+      ],
+      [
+       42,
+       -44
+      ]
+     ],
+     "accepts": [
+      "medical",
+      "clinic_mend",
+      "toy"
+     ],
+     "opens": true
+    },
+    "tap": {
+     "sound": "zip"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "clinic_bandage",
+   "name": "Bandage roll",
+   "set": "clinic",
+   "size": [
+    136,
+    94
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "soft",
+    "fabric",
+    "clinic_mend"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_basin",
+   "name": "Washing basin",
+   "set": "clinic",
+   "size": [
+    190,
+    232
+   ],
+   "tags": [
+    "clinic",
+    "furniture",
+    "water",
+    "wash"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -80,
+      80,
+      -174
+     ]
+    ],
+    "toggle": {
+     "on": "on"
+    },
+    "source": {
+     "gives": "wet"
+    },
+    "tap": {
+     "sound": "water",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "clinic_beads",
+   "name": "Bead loops",
+   "set": "clinic",
+   "size": [
+    172,
+    146
+   ],
+   "tags": [
+    "clinic",
+    "toy"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "xylophone",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_bell",
+   "name": "Desk bell",
+   "set": "clinic",
+   "size": [
+    96,
+    88
+   ],
+   "tags": [
+    "clinic",
+    "music"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "ting",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_bench",
+   "name": "Waiting bench",
+   "set": "clinic",
+   "size": [
+    368,
+    290
+   ],
+   "tags": [
+    "clinic",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": -90,
+      "y": -144,
+      "pose": "sit"
+     },
+     {
+      "x": 90,
+      "y": -144,
+      "pose": "sit"
+     }
+    ],
+    "surface": [
+     [
+      -165,
+      165,
+      -150
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_birdie",
+   "name": "Bluebird, all mended",
+   "set": "clinic",
+   "size": [
+    150,
+    118
+   ],
+   "tags": [
+    "clinic",
+    "animal"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "tweet",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_bunny",
+   "name": "Bunny, all mended",
+   "set": "clinic",
+   "size": [
+    120,
+    170
+   ],
+   "tags": [
+    "clinic",
+    "toy",
+    "soft",
+    "animal"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "squeak",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_button_jar",
+   "name": "Button jar",
+   "set": "clinic",
+   "size": [
+    92,
+    116
+   ],
+   "tags": [
+    "clinic",
+    "clinic_mend",
+    "container"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "clink",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_car",
+   "name": "Toy car, all mended",
+   "set": "clinic",
+   "size": [
+    180,
+    112
+   ],
+   "tags": [
+    "clinic",
+    "toy",
+    "vehicle"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "toot",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_card",
+   "name": "Get-well card",
+   "set": "clinic",
+   "size": [
+    134,
+    118
+   ],
+   "tags": [
+    "clinic",
+    "paper",
+    "gift"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "open"
+    },
+    "weight": "light",
+    "tap": {
+     "sound": "paper",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "clinic_carrier",
+   "name": "Pet carrier",
+   "set": "clinic",
+   "size": [
+    200,
+    178
+   ],
+   "tags": [
+    "clinic",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       0,
+       -30
+      ]
+     ],
+     "accepts": [
+      "animal",
+      "toy",
+      "soft"
+     ],
+     "opens": true
+    },
+    "tap": {
+     "sound": "open"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "clinic_clipboard",
+   "name": "Check-up board",
+   "set": "clinic",
+   "size": [
+    106,
+    154
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "paper"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "paper"
+    }
+   },
+   "states": [
+    "base",
+    "drawn"
+   ]
+  },
+  {
+   "id": "clinic_clock",
+   "name": "Heart clock",
+   "set": "clinic",
+   "size": [
+    146,
+    148
+   ],
+   "tags": [
+    "clinic",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "chime",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_crutch",
+   "name": "Crutch",
+   "set": "clinic",
+   "size": [
+    74,
+    200
+   ],
+   "tags": [
+    "clinic",
+    "tool",
+    "medical"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "metal"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_cupboard",
+   "name": "Mending cupboard",
+   "set": "clinic",
+   "size": [
+    262,
+    390
+   ],
+   "tags": [
+    "clinic",
+    "furniture",
+    "container"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -52,
+       -254
+      ],
+      [
+       52,
+       -254
+      ],
+      [
+       -52,
+       -146
+      ],
+      [
+       52,
+       -146
+      ],
+      [
+       -52,
+       -34
+      ],
+      [
+       52,
+       -34
+      ]
+     ],
+     "accepts": null,
+     "opens": true
+    },
+    "tap": {
+     "sound": "door"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "clinic_desk",
+   "name": "Welcome desk",
+   "set": "clinic",
+   "size": [
+    344,
+    210
+   ],
+   "tags": [
+    "clinic",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -166,
+      166,
+      -204
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_ear_light",
+   "name": "Little torch",
+   "set": "clinic",
+   "size": [
+    58,
+    150
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "tool",
+    "light",
+    "clinic_listen"
+   ],
+   "parts": {
+    "wear": "hand",
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -140,
+      130,
+      "#ffe08a"
+     ]
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "clinic_elephant",
+   "name": "Rag elephant, all mended",
+   "set": "clinic",
+   "size": [
+    156,
+    140
+   ],
+   "tags": [
+    "clinic",
+    "toy",
+    "soft",
+    "animal"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "horn",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_exam_table",
+   "name": "Mending table",
+   "set": "clinic",
+   "size": [
+    420,
+    224
+   ],
+   "tags": [
+    "clinic",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -96,
+      196,
+      -196
+     ]
+    ],
+    "seat": [
+     {
+      "x": 0,
+      "y": -186,
+      "pose": "lie"
+     }
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_eye_chart",
+   "name": "Picture eye chart",
+   "set": "clinic",
+   "size": [
+    146,
+    200
+   ],
+   "tags": [
+    "clinic",
+    "wall",
+    "decoration",
+    "paper",
+    "medical"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "xylophone"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_fish_tank",
+   "name": "Fish tank",
+   "set": "clinic",
+   "size": [
+    208,
+    198
+   ],
+   "tags": [
+    "clinic",
+    "animal",
+    "water"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "feed"
+    },
+    "weight": "heavy",
+    "tap": {
+     "sound": "bubble",
+     "effect": "bubbles"
+    }
+   },
+   "states": [
+    "base",
+    "feed"
+   ]
+  },
+  {
+   "id": "clinic_flowers",
+   "name": "Get-well flowers",
+   "set": "clinic",
+   "size": [
+    106,
+    158
+   ],
+   "tags": [
+    "clinic",
+    "flower",
+    "plant",
+    "gift",
+    "decoration"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "rustle",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_height_chart",
+   "name": "Giraffe height chart",
+   "set": "clinic",
+   "size": [
+    86,
+    364
+   ],
+   "tags": [
+    "clinic",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "boing",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_hot_bottle",
+   "name": "Hot water bottle",
+   "set": "clinic",
+   "size": [
+    106,
+    134
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "soft"
+   ],
+   "parts": {
+    "emits": "warm",
+    "weight": "light",
+    "tap": {
+     "sound": "cloth",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_ice_pack",
+   "name": "Cool pack",
+   "set": "clinic",
+   "size": [
+    132,
+    102
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "soft",
+    "frozen"
+   ],
+   "parts": {
+    "emits": "cold",
+    "weight": "light",
+    "tap": {
+     "sound": "crunch",
+     "effect": "snow"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_kitten",
+   "name": "Kitten, all mended",
+   "set": "clinic",
+   "size": [
+    150,
+    148
+   ],
+   "tags": [
+    "clinic",
+    "animal",
+    "soft"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "meow",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_lamp",
+   "name": "Mending lamp",
+   "set": "clinic",
+   "size": [
+    130,
+    300
+   ],
+   "tags": [
+    "clinic",
+    "light",
+    "furniture"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      46,
+      -235,
+      300,
+      "#ffe08a"
+     ]
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "clinic_lolly",
+   "name": "Well-done lolly",
+   "set": "clinic",
+   "size": [
+    72,
+    118
+   ],
+   "tags": [
+    "clinic",
+    "food",
+    "sweet",
+    "gift"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_magnifier",
+   "name": "Magnifying glass",
+   "set": "clinic",
+   "size": [
+    110,
+    136
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "tool",
+    "clinic_listen"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "glass",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_mallet",
+   "name": "Squeaky knee tapper",
+   "set": "clinic",
+   "size": [
+    140,
+    110
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "tool",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "squeak"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_mending_box",
+   "name": "Mending box",
+   "set": "clinic",
+   "size": [
+    174,
+    112
+   ],
+   "tags": [
+    "clinic",
+    "container",
+    "medical",
+    "clinic_mend"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -44,
+       -52
+      ],
+      [
+       0,
+       -56
+      ],
+      [
+       44,
+       -52
+      ]
+     ],
+     "accepts": [
+      "clinic_mend",
+      "medical",
+      "fabric"
+     ],
+     "opens": true,
+     "hidden": true
+    },
+    "tap": {
+     "sound": "open"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "clinic_patches",
+   "name": "Patches",
+   "set": "clinic",
+   "size": [
+    130,
+    88
+   ],
+   "tags": [
+    "clinic",
+    "fabric",
+    "clinic_mend"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_paw_light",
+   "name": "Paw night light",
+   "set": "clinic",
+   "size": [
+    100,
+    124
+   ],
+   "tags": [
+    "clinic",
+    "light",
+    "toy"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -60,
+      230,
+      "#ffb8c8"
+     ]
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "clinic_paw_poster",
+   "name": "Paw print picture",
+   "set": "clinic",
+   "size": [
+    178,
+    168
+   ],
+   "tags": [
+    "clinic",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "paper"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_pet_bed",
+   "name": "Pet bed",
+   "set": "clinic",
+   "size": [
+    220,
+    88
+   ],
+   "tags": [
+    "clinic",
+    "soft",
+    "furniture"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -66,
+      66,
+      -40
+     ]
+    ],
+    "weight": "heavy",
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_phone",
+   "name": "Clinic telephone",
+   "set": "clinic",
+   "size": [
+    148,
+    110
+   ],
+   "tags": [
+    "clinic",
+    "toy"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "bell",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_plant",
+   "name": "Smiling plant",
+   "set": "clinic",
+   "size": [
+    122,
+    168
+   ],
+   "tags": [
+    "clinic",
+    "plant",
+    "decoration"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_plaster",
+   "name": "Plaster",
+   "set": "clinic",
+   "size": [
+    92,
+    52
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "clinic_mend"
+   ],
+   "parts": {
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_plaster_tin",
+   "name": "Plaster tin",
+   "set": "clinic",
+   "size": [
+    124,
+    108
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "container"
+   ],
+   "parts": {
+    "source": {
+     "gives": "clinic_plaster",
+     "max": 4
+    },
+    "tap": {
+     "sound": "pop"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_puppy",
+   "name": "Puppy, all mended",
+   "set": "clinic",
+   "size": [
+    160,
+    140
+   ],
+   "tags": [
+    "clinic",
+    "animal",
+    "soft"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "woof",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_robot",
+   "name": "Wind-up robot, all mended",
+   "set": "clinic",
+   "size": [
+    132,
+    176
+   ],
+   "tags": [
+    "clinic",
+    "toy"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "click",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_scale",
+   "name": "Weighing scale",
+   "set": "clinic",
+   "size": [
+    210,
+    124
+   ],
+   "tags": [
+    "clinic",
+    "machine"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -84,
+      84,
+      -116
+     ]
+    ],
+    "toggle": {
+     "on": "on"
+    },
+    "weight": "heavy",
+    "tap": {
+     "sound": "boing"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "clinic_shelf",
+   "name": "Clinic shelf",
+   "set": "clinic",
+   "size": [
+    400,
+    72
+   ],
+   "tags": [
+    "clinic",
+    "furniture",
+    "wall"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -196,
+      196,
+      -44
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_snug_basket",
+   "name": "Snuggle basket",
+   "set": "clinic",
+   "size": [
+    168,
+    152
+   ],
+   "tags": [
+    "clinic",
+    "container",
+    "soft"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       0,
+       -44
+      ],
+      [
+       -42,
+       -40
+      ],
+      [
+       42,
+       -40
+      ]
+     ],
+     "accepts": [
+      "animal",
+      "toy",
+      "soft",
+      "blanket"
+     ]
+    },
+    "emits": "warm"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_sore_birdie",
+   "name": "Bluebird waiting to be mended",
+   "set": "clinic",
+   "size": [
+    150,
+    118
+   ],
+   "tags": [
+    "clinic",
+    "animal",
+    "clinic_sore"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_sore_bunny",
+   "name": "Bunny waiting to be mended",
+   "set": "clinic",
+   "size": [
+    120,
+    170
+   ],
+   "tags": [
+    "clinic",
+    "toy",
+    "soft",
+    "animal",
+    "clinic_sore"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_sore_car",
+   "name": "Toy car waiting to be mended",
+   "set": "clinic",
+   "size": [
+    180,
+    112
+   ],
+   "tags": [
+    "clinic",
+    "toy",
+    "vehicle",
+    "clinic_sore"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_sore_elephant",
+   "name": "Rag elephant waiting to be mended",
+   "set": "clinic",
+   "size": [
+    156,
+    140
+   ],
+   "tags": [
+    "clinic",
+    "toy",
+    "soft",
+    "animal",
+    "clinic_sore"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_sore_kitten",
+   "name": "Kitten waiting to be mended",
+   "set": "clinic",
+   "size": [
+    150,
+    148
+   ],
+   "tags": [
+    "clinic",
+    "animal",
+    "soft",
+    "clinic_sore"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_sore_puppy",
+   "name": "Puppy waiting to be mended",
+   "set": "clinic",
+   "size": [
+    160,
+    140
+   ],
+   "tags": [
+    "clinic",
+    "animal",
+    "soft",
+    "clinic_sore"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_sore_robot",
+   "name": "Wind-up robot waiting to be mended",
+   "set": "clinic",
+   "size": [
+    132,
+    176
+   ],
+   "tags": [
+    "clinic",
+    "toy",
+    "clinic_sore"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_sore_teddy",
+   "name": "Teddy waiting to be mended",
+   "set": "clinic",
+   "size": [
+    128,
+    148
+   ],
+   "tags": [
+    "clinic",
+    "toy",
+    "soft",
+    "clinic_sore"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_sore_tortoise",
+   "name": "Tortoise waiting to be mended",
+   "set": "clinic",
+   "size": [
+    200,
+    120
+   ],
+   "tags": [
+    "clinic",
+    "animal",
+    "clinic_sore"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_stethoscope",
+   "name": "Heart listener",
+   "set": "clinic",
+   "size": [
+    144,
+    132
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "tool",
+    "clinic_listen"
+   ],
+   "parts": {
+    "wear": "neck",
+    "weight": "light",
+    "tap": {
+     "sound": "drum",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_stick",
+   "name": "Walking stick",
+   "set": "clinic",
+   "size": [
+    68,
+    196
+   ],
+   "tags": [
+    "clinic",
+    "tool"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_sticker",
+   "name": "Brave star sticker",
+   "set": "clinic",
+   "size": [
+    86,
+    84
+   ],
+   "tags": [
+    "clinic",
+    "gift",
+    "paper",
+    "decoration"
+   ],
+   "parts": {
+    "wear": "neck",
+    "weight": "light",
+    "tap": {
+     "sound": "magic",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_sticker_roll",
+   "name": "Sticker roll",
+   "set": "clinic",
+   "size": [
+    134,
+    100
+   ],
+   "tags": [
+    "clinic",
+    "paper",
+    "gift"
+   ],
+   "parts": {
+    "source": {
+     "gives": "clinic_sticker",
+     "max": 4
+    },
+    "tap": {
+     "sound": "snip",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_stuffing",
+   "name": "Puff of stuffing",
+   "set": "clinic",
+   "size": [
+    94,
+    72
+   ],
+   "tags": [
+    "clinic",
+    "soft",
+    "clinic_mend"
+   ],
+   "parts": {
+    "bounce": true,
+    "weight": "light",
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_stuffing_bag",
+   "name": "Stuffing bag",
+   "set": "clinic",
+   "size": [
+    120,
+    144
+   ],
+   "tags": [
+    "clinic",
+    "fabric",
+    "soft",
+    "clinic_mend"
+   ],
+   "parts": {
+    "source": {
+     "gives": "clinic_stuffing",
+     "max": 3
+    },
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_teddy",
+   "name": "Teddy, all mended",
+   "set": "clinic",
+   "size": [
+    128,
+    148
+   ],
+   "tags": [
+    "clinic",
+    "toy",
+    "soft"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "squeak",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_thermometer",
+   "name": "Thermometer",
+   "set": "clinic",
+   "size": [
+    142,
+    76
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "tool",
+    "clinic_listen"
+   ],
+   "parts": {
+    "wear": "hand",
+    "toggle": {
+     "on": "on"
+    },
+    "weight": "light",
+    "tap": {
+     "sound": "ting"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "clinic_tortoise",
+   "name": "Tortoise, all mended",
+   "set": "clinic",
+   "size": [
+    200,
+    120
+   ],
+   "tags": [
+    "clinic",
+    "animal"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "wood",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_treat",
+   "name": "Bone biscuit",
+   "set": "clinic",
+   "size": [
+    112,
+    50
+   ],
+   "tags": [
+    "clinic",
+    "food",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_treat_jar",
+   "name": "Treat jar",
+   "set": "clinic",
+   "size": [
+    92,
+    128
+   ],
+   "tags": [
+    "clinic",
+    "food",
+    "container"
+   ],
+   "parts": {
+    "source": {
+     "gives": "clinic_treat",
+     "max": 4
+    },
+    "tap": {
+     "sound": "clink"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_trolley",
+   "name": "Rolling trolley",
+   "set": "clinic",
+   "size": [
+    184,
+    196
+   ],
+   "tags": [
+    "clinic",
+    "furniture"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -66,
+      66,
+      -170
+     ]
+    ],
+    "weight": "heavy",
+    "tap": {
+     "sound": "metal"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_water_bowl",
+   "name": "Water bowl",
+   "set": "clinic",
+   "size": [
+    142,
+    58
+   ],
+   "tags": [
+    "clinic",
+    "dish",
+    "water"
+   ],
+   "parts": {
+    "source": {
+     "gives": "wet"
+    },
+    "tap": {
+     "sound": "splash",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_wheelchair",
+   "name": "Wheelchair",
+   "set": "clinic",
+   "size": [
+    276,
+    276
+   ],
+   "tags": [
+    "clinic",
+    "vehicle"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": 0,
+      "y": -102,
+      "pose": "sit"
+     }
+    ],
+    "weight": "heavy",
+    "tap": {
+     "sound": "bell"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_xray",
+   "name": "Picture box",
+   "set": "clinic",
+   "size": [
+    224,
+    244
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "machine",
+    "wall",
+    "clinic_xray"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_xray_fish",
+   "name": "Picture box",
+   "set": "clinic",
+   "size": [
+    224,
+    244
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "machine",
+    "wall",
+    "clinic_xray"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_xray_robot",
+   "name": "Picture box",
+   "set": "clinic",
+   "size": [
+    224,
+    244
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "machine",
+    "wall",
+    "clinic_xray"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_xray_sock",
+   "name": "Picture box",
+   "set": "clinic",
+   "size": [
+    224,
+    244
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "machine",
+    "wall",
+    "clinic_xray"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clinic_xray_teddy",
+   "name": "Picture box",
+   "set": "clinic",
+   "size": [
+    224,
+    244
+   ],
+   "tags": [
+    "clinic",
+    "medical",
+    "machine",
+    "wall",
+    "clinic_xray"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "priority": 0,
+   "id": "clinic_biscuit",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_treat"
+    },
+    "on": {
+     "tag": "animal"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "munch"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_brave_star",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_sticker"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "cheer"
+    },
+    {
+     "effect": "confetti"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_card_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_card"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "paper"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_drink",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "animal"
+    },
+    "on": {
+     "id": "clinic_water_bowl"
+    }
+   },
+   "then": [
+    {
+     "sound": "sip"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_feed_fish",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "id": "clinic_fish_tank"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "state": "on",
+     "to": "feed"
+    },
+    {
+     "sound": "bubble"
+    },
+    {
+     "effect": "bubbles"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_flowers_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_flowers"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_get_well",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "gift"
+    },
+    "on": {
+     "tag": "animal"
+    }
+   },
+   "then": [
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_listen_animal",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_listen"
+    },
+    "on": {
+     "tag": "animal"
+    }
+   },
+   "then": [
+    {
+     "sound": "drum"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_listen_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_listen"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "drum"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "wink"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_listen_toy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_listen"
+    },
+    "on": {
+     "tag": "toy"
+    }
+   },
+   "then": [
+    {
+     "sound": "drum"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_look_0",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "clinic_xray"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_xray_teddy"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "camera"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_look_1",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "clinic_xray_teddy"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_xray_fish"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "camera"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_look_2",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "clinic_xray_fish"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_xray_robot"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "camera"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_look_3",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "clinic_xray_robot"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_xray_sock"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "camera"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_look_4",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "clinic_xray_sock"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_xray"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "click"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_mend_birdie",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_mend"
+    },
+    "on": {
+     "id": "clinic_sore_birdie"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_birdie"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_mend_bunny",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_mend"
+    },
+    "on": {
+     "id": "clinic_sore_bunny"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_bunny"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_mend_car",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_mend"
+    },
+    "on": {
+     "id": "clinic_sore_car"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_car"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_mend_elephant",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_mend"
+    },
+    "on": {
+     "id": "clinic_sore_elephant"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_elephant"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_mend_kitten",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_mend"
+    },
+    "on": {
+     "id": "clinic_sore_kitten"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_kitten"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_mend_puppy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_mend"
+    },
+    "on": {
+     "id": "clinic_sore_puppy"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_puppy"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_mend_robot",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_mend"
+    },
+    "on": {
+     "id": "clinic_sore_robot"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_robot"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_mend_teddy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_mend"
+    },
+    "on": {
+     "id": "clinic_sore_teddy"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_teddy"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_mend_tortoise",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_mend"
+    },
+    "on": {
+     "id": "clinic_sore_tortoise"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_tortoise"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_notes",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_listen"
+    },
+    "on": {
+     "id": "clinic_clipboard"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "drawn"
+    },
+    {
+     "sound": "paper"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_patch_friend",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_mend"
+    },
+    "on": {
+     "tag": "animal"
+    }
+   },
+   "then": [
+    {
+     "sound": "pop"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_patch_toy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "clinic_mend"
+    },
+    "on": {
+     "tag": "toy"
+    }
+   },
+   "then": [
+    {
+     "sound": "sew"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 2,
+   "id": "clinic_peek_animal",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "animal"
+    },
+    "on": {
+     "tag": "clinic_xray"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_xray_fish"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "camera"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 3,
+   "id": "clinic_peek_fabric",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "fabric"
+    },
+    "on": {
+     "tag": "clinic_xray"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_xray_sock"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "camera"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 1,
+   "id": "clinic_peek_toy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "toy"
+    },
+    "on": {
+     "tag": "clinic_xray"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_xray_teddy"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "camera"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 4,
+   "id": "clinic_peek_vehicle",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "vehicle"
+    },
+    "on": {
+     "tag": "clinic_xray"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_xray_robot"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "camera"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_plaster_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_plaster"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "pop"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_scribble",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_crayons"
+    },
+    "on": {
+     "id": "clinic_clipboard"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "drawn"
+    },
+    {
+     "sound": "rustle"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_snug",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "blanket"
+    },
+    "on": {
+     "tag": "animal"
+    }
+   },
+   "then": [
+    {
+     "sound": "lullaby"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "sleepy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_sticker_friend",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_sticker"
+    },
+    "on": {
+     "tag": "animal"
+    }
+   },
+   "then": [
+    {
+     "sound": "pop"
+    },
+    {
+     "effect": "confetti"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_tap_knee",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_mallet"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "squeak"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_temperature",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_thermometer"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "on"
+    },
+    {
+     "sound": "ting"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "silly"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_visit_birdie",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_sore_birdie"
+    },
+    "on": {
+     "tag": "clinic_mend"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_birdie"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_visit_bunny",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_sore_bunny"
+    },
+    "on": {
+     "tag": "clinic_mend"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_bunny"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_visit_car",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_sore_car"
+    },
+    "on": {
+     "tag": "clinic_mend"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_car"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_visit_elephant",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_sore_elephant"
+    },
+    "on": {
+     "tag": "clinic_mend"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_elephant"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_visit_kitten",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_sore_kitten"
+    },
+    "on": {
+     "tag": "clinic_mend"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_kitten"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_visit_puppy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_sore_puppy"
+    },
+    "on": {
+     "tag": "clinic_mend"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_puppy"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_visit_robot",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_sore_robot"
+    },
+    "on": {
+     "tag": "clinic_mend"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_robot"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_visit_teddy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_sore_teddy"
+    },
+    "on": {
+     "tag": "clinic_mend"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_teddy"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_visit_tortoise",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_sore_tortoise"
+    },
+    "on": {
+     "tag": "clinic_mend"
+    }
+   },
+   "then": [
+    {
+     "make": "clinic_tortoise"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_warm_tummy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_hot_bottle"
+    },
+    "on": {
+     "tag": "animal"
+    }
+   },
+   "then": [
+    {
+     "sound": "lullaby"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "calm"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_weigh_animal",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "animal"
+    },
+    "on": {
+     "id": "clinic_scale"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "boing"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_weigh_food",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "id": "clinic_scale"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "ting"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_weigh_toy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "toy"
+    },
+    "on": {
+     "id": "clinic_scale"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "boing"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "clinic_wrap_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "clinic_bandage"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "cloth"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "type": "extra",
+   "id": "clinic_name_badge",
+   "name": "Flower badge",
+   "wear": "badge",
+   "set": "clinic",
+   "layers": [
+    "front"
+   ],
+   "at": {
+    "front": {
+     "joint": "body",
+     "z": 62,
+     "tint": false
+    }
+   }
+  },
+  {
+   "type": "extra",
+   "id": "clinic_neck_listener",
+   "name": "Heart listener",
+   "wear": "neck",
+   "set": "clinic",
+   "layers": [
+    "front"
+   ],
+   "at": {
+    "front": {
+     "joint": "body",
+     "z": 60,
+     "tint": false
+    }
+   }
+  },
+  {
+   "type": "hat",
+   "id": "clinic_head_mirror",
+   "name": "Round mirror band",
+   "set": "clinic",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "clinic_nurse_cap",
+   "name": "Nurse cap",
+   "set": "clinic",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "clinic_scrub_cap",
+   "name": "Paw cap",
+   "set": "clinic",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "clinic_nurse_tunic",
+   "name": "Nurse tunic",
+   "color": "#6fa8b8",
+   "set": "clinic",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "clinic_scrubs",
+   "name": "Scrubs",
+   "color": "#4f9a95",
+   "set": "clinic",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "clinic_vet_apron",
+   "name": "Vet apron",
+   "color": "#e58b45",
+   "set": "clinic",
+   "layers": [
+    "under",
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "clinic_clogs",
+   "name": "Clogs",
+   "set": "clinic",
+   "layers": [
+    "shoe"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "id": "clinic_bramble",
+   "name": "Nurse Bramble",
+   "size": "grownup",
+   "head": "badger",
+   "skin": "#f1ecee",
+   "face": "happy",
+   "outfit": "clinic_nurse_tunic",
+   "outfitColor": "#6fa8b8",
+   "shoes": "clinic_clogs",
+   "hat": "clinic_nurse_cap"
+  },
+  {
+   "id": "clinic_clover",
+   "name": "Doctor Clover",
+   "size": "grownup",
+   "head": "person_soft",
+   "skin": "#b98059",
+   "hair": "bob",
+   "hairColor": "#3d343f",
+   "face": "happy",
+   "outfit": "doctor",
+   "outfitColor": "#ffffff",
+   "shoes": "clinic_clogs",
+   "hat": "clinic_head_mirror"
+  }
+ ],
+ "ui": [],
+ "frames": {
+  "doll/extra/clinic_name_badge/front": {
+   "x": 5.333,
+   "y": -204,
+   "w": 39.333,
+   "h": 59.333,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/extra/clinic_neck_listener/front": {
+   "x": -44,
+   "y": -237.333,
+   "w": 89.333,
+   "h": 138,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/hat/clinic_head_mirror/main": {
+   "x": -81.333,
+   "y": -400.667,
+   "w": 162.667,
+   "h": 66,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/hat/clinic_nurse_cap/main": {
+   "x": -69.333,
+   "y": -414.667,
+   "w": 138.667,
+   "h": 68,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/hat/clinic_scrub_cap/main": {
+   "x": -82.667,
+   "y": -417.333,
+   "w": 165.333,
+   "h": 84,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_nurse_tunic/detail": {
+   "x": -72.667,
+   "y": -241.333,
+   "w": 145.333,
+   "h": 181.333,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_nurse_tunic/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_nurse_tunic/sleeve": {
+   "x": -87.333,
+   "y": -229.333,
+   "w": 67.333,
+   "h": 70.667,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_nurse_tunic/sleeveDetail": {
+   "x": -88,
+   "y": -175.333,
+   "w": 42,
+   "h": 18.667,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_nurse_tunic/torso": {
+   "x": -88.667,
+   "y": -239.333,
+   "w": 177.333,
+   "h": 196.667,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_scrubs/detail": {
+   "x": -60.667,
+   "y": -240.667,
+   "w": 121.333,
+   "h": 132.667,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_scrubs/leg": {
+   "x": -45.333,
+   "y": -69.333,
+   "w": 36.667,
+   "h": 52.667,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_scrubs/sleeve": {
+   "x": -87.333,
+   "y": -229.333,
+   "w": 67.333,
+   "h": 70.667,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_scrubs/sleeveDetail": {
+   "x": -87.333,
+   "y": -174,
+   "w": 40.667,
+   "h": 16,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_scrubs/torso": {
+   "x": -67.333,
+   "y": -239.333,
+   "w": 134.667,
+   "h": 166,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_vet_apron/detail": {
+   "x": -56,
+   "y": -236.667,
+   "w": 112,
+   "h": 166,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_vet_apron/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_vet_apron/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_vet_apron/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_vet_apron/torso": {
+   "x": -77.333,
+   "y": -199.333,
+   "w": 154.667,
+   "h": 146.667,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/outfit/clinic_vet_apron/under": {
+   "x": -67.333,
+   "y": -239.333,
+   "w": 134.667,
+   "h": 166,
+   "sheet": "dolls_clinic-0"
+  },
+  "doll/shoes/clinic_clogs/shoe": {
+   "x": -64,
+   "y": -32.667,
+   "w": 59.333,
+   "h": 34,
+   "sheet": "dolls_clinic-0"
+  },
+  "item/clinic_ambulance/base": {
+   "x": -106.333,
+   "y": -149.667,
+   "w": 212.667,
+   "h": 156,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_bag/base": {
+   "x": -89.667,
+   "y": -144.333,
+   "w": 179.333,
+   "h": 150.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_bag/open": {
+   "x": -89.667,
+   "y": -144.333,
+   "w": 179.333,
+   "h": 150.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_bag/open/front": {
+   "x": -89.667,
+   "y": -61.667,
+   "w": 179.333,
+   "h": 59.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_bandage/base": {
+   "x": -61.667,
+   "y": -93.667,
+   "w": 129.333,
+   "h": 98.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_basin/base": {
+   "x": -95.667,
+   "y": -241.333,
+   "w": 191.333,
+   "h": 248.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_basin/on": {
+   "x": -95.667,
+   "y": -241.333,
+   "w": 191.333,
+   "h": 248.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_beads/base": {
+   "x": -87.333,
+   "y": -149.333,
+   "w": 174.667,
+   "h": 156,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_bell/base": {
+   "x": -49.333,
+   "y": -88.667,
+   "w": 98.667,
+   "h": 92,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_bench/base": {
+   "x": -186.667,
+   "y": -290.667,
+   "w": 373.333,
+   "h": 302,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_birdie/base": {
+   "x": -62.667,
+   "y": -142.333,
+   "w": 136,
+   "h": 146,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_bunny/base": {
+   "x": -62.333,
+   "y": -167.667,
+   "w": 123.333,
+   "h": 172,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_button_jar/base": {
+   "x": -49.333,
+   "y": -113.333,
+   "w": 98.667,
+   "h": 118,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_car/base": {
+   "x": -87.333,
+   "y": -109.333,
+   "w": 174.667,
+   "h": 114.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_card/base": {
+   "x": -55,
+   "y": -109.333,
+   "w": 110,
+   "h": 112.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_card/open": {
+   "x": -67,
+   "y": -113.333,
+   "w": 136,
+   "h": 116.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_carrier/base": {
+   "x": -97.333,
+   "y": -180,
+   "w": 194.667,
+   "h": 187.333,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_carrier/open": {
+   "x": -97.333,
+   "y": -180,
+   "w": 198.667,
+   "h": 187.333,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_carrier/open/front": {
+   "x": -93.333,
+   "y": -27.333,
+   "w": 186.667,
+   "h": 24.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_clipboard/base": {
+   "x": -53.667,
+   "y": -151.333,
+   "w": 107.333,
+   "h": 154.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_clipboard/drawn": {
+   "x": -53.667,
+   "y": -151.333,
+   "w": 107.333,
+   "h": 154.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_clock/base": {
+   "x": -73.667,
+   "y": -147.333,
+   "w": 147.333,
+   "h": 146.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_crutch/base": {
+   "x": -33.667,
+   "y": -155.333,
+   "w": 67.333,
+   "h": 156.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_cupboard/base": {
+   "x": -131.667,
+   "y": -389.333,
+   "w": 263.333,
+   "h": 401.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_cupboard/open": {
+   "x": -149.667,
+   "y": -389.333,
+   "w": 299.333,
+   "h": 401.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_desk/base": {
+   "x": -173.667,
+   "y": -209.667,
+   "w": 347.333,
+   "h": 220.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_ear_light/base": {
+   "x": -32.333,
+   "y": -149.333,
+   "w": 64.667,
+   "h": 152,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_ear_light/on": {
+   "x": -71.667,
+   "y": -197.333,
+   "w": 139.333,
+   "h": 200,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_elephant/base": {
+   "x": -77.667,
+   "y": -142.333,
+   "w": 155.333,
+   "h": 148,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_exam_table/base": {
+   "x": -213.333,
+   "y": -221.333,
+   "w": 426.667,
+   "h": 233.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_eye_chart/base": {
+   "x": -73.667,
+   "y": -197.333,
+   "w": 156,
+   "h": 201.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_fish_tank/base": {
+   "x": -106.667,
+   "y": -195.333,
+   "w": 213.333,
+   "h": 202.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_fish_tank/feed": {
+   "x": -106.667,
+   "y": -195.333,
+   "w": 213.333,
+   "h": 202.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_flowers/base": {
+   "x": -50,
+   "y": -166.333,
+   "w": 106.667,
+   "h": 170,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_height_chart/base": {
+   "x": -45.333,
+   "y": -361.667,
+   "w": 97.333,
+   "h": 368,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_hot_bottle/base": {
+   "x": -53.667,
+   "y": -133.333,
+   "w": 107.333,
+   "h": 138,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_ice_pack/base": {
+   "x": -66,
+   "y": -101.333,
+   "w": 132,
+   "h": 106,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_kitten/base": {
+   "x": -62.667,
+   "y": -145.667,
+   "w": 134,
+   "h": 151.333,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_lamp/base": {
+   "x": -63,
+   "y": -290.667,
+   "w": 154,
+   "h": 296,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_lamp/on": {
+   "x": -79,
+   "y": -354.667,
+   "w": 250,
+   "h": 360,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_lolly/base": {
+   "x": -35.333,
+   "y": -117.333,
+   "w": 70.667,
+   "h": 119.333,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_magnifier/base": {
+   "x": -61.333,
+   "y": -133.667,
+   "w": 116.667,
+   "h": 137.333,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_mallet/base": {
+   "x": -69.333,
+   "y": -94,
+   "w": 138,
+   "h": 97.333,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_mending_box/base": {
+   "x": -87.667,
+   "y": -126,
+   "w": 175.333,
+   "h": 132.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_mending_box/open": {
+   "x": -87.667,
+   "y": -143.333,
+   "w": 175.333,
+   "h": 150,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_patches/base": {
+   "x": -60,
+   "y": -84.333,
+   "w": 122,
+   "h": 88.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_paw_light/base": {
+   "x": -46.667,
+   "y": -122.667,
+   "w": 95.333,
+   "h": 126,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_paw_light/on": {
+   "x": -108,
+   "y": -166,
+   "w": 216,
+   "h": 216,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_paw_poster/base": {
+   "x": -89.333,
+   "y": -158.333,
+   "w": 187.333,
+   "h": 162.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_pet_bed/base": {
+   "x": -110.667,
+   "y": -85.333,
+   "w": 221.333,
+   "h": 94.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_pet_bed/base/front": {
+   "x": -110,
+   "y": -45.333,
+   "w": 220,
+   "h": 44.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_phone/base": {
+   "x": -76,
+   "y": -115.333,
+   "w": 150.667,
+   "h": 120,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_plant/base": {
+   "x": -80.333,
+   "y": -159.333,
+   "w": 160.667,
+   "h": 164.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_plaster/base": {
+   "x": -40.667,
+   "y": -44.667,
+   "w": 81.333,
+   "h": 47.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_plaster_tin/base": {
+   "x": -61.333,
+   "y": -107.333,
+   "w": 122.667,
+   "h": 112,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_puppy/base": {
+   "x": -64.667,
+   "y": -142.667,
+   "w": 142.667,
+   "h": 148,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_robot/base": {
+   "x": -65.667,
+   "y": -176.333,
+   "w": 137.333,
+   "h": 180.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_scale/base": {
+   "x": -106.667,
+   "y": -121.667,
+   "w": 213.333,
+   "h": 130,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_scale/on": {
+   "x": -106.667,
+   "y": -121.667,
+   "w": 213.333,
+   "h": 130,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_shelf/base": {
+   "x": -201.333,
+   "y": -47.333,
+   "w": 413.333,
+   "h": 72.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_snug_basket/base": {
+   "x": -87.333,
+   "y": -154,
+   "w": 174.667,
+   "h": 160.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_snug_basket/base/front": {
+   "x": -83.333,
+   "y": -75.333,
+   "w": 166.667,
+   "h": 74.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_sore_birdie/base": {
+   "x": -45.333,
+   "y": -121,
+   "w": 126.667,
+   "h": 124.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_sore_bunny/base": {
+   "x": -49.667,
+   "y": -167.667,
+   "w": 125.333,
+   "h": 172,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_sore_car/base": {
+   "x": -97.333,
+   "y": -105.333,
+   "w": 184.667,
+   "h": 110.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_sore_elephant/base": {
+   "x": -77.667,
+   "y": -137.667,
+   "w": 155.333,
+   "h": 143.333,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_sore_kitten/base": {
+   "x": -57.333,
+   "y": -145.667,
+   "w": 134,
+   "h": 151.333,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_sore_puppy/base": {
+   "x": -64.667,
+   "y": -135.333,
+   "w": 148.667,
+   "h": 140.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_sore_robot/base": {
+   "x": -65.667,
+   "y": -164.333,
+   "w": 129.333,
+   "h": 168.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_sore_teddy/base": {
+   "x": -59.333,
+   "y": -144.667,
+   "w": 118.667,
+   "h": 150,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_sore_tortoise/base": {
+   "x": -80,
+   "y": -107.333,
+   "w": 179.333,
+   "h": 112.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_stethoscope/base": {
+   "x": -59,
+   "y": -129,
+   "w": 130.667,
+   "h": 133.333,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_stick/base": {
+   "x": -16.333,
+   "y": -103,
+   "w": 59.333,
+   "h": 110,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_sticker/base": {
+   "x": -41.667,
+   "y": -83.333,
+   "w": 83.333,
+   "h": 85.333,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_sticker_roll/base": {
+   "x": -59.667,
+   "y": -97.333,
+   "w": 123.333,
+   "h": 102,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_stuffing/base": {
+   "x": -47,
+   "y": -66,
+   "w": 93.333,
+   "h": 69.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_stuffing_bag/base": {
+   "x": -60.333,
+   "y": -140.333,
+   "w": 120.667,
+   "h": 144.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_teddy/base": {
+   "x": -62.667,
+   "y": -144.667,
+   "w": 124,
+   "h": 150,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_thermometer/base": {
+   "x": -64,
+   "y": -72.333,
+   "w": 130.667,
+   "h": 76,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_thermometer/on": {
+   "x": -64,
+   "y": -97.667,
+   "w": 130.667,
+   "h": 101.333,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_tortoise/base": {
+   "x": -80,
+   "y": -122,
+   "w": 179.333,
+   "h": 127.333,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_treat/base": {
+   "x": -62.667,
+   "y": -40.667,
+   "w": 125.333,
+   "h": 43.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_treat_jar/base": {
+   "x": -49.333,
+   "y": -127.333,
+   "w": 98.667,
+   "h": 132,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_trolley/base": {
+   "x": -87.667,
+   "y": -198.333,
+   "w": 184,
+   "h": 204.667,
+   "sheet": "clinic-1"
+  },
+  "item/clinic_water_bowl/base": {
+   "x": -72.667,
+   "y": -56.333,
+   "w": 145.333,
+   "h": 60.667,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_wheelchair/base": {
+   "x": -129.667,
+   "y": -275.667,
+   "w": 259.333,
+   "h": 285.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_wheelchair/base/front": {
+   "x": -141,
+   "y": -155.667,
+   "w": 282,
+   "h": 156,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_xray/base": {
+   "x": -113.667,
+   "y": -249,
+   "w": 238,
+   "h": 253.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_xray_fish/base": {
+   "x": -113.667,
+   "y": -249,
+   "w": 238,
+   "h": 253.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_xray_robot/base": {
+   "x": -113.667,
+   "y": -249,
+   "w": 238,
+   "h": 253.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_xray_sock/base": {
+   "x": -113.667,
+   "y": -249,
+   "w": 238,
+   "h": 253.333,
+   "sheet": "clinic-0"
+  },
+  "item/clinic_xray_teddy/base": {
+   "x": -113.667,
+   "y": -249,
+   "w": 238,
+   "h": 253.333,
+   "sheet": "clinic-0"
+  }
+ },
+ "sheets": {
+  "clinic": [
+   {
+    "name": "clinic-0",
+    "image": "clinic-0.webp",
+    "data": "clinic-0.json",
+    "w": 2041,
+    "h": 2045
+   },
+   {
+    "name": "clinic-1",
+    "image": "clinic-1.webp",
+    "data": "clinic-1.json",
+    "w": 2045,
+    "h": 1343
+   },
+   {
+    "name": "dolls_clinic-0",
+    "image": "dolls_clinic-0.webp",
+    "data": "dolls_clinic-0.json",
+    "w": 2043,
+    "h": 312
+   }
+  ]
+ }
+}

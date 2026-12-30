@@ -1,0 +1,74 @@
+{
+ "format": 1,
+ "set": "christmas",
+ "packs": [
+  {
+   "id": "christmas",
+   "name": "Christmas",
+   "season": "winter",
+   "sets": [
+    "christmas",
+    "christmas_village"
+   ],
+   "scenes": [
+    "christmas_parlor",
+    "snowy_square"
+   ],
+   "dolls": {
+    "outfits": [
+     "christmas_pajamas",
+     "reindeer_jumper",
+     "velvet_party_dress",
+     "angel_robe",
+     "shepherd_robe",
+     "xv_snowsuit",
+     "xv_duffle_coat",
+     "xv_skating_dress",
+     "xv_snow_jumper"
+    ],
+    "hats": [
+     "reindeer_antlers",
+     "play_halo",
+     "pom_hat",
+     "holly_crown",
+     "elf_hat",
+     "shepherd_headcloth",
+     "xv_earmuffs",
+     "xv_flap_hat",
+     "xv_fur_hood"
+    ],
+    "extras": [
+     "angel_wings",
+     "jingle_collar",
+     "xv_knit_scarf",
+     "xv_wool_mittens"
+    ],
+    "shoes": [
+     "elf_slippers",
+     "xv_snow_boots",
+     "xv_ice_skates"
+    ]
+   }
+  }
+ ],
+ "frames": {
+  "cover/christmas": {
+   "x": 0,
+   "y": 0,
+   "w": 600,
+   "h": 400,
+   "sheet": "map_christmas-0"
+  }
+ },
+ "sheets": {
+  "map_christmas": [
+   {
+    "name": "map_christmas-0",
+    "image": "map_christmas-0.webp",
+    "data": "map_christmas-0.json",
+    "w": 1236,
+    "h": 604
+   }
+  ]
+ }
+}

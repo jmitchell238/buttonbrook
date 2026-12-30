@@ -1,0 +1,3122 @@
+{
+ "format": 1,
+ "set": "school",
+ "items": [
+  {
+   "id": "sch_abacus",
+   "name": "Counting frame",
+   "set": "school",
+   "size": [
+    232,
+    216
+   ],
+   "tags": [
+    "school",
+    "toy"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "click"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sch_apple",
+   "name": "Felt apple",
+   "set": "school",
+   "size": [
+    104,
+    100
+   ],
+   "tags": [
+    "school",
+    "sch_sticker",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "pop",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_arch",
+   "name": "Bridge block",
+   "set": "school",
+   "size": [
+    170,
+    96
+   ],
+   "tags": [
+    "school",
+    "toy"
+   ],
+   "parts": {
+    "weight": "light",
+    "surface": [
+     [
+      -74,
+      74,
+      -94
+     ]
+    ],
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_beanbag",
+   "name": "Beanbag",
+   "set": "school",
+   "size": [
+    278,
+    176
+   ],
+   "tags": [
+    "school",
+    "furniture",
+    "soft"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": 0,
+      "y": -126,
+      "pose": "sit"
+     }
+    ],
+    "tap": {
+     "sound": "boing"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_bell",
+   "name": "School bell",
+   "set": "school",
+   "size": [
+    90,
+    130
+   ],
+   "tags": [
+    "school",
+    "music",
+    "tool"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "bell",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_block",
+   "name": "Building block",
+   "set": "school",
+   "size": [
+    96,
+    98
+   ],
+   "tags": [
+    "school",
+    "toy"
+   ],
+   "parts": {
+    "weight": "light",
+    "surface": [
+     [
+      -40,
+      40,
+      -96
+     ]
+    ],
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_bongos",
+   "name": "Little drums",
+   "set": "school",
+   "size": [
+    202,
+    106
+   ],
+   "tags": [
+    "school",
+    "music",
+    "toy"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "drum",
+     "effect": "notes"
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_book",
+   "name": "Picture book",
+   "set": "school",
+   "size": [
+    194,
+    124
+   ],
+   "tags": [
+    "school",
+    "book",
+    "paper"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "frog"
+    },
+    "tap": {
+     "sound": "paper"
+    }
+   },
+   "states": [
+    "base",
+    "frog",
+    "castle"
+   ]
+  },
+  {
+   "id": "sch_books",
+   "name": "Book pile",
+   "set": "school",
+   "size": [
+    126,
+    90
+   ],
+   "tags": [
+    "school",
+    "book",
+    "paper"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -56,
+      42,
+      -88
+     ]
+    ],
+    "tap": {
+     "sound": "paper"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_bookshelf",
+   "name": "Bookshelf",
+   "set": "school",
+   "size": [
+    274,
+    308
+   ],
+   "tags": [
+    "school",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -126,
+      126,
+      -304
+     ],
+     [
+      -10,
+      100,
+      -168
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_brush",
+   "name": "Paintbrush",
+   "set": "school",
+   "size": [
+    136,
+    42
+   ],
+   "tags": [
+    "school",
+    "tool"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_cage",
+   "name": "Hamster house",
+   "set": "school",
+   "size": [
+    250,
+    240
+   ],
+   "tags": [
+    "school",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -44,
+       -34
+      ],
+      [
+       46,
+       -34
+      ]
+     ],
+     "accepts": [
+      "animal",
+      "food"
+     ]
+    },
+    "tap": {
+     "sound": "metal"
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_carton",
+   "name": "Juice carton",
+   "set": "school",
+   "size": [
+    66,
+    134
+   ],
+   "tags": [
+    "school",
+    "drink"
+   ],
+   "parts": {
+    "weight": "light",
+    "drink": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_chair",
+   "name": "Little chair",
+   "set": "school",
+   "size": [
+    122,
+    226
+   ],
+   "tags": [
+    "school",
+    "furniture"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": 4,
+      "y": -110,
+      "pose": "sit"
+     }
+    ],
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_chalk",
+   "name": "Chalk box",
+   "set": "school",
+   "size": [
+    92,
+    70
+   ],
+   "tags": [
+    "school",
+    "tool",
+    "wall"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "wood",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_chimes",
+   "name": "Rainbow chime bars",
+   "set": "school",
+   "size": [
+    250,
+    150
+   ],
+   "tags": [
+    "school",
+    "music",
+    "toy"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "xylophone",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_clock",
+   "name": "Classroom clock",
+   "set": "school",
+   "size": [
+    150,
+    150
+   ],
+   "tags": [
+    "school",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "bell"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_cloud",
+   "name": "Felt cloud",
+   "set": "school",
+   "size": [
+    144,
+    90
+   ],
+   "tags": [
+    "school",
+    "sch_sticker",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "pop",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_cubby",
+   "name": "Cubby shelves",
+   "set": "school",
+   "size": [
+    318,
+    336
+   ],
+   "tags": [
+    "school",
+    "furniture",
+    "container"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -70,
+       -188
+      ],
+      [
+       70,
+       -188
+      ],
+      [
+       -70,
+       -44
+      ],
+      [
+       70,
+       -44
+      ]
+     ],
+     "accepts": null
+    },
+    "surface": [
+     [
+      -150,
+      150,
+      -332
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_cushion",
+   "name": "Red floor cushion",
+   "set": "school",
+   "size": [
+    170,
+    68
+   ],
+   "tags": [
+    "school",
+    "furniture",
+    "soft"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": 0,
+      "y": -48,
+      "pose": "sit"
+     }
+    ],
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_cushion_green",
+   "name": "Green floor cushion",
+   "set": "school",
+   "size": [
+    170,
+    68
+   ],
+   "tags": [
+    "school",
+    "furniture",
+    "soft"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": 0,
+      "y": -48,
+      "pose": "sit"
+     }
+    ],
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_cymbals",
+   "name": "Cymbals",
+   "set": "school",
+   "size": [
+    144,
+    88
+   ],
+   "tags": [
+    "school",
+    "music",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "metal",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_desk",
+   "name": "Little desk",
+   "set": "school",
+   "size": [
+    224,
+    178
+   ],
+   "tags": [
+    "school",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -104,
+      104,
+      -176
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_dino",
+   "name": "Dinosaur",
+   "set": "school",
+   "size": [
+    228,
+    174
+   ],
+   "tags": [
+    "school",
+    "toy",
+    "animal",
+    "soft"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "boing"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_easel",
+   "name": "Painting easel",
+   "set": "school",
+   "size": [
+    264,
+    462
+   ],
+   "tags": [
+    "school",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "paper"
+    }
+   },
+   "states": [
+    "base",
+    "apple",
+    "boat",
+    "sun",
+    "rainbow"
+   ]
+  },
+  {
+   "id": "sch_eraser",
+   "name": "Board eraser",
+   "set": "school",
+   "size": [
+    108,
+    54
+   ],
+   "tags": [
+    "school",
+    "tool",
+    "wall",
+    "soft"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "cloth",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_fish",
+   "name": "Felt fish",
+   "set": "school",
+   "size": [
+    104,
+    90
+   ],
+   "tags": [
+    "school",
+    "sch_sticker",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "pop",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_flower",
+   "name": "Felt flower",
+   "set": "school",
+   "size": [
+    104,
+    100
+   ],
+   "tags": [
+    "school",
+    "sch_sticker",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "pop",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_globe",
+   "name": "Globe",
+   "set": "school",
+   "size": [
+    130,
+    166
+   ],
+   "tags": [
+    "school",
+    "toy",
+    "round"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "whoosh"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sch_glue",
+   "name": "Glue pot",
+   "set": "school",
+   "size": [
+    60,
+    112
+   ],
+   "tags": [
+    "school",
+    "tool"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "squeak"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_grapes",
+   "name": "Grapes",
+   "set": "school",
+   "size": [
+    78,
+    98
+   ],
+   "tags": [
+    "school",
+    "food",
+    "fruit"
+   ],
+   "parts": {
+    "weight": "light",
+    "food": {
+     "bites": 3
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_hamster",
+   "name": "Class hamster",
+   "set": "school",
+   "size": [
+    96,
+    92
+   ],
+   "tags": [
+    "school",
+    "animal",
+    "soft"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "squeak",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_heart",
+   "name": "Felt heart",
+   "set": "school",
+   "size": [
+    104,
+    90
+   ],
+   "tags": [
+    "school",
+    "sch_sticker",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "pop",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_lunchbox",
+   "name": "Lunch box",
+   "set": "school",
+   "size": [
+    156,
+    124
+   ],
+   "tags": [
+    "school",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -38,
+       -40
+      ],
+      [
+       34,
+       -36
+      ],
+      [
+       2,
+       -34
+      ]
+     ],
+     "accepts": [
+      "food",
+      "drink"
+     ],
+     "opens": true
+    },
+    "wear": "hand"
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "sch_magnifier",
+   "name": "Magnifying glass",
+   "set": "school",
+   "size": [
+    138,
+    122
+   ],
+   "tags": [
+    "school",
+    "tool",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "glass",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_microscope",
+   "name": "Microscope",
+   "set": "school",
+   "size": [
+    136,
+    196
+   ],
+   "tags": [
+    "school",
+    "tool",
+    "machine"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "click",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_moon",
+   "name": "Felt moon",
+   "set": "school",
+   "size": [
+    104,
+    100
+   ],
+   "tags": [
+    "school",
+    "sch_sticker",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "pop",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_owl_bag",
+   "name": "Owl backpack",
+   "set": "school",
+   "size": [
+    142,
+    160
+   ],
+   "tags": [
+    "school",
+    "wearable",
+    "container"
+   ],
+   "parts": {
+    "wear": "back",
+    "container": {
+     "slots": [
+      [
+       -24,
+       -110
+      ],
+      [
+       26,
+       -112
+      ]
+     ],
+     "accepts": null
+    },
+    "tap": {
+     "sound": "zip"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_paint_blue",
+   "name": "Blue paint",
+   "set": "school",
+   "size": [
+    62,
+    72
+   ],
+   "tags": [
+    "school",
+    "sch_paint"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "drip",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_paint_red",
+   "name": "Red paint",
+   "set": "school",
+   "size": [
+    62,
+    72
+   ],
+   "tags": [
+    "school",
+    "sch_paint"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "drip",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_paint_yellow",
+   "name": "Yellow paint",
+   "set": "school",
+   "size": [
+    62,
+    72
+   ],
+   "tags": [
+    "school",
+    "sch_paint"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "drip",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_palette",
+   "name": "Paint palette",
+   "set": "school",
+   "size": [
+    136,
+    78
+   ],
+   "tags": [
+    "school",
+    "tool"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_paper_stack",
+   "name": "Paper stack",
+   "set": "school",
+   "size": [
+    134,
+    48
+   ],
+   "tags": [
+    "school",
+    "paper"
+   ],
+   "parts": {
+    "source": {
+     "gives": "sch_sheet",
+     "max": 5
+    },
+    "tap": {
+     "sound": "paper"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_pencils",
+   "name": "Pencil pot",
+   "set": "school",
+   "size": [
+    84,
+    148
+   ],
+   "tags": [
+    "school",
+    "tool",
+    "container"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "wood",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_plane",
+   "name": "Paper plane",
+   "set": "school",
+   "size": [
+    146,
+    74
+   ],
+   "tags": [
+    "school",
+    "paper",
+    "toy"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "whoosh",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_rainbow",
+   "name": "Felt rainbow",
+   "set": "school",
+   "size": [
+    144,
+    76
+   ],
+   "tags": [
+    "school",
+    "sch_sticker",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "pop",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_recorder",
+   "name": "Recorder",
+   "set": "school",
+   "size": [
+    184,
+    52
+   ],
+   "tags": [
+    "school",
+    "music",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "whistle",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_rocket",
+   "name": "Model rocket",
+   "set": "school",
+   "size": [
+    114,
+    188
+   ],
+   "tags": [
+    "school",
+    "toy",
+    "vehicle"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -40,
+      140,
+      "#ffc870"
+     ]
+    },
+    "tap": {
+     "sound": "whoosh",
+     "effect": "fireworks"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sch_rocket_bag",
+   "name": "Rocket backpack",
+   "set": "school",
+   "size": [
+    116,
+    168
+   ],
+   "tags": [
+    "school",
+    "wearable",
+    "container"
+   ],
+   "parts": {
+    "wear": "back",
+    "container": {
+     "slots": [
+      [
+       -20,
+       -120
+      ],
+      [
+       22,
+       -118
+      ]
+     ],
+     "accepts": null
+    },
+    "tap": {
+     "sound": "zip"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_roof",
+   "name": "Roof block",
+   "set": "school",
+   "size": [
+    124,
+    84
+   ],
+   "tags": [
+    "school",
+    "toy"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hat",
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_rosette",
+   "name": "Star badge",
+   "set": "school",
+   "size": [
+    88,
+    100
+   ],
+   "tags": [
+    "school",
+    "wearable",
+    "decoration"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "neck",
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_ruler",
+   "name": "Ruler",
+   "set": "school",
+   "size": [
+    176,
+    36
+   ],
+   "tags": [
+    "school",
+    "tool"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_sandwich",
+   "name": "Lunch sandwich",
+   "set": "school",
+   "size": [
+    112,
+    80
+   ],
+   "tags": [
+    "school",
+    "food"
+   ],
+   "parts": {
+    "weight": "light",
+    "food": {
+     "bites": 3
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_seed_bag",
+   "name": "Hamster food",
+   "set": "school",
+   "size": [
+    80,
+    106
+   ],
+   "tags": [
+    "school",
+    "container"
+   ],
+   "parts": {
+    "source": {
+     "gives": "sch_seeds",
+     "max": 5
+    },
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_seeds",
+   "name": "Seeds",
+   "set": "school",
+   "size": [
+    52,
+    46
+   ],
+   "tags": [
+    "school",
+    "food"
+   ],
+   "parts": {
+    "weight": "light",
+    "food": {
+     "bites": 1
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_sheet",
+   "name": "Drawing paper",
+   "set": "school",
+   "size": [
+    90,
+    108
+   ],
+   "tags": [
+    "school",
+    "paper"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "paper"
+    }
+   },
+   "states": [
+    "base",
+    "painted"
+   ]
+  },
+  {
+   "id": "sch_slate",
+   "name": "Chalk slate",
+   "set": "school",
+   "size": [
+    172,
+    140
+   ],
+   "tags": [
+    "school",
+    "paper"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base",
+    "drawn"
+   ]
+  },
+  {
+   "id": "sch_sorter",
+   "name": "Shape box",
+   "set": "school",
+   "size": [
+    160,
+    122
+   ],
+   "tags": [
+    "school",
+    "toy",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -30,
+       -100
+      ],
+      [
+       30,
+       -100
+      ]
+     ],
+     "accepts": [
+      "toy",
+      "sch_sticker"
+     ]
+    },
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_sprout",
+   "name": "Bean jar",
+   "set": "school",
+   "size": [
+    86,
+    104
+   ],
+   "tags": [
+    "school",
+    "plant"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "glass"
+    }
+   },
+   "states": [
+    "base",
+    "grown"
+   ]
+  },
+  {
+   "id": "sch_star",
+   "name": "Felt star",
+   "set": "school",
+   "size": [
+    104,
+    100
+   ],
+   "tags": [
+    "school",
+    "sch_sticker",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "pop",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_sun",
+   "name": "Felt sun",
+   "set": "school",
+   "size": [
+    104,
+    100
+   ],
+   "tags": [
+    "school",
+    "sch_sticker",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "pop",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_tank",
+   "name": "Fish tank",
+   "set": "school",
+   "size": [
+    228,
+    188
+   ],
+   "tags": [
+    "school",
+    "animal",
+    "water",
+    "light"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -100,
+      220,
+      "#9fe0ff"
+     ]
+    },
+    "tap": {
+     "sound": "bubble",
+     "effect": "bubbles"
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sch_teacher_desk",
+   "name": "Teacher desk",
+   "set": "school",
+   "size": [
+    380,
+    254
+   ],
+   "tags": [
+    "school",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -178,
+      178,
+      -250
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_triangle",
+   "name": "Triangle",
+   "set": "school",
+   "size": [
+    160,
+    142
+   ],
+   "tags": [
+    "school",
+    "music",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "ting",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_water_cup",
+   "name": "Water jug",
+   "set": "school",
+   "size": [
+    106,
+    96
+   ],
+   "tags": [
+    "school",
+    "water",
+    "pourable"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "drip",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sch_wheel",
+   "name": "Hamster wheel",
+   "set": "school",
+   "size": [
+    146,
+    160
+   ],
+   "tags": [
+    "school",
+    "toy"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "whoosh"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "priority": 0,
+   "id": "school_badge",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_rosette"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "cheer"
+    },
+    {
+     "effect": "confetti"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_clean_easel",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "towel"
+    },
+    "on": {
+     "id": "sch_easel"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "base"
+    },
+    {
+     "sound": "cloth"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_draw_slate",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_chalk"
+    },
+    "on": {
+     "id": "sch_slate"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "drawn"
+    },
+    {
+     "sound": "rustle"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_feed_fish",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "id": "sch_tank"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "bubble"
+    },
+    {
+     "effect": "bubbles"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_feed_hamster",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "id": "sch_hamster"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "munch"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_fold_plane",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_sheet"
+    },
+    "on": {
+     "id": "sch_glue"
+    }
+   },
+   "then": [
+    {
+     "make": "sch_plane"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "paper"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_juice_bean",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_carton"
+    },
+    "on": {
+     "id": "sch_sprout"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "grown"
+    },
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_micro_peek",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "plant"
+    },
+    "on": {
+     "id": "sch_microscope"
+    }
+   },
+   "then": [
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "bubbles"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_paint_blue",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_paint_blue"
+    },
+    "on": {
+     "id": "sch_easel"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "boat"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_paint_palette",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_palette"
+    },
+    "on": {
+     "id": "sch_easel"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "rainbow"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_paint_paper",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "sch_paint"
+    },
+    "on": {
+     "id": "sch_sheet"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "painted"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_paint_rainbow",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_brush"
+    },
+    "on": {
+     "id": "sch_easel"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "rainbow"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_paint_red",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_paint_red"
+    },
+    "on": {
+     "id": "sch_easel"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "apple"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_paint_yellow",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_paint_yellow"
+    },
+    "on": {
+     "id": "sch_easel"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "sun"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_painty_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "sch_paint"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "set": "on",
+     "quality": "messy"
+    },
+    {
+     "sound": "squeak"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "silly"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_paper_in_paint",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_sheet"
+    },
+    "on": {
+     "tag": "sch_paint"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "painted"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_peek_animal",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_magnifier"
+    },
+    "on": {
+     "tag": "animal"
+    }
+   },
+   "then": [
+    {
+     "sound": "boing"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_peek_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_magnifier"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "boing"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "silly"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_pour_bean",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "pourable"
+    },
+    "on": {
+     "id": "sch_sprout"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "grown"
+    },
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_rinse_easel",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_water_cup"
+    },
+    "on": {
+     "id": "sch_easel"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "base"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_run_hamster",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_hamster"
+    },
+    "on": {
+     "id": "sch_wheel"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "squeak"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_spoon_chimes",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "spoon"
+    },
+    "on": {
+     "id": "sch_chimes"
+    }
+   },
+   "then": [
+    {
+     "sound": "xylophone"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_spoon_drums",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "spoon"
+    },
+    "on": {
+     "id": "sch_bongos"
+    }
+   },
+   "then": [
+    {
+     "sound": "drum"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_stick_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "sch_sticker"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "pop"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_tap_new_paper",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "sch_easel"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "base"
+    },
+    {
+     "sound": "paper"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_tower",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_roof"
+    },
+    "on": {
+     "id": "sch_block"
+    }
+   },
+   "then": [
+    {
+     "sound": "cheer"
+    },
+    {
+     "effect": "confetti"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_water_bean",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "water"
+    },
+    "on": {
+     "id": "sch_sprout"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "grown"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_wet_bean",
+   "when": {
+    "do": "drop",
+    "item": {
+     "quality": "wet"
+    },
+    "on": {
+     "id": "sch_sprout"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "grown"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "school_wipe_slate",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sch_eraser"
+    },
+    "on": {
+     "id": "sch_slate"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "base"
+    },
+    {
+     "sound": "cloth"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  }
+ ],
+ "pieces": [],
+ "cast": [
+  {
+   "id": "juniper",
+   "name": "Juniper",
+   "size": "grownup",
+   "head": "otter",
+   "skin": "#b98059",
+   "face": "happy",
+   "outfit": "jumper_skirt",
+   "outfitColor": "#c8506b",
+   "shoes": "mary_janes",
+   "extras": [
+    "glasses"
+   ]
+  }
+ ],
+ "ui": [],
+ "frames": {
+  "item/sch_abacus/base": {
+   "x": -117.333,
+   "y": -215.333,
+   "w": 234.667,
+   "h": 222,
+   "sheet": "school-0"
+  },
+  "item/sch_abacus/on": {
+   "x": -117.333,
+   "y": -215.333,
+   "w": 234.667,
+   "h": 222,
+   "sheet": "school-0"
+  },
+  "item/sch_apple/base": {
+   "x": -46.667,
+   "y": -93.333,
+   "w": 93.333,
+   "h": 91.333,
+   "sheet": "school-1"
+  },
+  "item/sch_arch/base": {
+   "x": -85.333,
+   "y": -95.667,
+   "w": 170.667,
+   "h": 100,
+   "sheet": "school-0"
+  },
+  "item/sch_beanbag/base": {
+   "x": -142.667,
+   "y": -197,
+   "w": 285.333,
+   "h": 209.333,
+   "sheet": "school-0"
+  },
+  "item/sch_bell/base": {
+   "x": -45.333,
+   "y": -130.333,
+   "w": 90.667,
+   "h": 136,
+   "sheet": "school-1"
+  },
+  "item/sch_block/base": {
+   "x": -51.333,
+   "y": -97.333,
+   "w": 102.667,
+   "h": 100.667,
+   "sheet": "school-1"
+  },
+  "item/sch_bongos/base": {
+   "x": -104.667,
+   "y": -105.667,
+   "w": 209.333,
+   "h": 112,
+   "sheet": "school-0"
+  },
+  "item/sch_book/base": {
+   "x": -95,
+   "y": -123.333,
+   "w": 190,
+   "h": 128.667,
+   "sheet": "school-1"
+  },
+  "item/sch_book/castle": {
+   "x": -102.333,
+   "y": -122,
+   "w": 204.667,
+   "h": 127.333,
+   "sheet": "school-0"
+  },
+  "item/sch_book/frog": {
+   "x": -102.333,
+   "y": -122,
+   "w": 204.667,
+   "h": 127.333,
+   "sheet": "school-1"
+  },
+  "item/sch_books/base": {
+   "x": -72.333,
+   "y": -89.333,
+   "w": 144.667,
+   "h": 94,
+   "sheet": "school-1"
+  },
+  "item/sch_bookshelf/base": {
+   "x": -137.667,
+   "y": -307.333,
+   "w": 275.333,
+   "h": 317.333,
+   "sheet": "school-0"
+  },
+  "item/sch_brush/base": {
+   "x": -61,
+   "y": -40.333,
+   "w": 142.667,
+   "h": 37.333,
+   "sheet": "school-1"
+  },
+  "item/sch_cage/base": {
+   "x": -124,
+   "y": -191.667,
+   "w": 248,
+   "h": 201.333,
+   "sheet": "school-0"
+  },
+  "item/sch_cage/base/front": {
+   "x": -125.333,
+   "y": -238.333,
+   "w": 250.667,
+   "h": 238,
+   "sheet": "school-0"
+  },
+  "item/sch_carton/base": {
+   "x": -36.333,
+   "y": -138,
+   "w": 74,
+   "h": 140.667,
+   "sheet": "school-1"
+  },
+  "item/sch_chair/base": {
+   "x": -61.667,
+   "y": -225.333,
+   "w": 123.333,
+   "h": 230.667,
+   "sheet": "school-0"
+  },
+  "item/sch_chalk/base": {
+   "x": -47.333,
+   "y": -69.333,
+   "w": 94.667,
+   "h": 72,
+   "sheet": "school-0"
+  },
+  "item/sch_chimes/base": {
+   "x": -119.333,
+   "y": -152.333,
+   "w": 248,
+   "h": 158,
+   "sheet": "school-0"
+  },
+  "item/sch_clock/base": {
+   "x": -75.333,
+   "y": -149.667,
+   "w": 150.667,
+   "h": 151.333,
+   "sheet": "school-1"
+  },
+  "item/sch_cloud/base": {
+   "x": -75,
+   "y": -89.667,
+   "w": 142.667,
+   "h": 77.333,
+   "sheet": "school-1"
+  },
+  "item/sch_cubby/base": {
+   "x": -159.333,
+   "y": -335.667,
+   "w": 318.667,
+   "h": 348,
+   "sheet": "school-0"
+  },
+  "item/sch_cubby/base/front": {
+   "x": -127.333,
+   "y": -185.667,
+   "w": 254.667,
+   "h": 163.333,
+   "sheet": "school-0"
+  },
+  "item/sch_cushion/base": {
+   "x": -84.667,
+   "y": -67.667,
+   "w": 169.333,
+   "h": 73.333,
+   "sheet": "school-0"
+  },
+  "item/sch_cushion_green/base": {
+   "x": -84.667,
+   "y": -67.667,
+   "w": 169.333,
+   "h": 73.333,
+   "sheet": "school-0"
+  },
+  "item/sch_cymbals/base": {
+   "x": -76.333,
+   "y": -87.667,
+   "w": 152.667,
+   "h": 92,
+   "sheet": "school-1"
+  },
+  "item/sch_desk/base": {
+   "x": -113.667,
+   "y": -179.667,
+   "w": 227.333,
+   "h": 187.333,
+   "sheet": "school-0"
+  },
+  "item/sch_dino/base": {
+   "x": -125.333,
+   "y": -173.333,
+   "w": 238.667,
+   "h": 178.667,
+   "sheet": "school-0"
+  },
+  "item/sch_easel/apple": {
+   "x": -131.667,
+   "y": -462.333,
+   "w": 263.333,
+   "h": 472,
+   "sheet": "school-0"
+  },
+  "item/sch_easel/base": {
+   "x": -131.667,
+   "y": -462.333,
+   "w": 263.333,
+   "h": 472,
+   "sheet": "school-0"
+  },
+  "item/sch_easel/boat": {
+   "x": -131.667,
+   "y": -462.333,
+   "w": 263.333,
+   "h": 472,
+   "sheet": "school-0"
+  },
+  "item/sch_easel/rainbow": {
+   "x": -131.667,
+   "y": -462.333,
+   "w": 263.333,
+   "h": 472,
+   "sheet": "school-0"
+  },
+  "item/sch_easel/sun": {
+   "x": -131.667,
+   "y": -462.333,
+   "w": 263.333,
+   "h": 472,
+   "sheet": "school-0"
+  },
+  "item/sch_eraser/base": {
+   "x": -53.333,
+   "y": -53.333,
+   "w": 106.667,
+   "h": 56,
+   "sheet": "school-1"
+  },
+  "item/sch_fish/base": {
+   "x": -55.333,
+   "y": -75.333,
+   "w": 120.667,
+   "h": 70.667,
+   "sheet": "school-1"
+  },
+  "item/sch_flower/base": {
+   "x": -48,
+   "y": -99.333,
+   "w": 96,
+   "h": 93.333,
+   "sheet": "school-1"
+  },
+  "item/sch_globe/base": {
+   "x": -73,
+   "y": -165.333,
+   "w": 142.667,
+   "h": 170,
+   "sheet": "school-1"
+  },
+  "item/sch_globe/on": {
+   "x": -73,
+   "y": -165.333,
+   "w": 142.667,
+   "h": 170,
+   "sheet": "school-1"
+  },
+  "item/sch_glue/base": {
+   "x": -32.667,
+   "y": -113.333,
+   "w": 65.333,
+   "h": 116,
+   "sheet": "school-1"
+  },
+  "item/sch_grapes/base": {
+   "x": -38.333,
+   "y": -91.333,
+   "w": 81.333,
+   "h": 94,
+   "sheet": "school-1"
+  },
+  "item/sch_hamster/base": {
+   "x": -47.333,
+   "y": -91.333,
+   "w": 94.667,
+   "h": 94.667,
+   "sheet": "school-1"
+  },
+  "item/sch_heart/base": {
+   "x": -43.333,
+   "y": -80.667,
+   "w": 86.667,
+   "h": 80,
+   "sheet": "school-0"
+  },
+  "item/sch_lunchbox/base": {
+   "x": -79.667,
+   "y": -129.667,
+   "w": 159.333,
+   "h": 135.333,
+   "sheet": "school-1"
+  },
+  "item/sch_lunchbox/open": {
+   "x": -81.667,
+   "y": -143.667,
+   "w": 163.333,
+   "h": 149.333,
+   "sheet": "school-1"
+  },
+  "item/sch_lunchbox/open/front": {
+   "x": -77.667,
+   "y": -67.667,
+   "w": 155.333,
+   "h": 67.333,
+   "sheet": "school-0"
+  },
+  "item/sch_magnifier/base": {
+   "x": -70.667,
+   "y": -129,
+   "w": 148.667,
+   "h": 133.333,
+   "sheet": "school-1"
+  },
+  "item/sch_microscope/base": {
+   "x": -70.333,
+   "y": -193.667,
+   "w": 140.667,
+   "h": 198,
+   "sheet": "school-0"
+  },
+  "item/sch_moon/base": {
+   "x": -49.333,
+   "y": -97.333,
+   "w": 98.667,
+   "h": 97.333,
+   "sheet": "school-1"
+  },
+  "item/sch_owl_bag/base": {
+   "x": -69.667,
+   "y": -154.667,
+   "w": 139.333,
+   "h": 160,
+   "sheet": "school-1"
+  },
+  "item/sch_paint_blue/base": {
+   "x": -32.333,
+   "y": -72.667,
+   "w": 64.667,
+   "h": 75.333,
+   "sheet": "school-1"
+  },
+  "item/sch_paint_red/base": {
+   "x": -32.333,
+   "y": -72.667,
+   "w": 64.667,
+   "h": 75.333,
+   "sheet": "school-1"
+  },
+  "item/sch_paint_yellow/base": {
+   "x": -32.333,
+   "y": -72.667,
+   "w": 64.667,
+   "h": 75.333,
+   "sheet": "school-1"
+  },
+  "item/sch_palette/base": {
+   "x": -67.667,
+   "y": -77.667,
+   "w": 135.333,
+   "h": 82,
+   "sheet": "school-0"
+  },
+  "item/sch_paper_stack/base": {
+   "x": -70.333,
+   "y": -40.667,
+   "w": 143.333,
+   "h": 45.333,
+   "sheet": "school-0"
+  },
+  "item/sch_pencils/base": {
+   "x": -40,
+   "y": -162.667,
+   "w": 80,
+   "h": 166,
+   "sheet": "school-1"
+  },
+  "item/sch_plane/base": {
+   "x": -73,
+   "y": -74,
+   "w": 148,
+   "h": 77.333,
+   "sheet": "school-0"
+  },
+  "item/sch_rainbow/base": {
+   "x": -71.667,
+   "y": -83,
+   "w": 143.333,
+   "h": 83.333,
+   "sheet": "school-1"
+  },
+  "item/sch_recorder/base": {
+   "x": -101,
+   "y": -51.667,
+   "w": 196.667,
+   "h": 48.667,
+   "sheet": "school-0"
+  },
+  "item/sch_rocket/base": {
+   "x": -57.667,
+   "y": -187.333,
+   "w": 115.333,
+   "h": 190.667,
+   "sheet": "school-1"
+  },
+  "item/sch_rocket/on": {
+   "x": -57.667,
+   "y": -211.333,
+   "w": 115.333,
+   "h": 240.667,
+   "sheet": "school-0"
+  },
+  "item/sch_rocket_bag/base": {
+   "x": -59.333,
+   "y": -161.333,
+   "w": 118.667,
+   "h": 166.667,
+   "sheet": "school-1"
+  },
+  "item/sch_roof/base": {
+   "x": -62.667,
+   "y": -87.333,
+   "w": 125.333,
+   "h": 90.667,
+   "sheet": "school-1"
+  },
+  "item/sch_rosette/base": {
+   "x": -44,
+   "y": -110.667,
+   "w": 88,
+   "h": 114,
+   "sheet": "school-1"
+  },
+  "item/sch_ruler/base": {
+   "x": -89.667,
+   "y": -35.667,
+   "w": 179.333,
+   "h": 37.333,
+   "sheet": "school-0"
+  },
+  "item/sch_sandwich/base": {
+   "x": -58,
+   "y": -81.333,
+   "w": 116,
+   "h": 84.667,
+   "sheet": "school-1"
+  },
+  "item/sch_seed_bag/base": {
+   "x": -42,
+   "y": -105.333,
+   "w": 84,
+   "h": 108.667,
+   "sheet": "school-1"
+  },
+  "item/sch_seeds/base": {
+   "x": -24.667,
+   "y": -45.333,
+   "w": 49.333,
+   "h": 47.333,
+   "sheet": "school-0"
+  },
+  "item/sch_sheet/base": {
+   "x": -47.667,
+   "y": -109.333,
+   "w": 95.333,
+   "h": 112,
+   "sheet": "school-1"
+  },
+  "item/sch_sheet/painted": {
+   "x": -47.667,
+   "y": -109.333,
+   "w": 95.333,
+   "h": 112,
+   "sheet": "school-1"
+  },
+  "item/sch_slate/base": {
+   "x": -85.333,
+   "y": -139.333,
+   "w": 170.667,
+   "h": 145.333,
+   "sheet": "school-1"
+  },
+  "item/sch_slate/drawn": {
+   "x": -85.333,
+   "y": -139.333,
+   "w": 170.667,
+   "h": 145.333,
+   "sheet": "school-1"
+  },
+  "item/sch_sorter/base": {
+   "x": -81.333,
+   "y": -123.333,
+   "w": 162.667,
+   "h": 128.667,
+   "sheet": "school-1"
+  },
+  "item/sch_sprout/base": {
+   "x": -43.667,
+   "y": -97.333,
+   "w": 87.333,
+   "h": 100.667,
+   "sheet": "school-1"
+  },
+  "item/sch_sprout/grown": {
+   "x": -45,
+   "y": -199.333,
+   "w": 90,
+   "h": 202.667,
+   "sheet": "school-0"
+  },
+  "item/sch_star/base": {
+   "x": -49.333,
+   "y": -99.333,
+   "w": 98.667,
+   "h": 93.333,
+   "sheet": "school-1"
+  },
+  "item/sch_sun/base": {
+   "x": -58,
+   "y": -112,
+   "w": 116,
+   "h": 116,
+   "sheet": "school-1"
+  },
+  "item/sch_tank/base": {
+   "x": -115.333,
+   "y": -187.333,
+   "w": 230.667,
+   "h": 194.667,
+   "sheet": "school-0"
+  },
+  "item/sch_tank/on": {
+   "x": -143.333,
+   "y": -243.333,
+   "w": 286.667,
+   "h": 286.667,
+   "sheet": "school-0"
+  },
+  "item/sch_teacher_desk/base": {
+   "x": -190.667,
+   "y": -253.333,
+   "w": 381.333,
+   "h": 265.333,
+   "sheet": "school-0"
+  },
+  "item/sch_triangle/base": {
+   "x": -66,
+   "y": -143.333,
+   "w": 158,
+   "h": 139.333,
+   "sheet": "school-1"
+  },
+  "item/sch_water_cup/base": {
+   "x": -45.667,
+   "y": -94.667,
+   "w": 108.667,
+   "h": 98,
+   "sheet": "school-1"
+  },
+  "item/sch_wheel/base": {
+   "x": -75,
+   "y": -160.667,
+   "w": 150,
+   "h": 165.333,
+   "sheet": "school-1"
+  },
+  "item/sch_wheel/on": {
+   "x": -103.667,
+   "y": -160.667,
+   "w": 207.333,
+   "h": 165.333,
+   "sheet": "school-1"
+  }
+ },
+ "sheets": {
+  "school": [
+   {
+    "name": "school-0",
+    "image": "school-0.webp",
+    "data": "school-0.json",
+    "w": 2047,
+    "h": 2038
+   },
+   {
+    "name": "school-1",
+    "image": "school-1.webp",
+    "data": "school-1.json",
+    "w": 2044,
+    "h": 895
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "format": 1,
+ "set": "new_year",
+ "packs": [
+  {
+   "id": "new_year",
+   "name": "New Year's",
+   "season": "winter",
+   "sets": [
+    "new_year",
+    "new_year_sky"
+   ],
+   "scenes": [
+    "party_hall",
+    "rooftop"
+   ],
+   "dolls": {
+    "hats": [
+     "ny_top_hat",
+     "ny_tiara",
+     "ny_cone_hat",
+     "ny_star_band",
+     "sky_moon_band",
+     "sky_earflap_hat"
+    ],
+    "extras": [
+     "ny_star_glasses",
+     "ny_heart_glasses",
+     "ny_bow_tie",
+     "ny_boa",
+     "sky_glow_bracelets",
+     "sky_glow_necklace",
+     "sky_moon_cape",
+     "sky_patch_cape"
+    ],
+    "outfits": [
+     "ny_sparkle_dress",
+     "ny_party_suit",
+     "ny_disco_jumpsuit",
+     "sky_star_pajamas",
+     "sky_knit_poncho"
+    ],
+    "shoes": [
+     "ny_glitter_shoes",
+     "sky_bunny_slippers",
+     "sky_star_boots"
+    ]
+   }
+  }
+ ],
+ "frames": {
+  "cover/new_year": {
+   "x": 0,
+   "y": 0,
+   "w": 600,
+   "h": 400,
+   "sheet": "map_new_year-0"
+  }
+ },
+ "sheets": {
+  "map_new_year": [
+   {
+    "name": "map_new_year-0",
+    "image": "map_new_year-0.webp",
+    "data": "map_new_year-0.json",
+    "w": 1236,
+    "h": 604
+   }
+  ]
+ }
+}

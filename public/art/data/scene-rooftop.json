@@ -1,0 +1,293 @@
+{
+ "format": 1,
+ "set": "new_year_sky",
+ "scenes": [
+  {
+   "id": "rooftop",
+   "name": "Rooftop",
+   "width": 2600,
+   "sets": [
+    "new_year_sky"
+   ],
+   "theme": "night",
+   "place": [
+    {
+     "item": "sky_fairy_arch",
+     "x": 600,
+     "y": 906,
+     "state": "on"
+    },
+    {
+     "item": "sky_swing_bench",
+     "x": 200,
+     "y": 950
+    },
+    {
+     "item": "sky_wind_chime",
+     "x": 210,
+     "y": 380
+    },
+    {
+     "item": "sky_telescope",
+     "x": 950,
+     "y": 960
+    },
+    {
+     "item": "sky_roof_bell",
+     "x": 1180,
+     "y": 912
+    },
+    {
+     "item": "sky_wish_lantern",
+     "x": 860,
+     "y": 470
+    },
+    {
+     "item": "sky_heart_lantern",
+     "x": 1150,
+     "y": 390
+    },
+    {
+     "item": "sky_cocoa_cart",
+     "x": 1400,
+     "y": 930
+    },
+    {
+     "item": "sky_cocoa_flask",
+     "x": 1480,
+     "y": 772
+    },
+    {
+     "item": "sky_churros",
+     "x": 1400,
+     "y": 772
+    },
+    {
+     "item": "sky_star_launcher",
+     "x": 1640,
+     "y": 766,
+     "state": "on"
+    },
+    {
+     "item": "sky_heart_launcher",
+     "x": 1850,
+     "y": 766
+    },
+    {
+     "item": "sky_flower_launcher",
+     "x": 2060,
+     "y": 766,
+     "state": "on"
+    },
+    {
+     "item": "sky_breakfast_table",
+     "x": 1890,
+     "y": 1130
+    },
+    {
+     "item": "sky_dumpling_steamer",
+     "x": 1760,
+     "y": 946
+    },
+    {
+     "item": "sky_waffle",
+     "x": 1900,
+     "y": 946
+    },
+    {
+     "item": "sky_smoothie",
+     "x": 2020,
+     "y": 946
+    },
+    {
+     "item": "sky_wish_board",
+     "x": 2318,
+     "y": 640,
+     "has": [
+      "sky_wish_read",
+      "sky_wish_grow"
+     ]
+    },
+    {
+     "item": "sky_calendar",
+     "x": 2310,
+     "y": 880
+    },
+    {
+     "item": "sky_moonflower",
+     "x": 2160,
+     "y": 930
+    },
+    {
+     "item": "sky_owl_house",
+     "x": 2500,
+     "y": 985,
+     "has": [
+      "sky_owl"
+     ]
+    },
+    {
+     "item": "sky_herb_planter",
+     "x": 2465,
+     "y": 1140
+    },
+    {
+     "item": "sky_cat",
+     "x": 2220,
+     "y": 1140
+    },
+    {
+     "item": "sky_moon_cushion",
+     "x": 120,
+     "y": 1140
+    },
+    {
+     "item": "sky_star_projector",
+     "x": 940,
+     "y": 1130
+    },
+    {
+     "item": "sky_glow_jar",
+     "x": 1120,
+     "y": 1040
+    },
+    {
+     "item": "sky_beanbag",
+     "x": 1400,
+     "y": 1110
+    },
+    {
+     "item": "sky_toy_rocket",
+     "x": 1600,
+     "y": 1100
+    },
+    {
+     "item": "sky_moon_gong",
+     "x": 2340,
+     "y": 1045
+    },
+    {
+     "item": "sky_star_quilt",
+     "x": 1180,
+     "y": 1155
+    }
+   ],
+   "dolls": [
+    "otto",
+    "nana_tansy"
+   ],
+   "lights": [
+    [
+     200,
+     560,
+     330,
+     "#ffd27a"
+    ],
+    [
+     1300,
+     720,
+     320,
+     "#ffc46a"
+    ],
+    [
+     1950,
+     800,
+     300,
+     "#ffd998"
+    ],
+    [
+     2380,
+     420,
+     300,
+     "#ffb884"
+    ]
+   ],
+   "ambient": "garden",
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "rooftop": {
+   "day": [
+    {
+     "file": "scene-rooftop-day-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-rooftop-day-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-rooftop-day-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-rooftop-dusk-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-rooftop-dusk-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-rooftop-dusk-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-rooftop-night-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-rooftop-night-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-rooftop-night-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/rooftop": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_new_year_sky-0"
+  }
+ },
+ "sheets": {
+  "map_new_year_sky": [
+   {
+    "name": "map_new_year_sky-0",
+    "image": "map_new_year_sky-0.webp",
+    "data": "map_new_year_sky-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ]
+ }
+}

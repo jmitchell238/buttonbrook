@@ -1,0 +1,2311 @@
+{
+ "format": 1,
+ "set": "market",
+ "items": [
+  {
+   "id": "aubergine",
+   "name": "Aubergine",
+   "set": "market",
+   "size": [
+    144,
+    74
+   ],
+   "tags": [
+    "market",
+    "food",
+    "vegetable",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "balloon",
+   "name": "Balloon",
+   "set": "market",
+   "size": [
+    80,
+    180
+   ],
+   "tags": [
+    "market",
+    "toy",
+    "party",
+    "bouncy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "bounce": true,
+    "tap": {
+     "sound": "squeak"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "balloon_stand",
+   "name": "Balloon bucket",
+   "set": "market",
+   "size": [
+    210,
+    442
+   ],
+   "tags": [
+    "market",
+    "furniture",
+    "toy",
+    "party"
+   ],
+   "parts": {
+    "fixed": true,
+    "source": {
+     "gives": "balloon",
+     "max": 6
+    },
+    "tap": {
+     "sound": "squeak"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "banana",
+   "name": "Banana",
+   "set": "market",
+   "size": [
+    136,
+    66
+   ],
+   "tags": [
+    "market",
+    "food",
+    "fruit",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "bell_pepper",
+   "name": "Pepper",
+   "set": "market",
+   "size": [
+    96,
+    86
+   ],
+   "tags": [
+    "market",
+    "food",
+    "vegetable",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "broccoli",
+   "name": "Broccoli",
+   "set": "market",
+   "size": [
+    110,
+    110
+   ],
+   "tags": [
+    "market",
+    "food",
+    "vegetable",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "busy_bee",
+   "name": "Bee",
+   "set": "market",
+   "size": [
+    100,
+    90
+   ],
+   "tags": [
+    "market",
+    "animal",
+    "toy"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "whistle",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cabbage",
+   "name": "Cabbage",
+   "set": "market",
+   "size": [
+    116,
+    98
+   ],
+   "tags": [
+    "market",
+    "food",
+    "vegetable",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cherries",
+   "name": "Cherries",
+   "set": "market",
+   "size": [
+    92,
+    112
+   ],
+   "tags": [
+    "market",
+    "food",
+    "fruit",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "crate",
+   "name": "Crate",
+   "set": "market",
+   "size": [
+    176,
+    96
+   ],
+   "tags": [
+    "market",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -44,
+       -52
+      ],
+      [
+       0,
+       -58
+      ],
+      [
+       44,
+       -52
+      ]
+     ],
+     "accepts": null
+    },
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "daisy_bunch",
+   "name": "Daisies",
+   "set": "market",
+   "size": [
+    112,
+    166
+   ],
+   "tags": [
+    "market",
+    "flower",
+    "plant",
+    "gift",
+    "market_bloom"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "flower_cart",
+   "name": "Flower cart",
+   "set": "market",
+   "size": [
+    420,
+    320
+   ],
+   "tags": [
+    "market",
+    "furniture",
+    "flower",
+    "vehicle"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "fountain",
+   "name": "Fountain",
+   "set": "market",
+   "size": [
+    416,
+    372
+   ],
+   "tags": [
+    "market",
+    "furniture",
+    "water",
+    "wishing_well"
+   ],
+   "parts": {
+    "fixed": true,
+    "source": {
+     "gives": "wet"
+    },
+    "tap": {
+     "sound": "splash"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "fox_puppet",
+   "name": "Fox puppet",
+   "set": "market",
+   "size": [
+    98,
+    146
+   ],
+   "tags": [
+    "market",
+    "toy",
+    "soft",
+    "fabric"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "giggle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "frog_puppet",
+   "name": "Frog puppet",
+   "set": "market",
+   "size": [
+    98,
+    130
+   ],
+   "tags": [
+    "market",
+    "toy",
+    "soft",
+    "fabric"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "boing"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "fruit_stall",
+   "name": "Fruit stall",
+   "set": "market",
+   "size": [
+    524,
+    536
+   ],
+   "tags": [
+    "market",
+    "furniture",
+    "shop"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -190,
+      190,
+      -212
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "grapes",
+   "name": "Grapes",
+   "set": "market",
+   "size": [
+    84,
+    102
+   ],
+   "tags": [
+    "market",
+    "food",
+    "fruit",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "guitar",
+   "name": "Guitar",
+   "set": "market",
+   "size": [
+    106,
+    226
+   ],
+   "tags": [
+    "market",
+    "music",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "music",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "holey_cheese",
+   "name": "Cheese wedge",
+   "set": "market",
+   "size": [
+    128,
+    96
+   ],
+   "tags": [
+    "market",
+    "food"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "honey_jar",
+   "name": "Honey",
+   "set": "market",
+   "size": [
+    100,
+    100
+   ],
+   "tags": [
+    "market",
+    "food",
+    "sweet"
+   ],
+   "parts": {
+    "emits": "messy",
+    "weight": "light",
+    "tap": {
+     "sound": "glass"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "honey_stall",
+   "name": "Honey stall",
+   "set": "market",
+   "size": [
+    524,
+    536
+   ],
+   "tags": [
+    "market",
+    "furniture",
+    "shop"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -190,
+      190,
+      -212
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "honeycomb",
+   "name": "Honeycomb",
+   "set": "market",
+   "size": [
+    126,
+    94
+   ],
+   "tags": [
+    "market",
+    "food",
+    "sweet"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "maracas",
+   "name": "Maracas",
+   "set": "market",
+   "size": [
+    124,
+    112
+   ],
+   "tags": [
+    "market",
+    "music",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "rustle",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "market_basket",
+   "name": "Shopping basket",
+   "set": "market",
+   "size": [
+    144,
+    146
+   ],
+   "tags": [
+    "market",
+    "container",
+    "shop"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -24,
+       -56
+      ],
+      [
+       24,
+       -56
+      ]
+     ],
+     "accepts": [
+      "food",
+      "flower",
+      "drink"
+     ]
+    },
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "market_bench",
+   "name": "Bench",
+   "set": "market",
+   "size": [
+    420,
+    216
+   ],
+   "tags": [
+    "market",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": -100,
+      "y": -92,
+      "pose": "sit"
+     },
+     {
+      "x": 100,
+      "y": -92,
+      "pose": "sit"
+     }
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "market_cat",
+   "name": "Market cat",
+   "set": "market",
+   "size": [
+    150,
+    146
+   ],
+   "tags": [
+    "market",
+    "animal",
+    "soft"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "meow"
+    }
+   },
+   "states": [
+    "base",
+    "sleep"
+   ]
+  },
+  {
+   "id": "market_coin",
+   "name": "Market coin",
+   "set": "market",
+   "size": [
+    62,
+    62
+   ],
+   "tags": [
+    "market",
+    "money",
+    "round",
+    "coin"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "ting",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "market_scales",
+   "name": "Scales",
+   "set": "market",
+   "size": [
+    170,
+    176
+   ],
+   "tags": [
+    "market",
+    "machine",
+    "tool",
+    "shop"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -56,
+      56,
+      -164
+     ]
+    ],
+    "weight": "heavy",
+    "tap": {
+     "sound": "metal"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "market_tambourine",
+   "name": "Tambourine",
+   "set": "market",
+   "size": [
+    118,
+    116
+   ],
+   "tags": [
+    "market",
+    "music",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "sleigh_bells",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "market_xylophone",
+   "name": "Xylophone",
+   "set": "market",
+   "size": [
+    190,
+    128
+   ],
+   "tags": [
+    "market",
+    "music",
+    "toy"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "xylophone",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "melon_slice",
+   "name": "Melon slice",
+   "set": "market",
+   "size": [
+    136,
+    62
+   ],
+   "tags": [
+    "market",
+    "food",
+    "fruit",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "mushroom",
+   "name": "Mushroom",
+   "set": "market",
+   "size": [
+    100,
+    90
+   ],
+   "tags": [
+    "market",
+    "food",
+    "vegetable",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 1
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "onion",
+   "name": "Onion",
+   "set": "market",
+   "size": [
+    86,
+    92
+   ],
+   "tags": [
+    "market",
+    "food",
+    "vegetable",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "orange",
+   "name": "Orange",
+   "set": "market",
+   "size": [
+    84,
+    90
+   ],
+   "tags": [
+    "market",
+    "food",
+    "fruit",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "pea_pod",
+   "name": "Pea pod",
+   "set": "market",
+   "size": [
+    134,
+    56
+   ],
+   "tags": [
+    "market",
+    "food",
+    "vegetable",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "pear",
+   "name": "Pear",
+   "set": "market",
+   "size": [
+    90,
+    108
+   ],
+   "tags": [
+    "market",
+    "food",
+    "fruit",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "pigeon",
+   "name": "Pigeon",
+   "set": "market",
+   "size": [
+    132,
+    94
+   ],
+   "tags": [
+    "market",
+    "animal"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "tweet"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "pineapple",
+   "name": "Pineapple",
+   "set": "market",
+   "size": [
+    100,
+    156
+   ],
+   "tags": [
+    "market",
+    "food",
+    "fruit",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "pinwheel",
+   "name": "Pinwheel",
+   "set": "market",
+   "size": [
+    128,
+    192
+   ],
+   "tags": [
+    "market",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "whoosh"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "pipe_flute",
+   "name": "Flute",
+   "set": "market",
+   "size": [
+    184,
+    34
+   ],
+   "tags": [
+    "market",
+    "music",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "whistle",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "plum",
+   "name": "Plum",
+   "set": "market",
+   "size": [
+    72,
+    80
+   ],
+   "tags": [
+    "market",
+    "food",
+    "fruit",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "potato_sack",
+   "name": "Potato sack",
+   "set": "market",
+   "size": [
+    156,
+    140
+   ],
+   "tags": [
+    "market",
+    "vegetable",
+    "fabric"
+   ],
+   "parts": {
+    "weight": "heavy",
+    "tap": {
+     "sound": "thud"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "potted_sunflower",
+   "name": "Sunflower",
+   "set": "market",
+   "size": [
+    104,
+    220
+   ],
+   "tags": [
+    "market",
+    "flower",
+    "plant",
+    "market_bloom"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "pumpkin",
+   "name": "Pumpkin",
+   "set": "market",
+   "size": [
+    156,
+    126
+   ],
+   "tags": [
+    "market",
+    "food",
+    "vegetable",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "puppet_stand",
+   "name": "Puppet theatre",
+   "set": "market",
+   "size": [
+    344,
+    486
+   ],
+   "tags": [
+    "market",
+    "furniture",
+    "toy"
+   ],
+   "parts": {
+    "fixed": true,
+    "toggle": {
+     "on": "open"
+    },
+    "tap": {
+     "sound": "music",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "round_cheese",
+   "name": "Round cheese",
+   "set": "market",
+   "size": [
+    136,
+    86
+   ],
+   "tags": [
+    "market",
+    "food"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "seed_pot",
+   "name": "Seed pot",
+   "set": "market",
+   "size": [
+    100,
+    76
+   ],
+   "tags": [
+    "market",
+    "plant",
+    "garden"
+   ],
+   "parts": {},
+   "states": [
+    "base",
+    "bloom"
+   ]
+  },
+  {
+   "id": "straw_hat",
+   "name": "Straw hat",
+   "set": "market",
+   "size": [
+    160,
+    92
+   ],
+   "tags": [
+    "market",
+    "clothing",
+    "wearable"
+   ],
+   "parts": {
+    "wear": "hat",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "street_lamp",
+   "name": "Street lamp",
+   "set": "market",
+   "size": [
+    126,
+    572
+   ],
+   "tags": [
+    "market",
+    "furniture",
+    "light"
+   ],
+   "parts": {
+    "fixed": true,
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -486,
+      380,
+      "#ffd27a"
+     ]
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sweetcorn",
+   "name": "Sweetcorn",
+   "set": "market",
+   "size": [
+    84,
+    116
+   ],
+   "tags": [
+    "market",
+    "food",
+    "vegetable",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "tomato",
+   "name": "Tomato",
+   "set": "market",
+   "size": [
+    80,
+    72
+   ],
+   "tags": [
+    "market",
+    "food",
+    "vegetable",
+    "ripe"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "toy_drum",
+   "name": "Drum",
+   "set": "market",
+   "size": [
+    144,
+    118
+   ],
+   "tags": [
+    "market",
+    "music",
+    "toy"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "drum",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "tulip_bunch",
+   "name": "Tulips",
+   "set": "market",
+   "size": [
+    104,
+    170
+   ],
+   "tags": [
+    "market",
+    "flower",
+    "plant",
+    "gift",
+    "market_bloom"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "veg_stall",
+   "name": "Vegetable stall",
+   "set": "market",
+   "size": [
+    524,
+    536
+   ],
+   "tags": [
+    "market",
+    "furniture",
+    "shop"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -190,
+      190,
+      -212
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "wagon",
+   "name": "Red wagon",
+   "set": "market",
+   "size": [
+    320,
+    176
+   ],
+   "tags": [
+    "market",
+    "container",
+    "vehicle",
+    "toy"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -76,
+       -82
+      ],
+      [
+       -26,
+       -88
+      ],
+      [
+       26,
+       -86
+      ],
+      [
+       76,
+       -82
+      ]
+     ],
+     "accepts": null
+    },
+    "weight": "heavy",
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "watermelon",
+   "name": "Watermelon",
+   "set": "market",
+   "size": [
+    156,
+    136
+   ],
+   "tags": [
+    "market",
+    "food",
+    "fruit",
+    "ripe",
+    "round"
+   ],
+   "parts": {
+    "weight": "heavy",
+    "tap": {
+     "sound": "thud"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "priority": 0,
+   "id": "market_bee_flower",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "busy_bee"
+    },
+    "on": {
+     "tag": "market_bloom"
+    }
+   },
+   "then": [
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_bee_honey",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "busy_bee"
+    },
+    "on": {
+     "id": "honey_stall"
+    }
+   },
+   "then": [
+    {
+     "make": "honeycomb"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_bird_crumbs",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "baking"
+    },
+    "on": {
+     "id": "pigeon"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "tweet"
+    },
+    {
+     "effect": "crumbs"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_cat_cheese",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "id": "market_cat"
+    }
+   },
+   "then": [
+    {
+     "sound": "meow"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_cat_nap",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "soft"
+    },
+    "on": {
+     "id": "market_cat"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "sleep"
+    },
+    {
+     "sound": "lullaby"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "calm"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_drum_bounce",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "bouncy"
+    },
+    "on": {
+     "id": "toy_drum"
+    }
+   },
+   "then": [
+    {
+     "sound": "drum"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "silly"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_flower_gift",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "market_bloom"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_grow",
+   "when": {
+    "do": "drop",
+    "item": {
+     "quality": "wet"
+    },
+    "on": {
+     "id": "seed_pot"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "bloom"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_pot_to_water",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "seed_pot"
+    },
+    "on": {
+     "tag": "water"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "bloom"
+    },
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_pumpkin_magic",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "light"
+    },
+    "on": {
+     "id": "pumpkin"
+    }
+   },
+   "then": [
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "fireworks"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_sticky",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "honey_jar"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "set": "on",
+     "quality": "messy",
+     "to": 1
+    },
+    {
+     "sound": "squeak"
+    },
+    {
+     "react": "silly"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_tap_cat",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "market_cat"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "base"
+    },
+    {
+     "sound": "meow"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_tap_slice",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "watermelon"
+    }
+   },
+   "then": [
+    {
+     "make": "melon_slice"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "chop"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_water_pot",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "water"
+    },
+    "on": {
+     "id": "seed_pot"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "bloom"
+    },
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_weigh",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "id": "market_scales"
+    }
+   },
+   "then": [
+    {
+     "sound": "bell"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "market_wish",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "money"
+    },
+    "on": {
+     "tag": "wishing_well"
+    }
+   },
+   "then": [
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  }
+ ],
+ "pieces": [],
+ "cast": [],
+ "ui": [],
+ "frames": {
+  "item/aubergine/base": {
+   "x": -59.667,
+   "y": -78.333,
+   "w": 142,
+   "h": 84,
+   "sheet": "market-0"
+  },
+  "item/balloon/base": {
+   "x": -39.333,
+   "y": -180.667,
+   "w": 78.667,
+   "h": 182,
+   "sheet": "market-0"
+  },
+  "item/balloon_stand/base": {
+   "x": -105.333,
+   "y": -442.333,
+   "w": 210.667,
+   "h": 450,
+   "sheet": "market-0"
+  },
+  "item/banana/base": {
+   "x": -69.667,
+   "y": -61,
+   "w": 140.667,
+   "h": 64.667,
+   "sheet": "market-0"
+  },
+  "item/bell_pepper/base": {
+   "x": -48.667,
+   "y": -97.333,
+   "w": 98,
+   "h": 102,
+   "sheet": "market-1"
+  },
+  "item/broccoli/base": {
+   "x": -55.667,
+   "y": -105.333,
+   "w": 111.333,
+   "h": 109.333,
+   "sheet": "market-1"
+  },
+  "item/busy_bee/base": {
+   "x": -48,
+   "y": -87.333,
+   "w": 98.667,
+   "h": 89.333,
+   "sheet": "market-1"
+  },
+  "item/cabbage/base": {
+   "x": -55.333,
+   "y": -95.333,
+   "w": 110.667,
+   "h": 99.333,
+   "sheet": "market-1"
+  },
+  "item/cherries/base": {
+   "x": -47.333,
+   "y": -105.333,
+   "w": 92.667,
+   "h": 109.333,
+   "sheet": "market-0"
+  },
+  "item/crate/base": {
+   "x": -85.667,
+   "y": -93.667,
+   "w": 171.333,
+   "h": 101.333,
+   "sheet": "market-0"
+  },
+  "item/crate/base/front": {
+   "x": -87.667,
+   "y": -71.667,
+   "w": 175.333,
+   "h": 71.333,
+   "sheet": "market-0"
+  },
+  "item/daisy_bunch/base": {
+   "x": -59.333,
+   "y": -167.333,
+   "w": 118.667,
+   "h": 172,
+   "sheet": "market-1"
+  },
+  "item/flower_cart/base": {
+   "x": -180.667,
+   "y": -328,
+   "w": 395.333,
+   "h": 339.333,
+   "sheet": "market-1"
+  },
+  "item/fountain/base": {
+   "x": -209.667,
+   "y": -374.333,
+   "w": 419.333,
+   "h": 386.667,
+   "sheet": "market-1"
+  },
+  "item/fox_puppet/base": {
+   "x": -48.333,
+   "y": -145.333,
+   "w": 96.667,
+   "h": 149.333,
+   "sheet": "market-1"
+  },
+  "item/frog_puppet/base": {
+   "x": -47.333,
+   "y": -127.667,
+   "w": 94.667,
+   "h": 131.333,
+   "sheet": "market-1"
+  },
+  "item/fruit_stall/base": {
+   "x": -263.667,
+   "y": -535.667,
+   "w": 527.333,
+   "h": 550,
+   "sheet": "market-0"
+  },
+  "item/grapes/base": {
+   "x": -42.667,
+   "y": -99.333,
+   "w": 85.333,
+   "h": 103.333,
+   "sheet": "market-1"
+  },
+  "item/guitar/base": {
+   "x": -55,
+   "y": -223.333,
+   "w": 110,
+   "h": 228,
+   "sheet": "market-0"
+  },
+  "item/holey_cheese/base": {
+   "x": -63.333,
+   "y": -95.333,
+   "w": 126.667,
+   "h": 100,
+   "sheet": "market-0"
+  },
+  "item/honey_jar/base": {
+   "x": -50,
+   "y": -96,
+   "w": 100,
+   "h": 100.667,
+   "sheet": "market-1"
+  },
+  "item/honey_stall/base": {
+   "x": -263.667,
+   "y": -535.667,
+   "w": 527.333,
+   "h": 550,
+   "sheet": "market-0"
+  },
+  "item/honeycomb/base": {
+   "x": -63.667,
+   "y": -92.667,
+   "w": 129.333,
+   "h": 96.667,
+   "sheet": "market-1"
+  },
+  "item/maracas/base": {
+   "x": -70,
+   "y": -104.667,
+   "w": 140,
+   "h": 109.333,
+   "sheet": "market-1"
+  },
+  "item/market_basket/base": {
+   "x": -74,
+   "y": -149.333,
+   "w": 148,
+   "h": 156,
+   "sheet": "market-1"
+  },
+  "item/market_basket/base/front": {
+   "x": -74.667,
+   "y": -76.667,
+   "w": 149.333,
+   "h": 78,
+   "sheet": "market-0"
+  },
+  "item/market_bench/base": {
+   "x": -201.333,
+   "y": -215.333,
+   "w": 402.667,
+   "h": 224.667,
+   "sheet": "market-0"
+  },
+  "item/market_cat/base": {
+   "x": -53.333,
+   "y": -143.667,
+   "w": 130.667,
+   "h": 148,
+   "sheet": "market-1"
+  },
+  "item/market_cat/sleep": {
+   "x": -72,
+   "y": -83.667,
+   "w": 144,
+   "h": 89.333,
+   "sheet": "market-0"
+  },
+  "item/market_coin/base": {
+   "x": -30.333,
+   "y": -60.667,
+   "w": 60.667,
+   "h": 63.333,
+   "sheet": "market-0"
+  },
+  "item/market_scales/base": {
+   "x": -85.333,
+   "y": -174.333,
+   "w": 170.667,
+   "h": 180.667,
+   "sheet": "market-1"
+  },
+  "item/market_tambourine/base": {
+   "x": -60.333,
+   "y": -115.333,
+   "w": 120.667,
+   "h": 120,
+   "sheet": "market-1"
+  },
+  "item/market_xylophone/base": {
+   "x": -93.333,
+   "y": -127.667,
+   "w": 186.667,
+   "h": 133.333,
+   "sheet": "market-0"
+  },
+  "item/melon_slice/base": {
+   "x": -67.667,
+   "y": -59.667,
+   "w": 135.333,
+   "h": 63.333,
+   "sheet": "market-0"
+  },
+  "item/mushroom/base": {
+   "x": -49.333,
+   "y": -87.333,
+   "w": 98.667,
+   "h": 91.333,
+   "sheet": "market-1"
+  },
+  "item/onion/base": {
+   "x": -43,
+   "y": -92.667,
+   "w": 86,
+   "h": 96.667,
+   "sheet": "market-1"
+  },
+  "item/orange/base": {
+   "x": -41.333,
+   "y": -88,
+   "w": 82.667,
+   "h": 92,
+   "sheet": "market-1"
+  },
+  "item/pea_pod/base": {
+   "x": -65.667,
+   "y": -62.667,
+   "w": 138,
+   "h": 66.667,
+   "sheet": "market-0"
+  },
+  "item/pear/base": {
+   "x": -43.667,
+   "y": -105.333,
+   "w": 87.333,
+   "h": 109.333,
+   "sheet": "market-1"
+  },
+  "item/pigeon/base": {
+   "x": -60.667,
+   "y": -91.333,
+   "w": 126,
+   "h": 95.333,
+   "sheet": "market-1"
+  },
+  "item/pineapple/base": {
+   "x": -39.667,
+   "y": -154.333,
+   "w": 79.333,
+   "h": 158,
+   "sheet": "market-0"
+  },
+  "item/pinwheel/base": {
+   "x": -53.333,
+   "y": -183.333,
+   "w": 106.667,
+   "h": 188,
+   "sheet": "market-0"
+  },
+  "item/pinwheel/on": {
+   "x": -60.667,
+   "y": -188.667,
+   "w": 121.333,
+   "h": 193.333,
+   "sheet": "market-0"
+  },
+  "item/pipe_flute/base": {
+   "x": -91.667,
+   "y": -33.667,
+   "w": 177.333,
+   "h": 35.333,
+   "sheet": "market-0"
+  },
+  "item/plum/base": {
+   "x": -33.333,
+   "y": -72.667,
+   "w": 66.667,
+   "h": 76.667,
+   "sheet": "market-0"
+  },
+  "item/potato_sack/base": {
+   "x": -78.333,
+   "y": -137,
+   "w": 156.667,
+   "h": 145.333,
+   "sheet": "market-1"
+  },
+  "item/potted_sunflower/base": {
+   "x": -72.667,
+   "y": -242.667,
+   "w": 145.333,
+   "h": 247.333,
+   "sheet": "market-0"
+  },
+  "item/pumpkin/base": {
+   "x": -77.667,
+   "y": -131,
+   "w": 155.333,
+   "h": 134.667,
+   "sheet": "market-1"
+  },
+  "item/puppet_stand/base": {
+   "x": -171.333,
+   "y": -486.667,
+   "w": 342.667,
+   "h": 496.667,
+   "sheet": "market-0"
+  },
+  "item/puppet_stand/open": {
+   "x": -171.333,
+   "y": -486.667,
+   "w": 342.667,
+   "h": 496.667,
+   "sheet": "market-0"
+  },
+  "item/round_cheese/base": {
+   "x": -67.667,
+   "y": -83.667,
+   "w": 136,
+   "h": 89.333,
+   "sheet": "market-1"
+  },
+  "item/seed_pot/base": {
+   "x": -47.333,
+   "y": -84,
+   "w": 94.667,
+   "h": 88.667,
+   "sheet": "market-1"
+  },
+  "item/seed_pot/bloom": {
+   "x": -50,
+   "y": -155.333,
+   "w": 100,
+   "h": 160,
+   "sheet": "market-1"
+  },
+  "item/straw_hat/base": {
+   "x": -79.333,
+   "y": -89.333,
+   "w": 158.667,
+   "h": 94,
+   "sheet": "market-0"
+  },
+  "item/street_lamp/base": {
+   "x": -63.667,
+   "y": -570.667,
+   "w": 127.333,
+   "h": 577.333,
+   "sheet": "market-0"
+  },
+  "item/street_lamp/on": {
+   "x": -105.667,
+   "y": -591.333,
+   "w": 211.333,
+   "h": 598,
+   "sheet": "market-0"
+  },
+  "item/sweetcorn/base": {
+   "x": -42.667,
+   "y": -113.333,
+   "w": 85.333,
+   "h": 117.333,
+   "sheet": "market-0"
+  },
+  "item/tomato/base": {
+   "x": -39.333,
+   "y": -81.333,
+   "w": 78.667,
+   "h": 85.333,
+   "sheet": "market-0"
+  },
+  "item/toy_drum/base": {
+   "x": -70.333,
+   "y": -118.333,
+   "w": 140.667,
+   "h": 124,
+   "sheet": "market-1"
+  },
+  "item/tulip_bunch/base": {
+   "x": -50.667,
+   "y": -171.333,
+   "w": 101.333,
+   "h": 176,
+   "sheet": "market-0"
+  },
+  "item/veg_stall/base": {
+   "x": -263.667,
+   "y": -535.667,
+   "w": 527.333,
+   "h": 550,
+   "sheet": "market-1"
+  },
+  "item/wagon/base": {
+   "x": -133.333,
+   "y": -172,
+   "w": 323.333,
+   "h": 181.333,
+   "sheet": "market-0"
+  },
+  "item/wagon/base/front": {
+   "x": -129.333,
+   "y": -101.333,
+   "w": 258.667,
+   "h": 102.667,
+   "sheet": "market-0"
+  },
+  "item/watermelon/base": {
+   "x": -77.667,
+   "y": -137.667,
+   "w": 155.333,
+   "h": 144,
+   "sheet": "market-1"
+  }
+ },
+ "sheets": {
+  "market": [
+   {
+    "name": "market-0",
+    "image": "market-0.webp",
+    "data": "market-0.json",
+    "w": 2045,
+    "h": 2046
+   },
+   {
+    "name": "market-1",
+    "image": "market-1.webp",
+    "data": "market-1.json",
+    "w": 2045,
+    "h": 1163
+   }
+  ]
+ }
+}

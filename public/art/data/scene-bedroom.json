@@ -1,0 +1,261 @@
+{
+ "format": 1,
+ "set": "home",
+ "scenes": [
+  {
+   "id": "bedroom",
+   "name": "Bedroom",
+   "width": 2400,
+   "sets": [
+    "home"
+   ],
+   "theme": "day",
+   "place": [
+    {
+     "item": "home_wardrobe",
+     "x": 200,
+     "y": 930,
+     "has": [
+      "home_nightcap",
+      "home_toy_crown",
+      "home_star_glasses",
+      "home_slippers",
+      "home_sock",
+      "blanket"
+     ]
+    },
+    {
+     "item": "wall_shelf",
+     "x": 640,
+     "y": 420
+    },
+    {
+     "item": "home_alarm_clock",
+     "x": 440,
+     "y": 368
+    },
+    {
+     "item": "home_music_box",
+     "x": 580,
+     "y": 368
+    },
+    {
+     "item": "home_toy_train",
+     "x": 790,
+     "y": 368
+    },
+    {
+     "item": "home_toy_chest",
+     "x": 800,
+     "y": 940,
+     "has": [
+      "home_robot",
+      "home_spinning_top",
+      "ball"
+     ]
+    },
+    {
+     "item": "home_bed",
+     "x": 1180,
+     "y": 1000
+    },
+    {
+     "item": "home_bunny",
+     "x": 1015,
+     "y": 834
+    },
+    {
+     "item": "home_bedside_table",
+     "x": 1530,
+     "y": 990
+    },
+    {
+     "item": "home_night_light",
+     "x": 1530,
+     "y": 840,
+     "state": "on"
+    },
+    {
+     "item": "home_picture",
+     "x": 1540,
+     "y": 420
+    },
+    {
+     "item": "home_bookcase",
+     "x": 1720,
+     "y": 912
+    },
+    {
+     "item": "home_star_lamp",
+     "x": 1665,
+     "y": 570
+    },
+    {
+     "item": "story_book",
+     "x": 1785,
+     "y": 570
+    },
+    {
+     "item": "home_bunk_bed",
+     "x": 2110,
+     "y": 990
+    },
+    {
+     "item": "home_mobile",
+     "x": 1420,
+     "y": 250
+    },
+    {
+     "item": "home_pillow",
+     "x": 880,
+     "y": 1130
+    },
+    {
+     "item": "home_drum",
+     "x": 1070,
+     "y": 1140
+    },
+    {
+     "item": "home_xylophone",
+     "x": 1260,
+     "y": 1135
+    },
+    {
+     "item": "home_drawing",
+     "x": 1500,
+     "y": 1120
+    },
+    {
+     "item": "home_crayons",
+     "x": 1635,
+     "y": 1125
+    },
+    {
+     "item": "home_rocking_horse",
+     "x": 1850,
+     "y": 1120
+    },
+    {
+     "item": "home_block",
+     "x": 2090,
+     "y": 1120
+    },
+    {
+     "item": "home_ring_stack",
+     "x": 2220,
+     "y": 1125
+    }
+   ],
+   "dolls": [
+    "nana_tansy"
+   ],
+   "lights": [
+    [
+     1530,
+     740,
+     380,
+     "#ffd27a"
+    ],
+    [
+     700,
+     500,
+     300,
+     "#ffc890"
+    ],
+    [
+     2100,
+     700,
+     300,
+     "#ffc890"
+    ]
+   ],
+   "ambient": "indoor",
+   "order": 2,
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "bedroom": {
+   "day": [
+    {
+     "file": "scene-bedroom-day-0.webp",
+     "x": 0,
+     "w": 800,
+     "h": 1200
+    },
+    {
+     "file": "scene-bedroom-day-1.webp",
+     "x": 800,
+     "w": 800,
+     "h": 1200
+    },
+    {
+     "file": "scene-bedroom-day-2.webp",
+     "x": 1600,
+     "w": 800,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-bedroom-dusk-0.webp",
+     "x": 0,
+     "w": 800,
+     "h": 1200
+    },
+    {
+     "file": "scene-bedroom-dusk-1.webp",
+     "x": 800,
+     "w": 800,
+     "h": 1200
+    },
+    {
+     "file": "scene-bedroom-dusk-2.webp",
+     "x": 1600,
+     "w": 800,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-bedroom-night-0.webp",
+     "x": 0,
+     "w": 800,
+     "h": 1200
+    },
+    {
+     "file": "scene-bedroom-night-1.webp",
+     "x": 800,
+     "w": 800,
+     "h": 1200
+    },
+    {
+     "file": "scene-bedroom-night-2.webp",
+     "x": 1600,
+     "w": 800,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/bedroom": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_home-0"
+  }
+ },
+ "sheets": {
+  "map_home": [
+   {
+    "name": "map_home-0",
+    "image": "map_home-0.webp",
+    "data": "map_home-0.json",
+    "w": 998,
+    "h": 334
+   }
+  ]
+ }
+}

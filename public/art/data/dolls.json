@@ -1,0 +1,1895 @@
+{
+ "format": 1,
+ "set": "dolls",
+ "items": [],
+ "rules": [],
+ "pieces": [
+  {
+   "type": "extra",
+   "id": "backpack",
+   "name": "Backpack",
+   "wear": "back",
+   "set": "dolls",
+   "layers": [
+    "back",
+    "front"
+   ],
+   "at": {
+    "front": {
+     "joint": "body",
+     "z": 58
+    }
+   }
+  },
+  {
+   "type": "extra",
+   "id": "bow",
+   "name": "Hair bow",
+   "wear": "hair",
+   "set": "dolls",
+   "layers": [
+    "front"
+   ],
+   "at": {
+    "front": {
+     "joint": "head",
+     "z": 92,
+     "tint": false
+    }
+   }
+  },
+  {
+   "type": "extra",
+   "id": "cape",
+   "name": "Cape",
+   "wear": "back",
+   "set": "dolls",
+   "layers": [
+    "back",
+    "front"
+   ]
+  },
+  {
+   "type": "extra",
+   "id": "glasses",
+   "name": "Glasses",
+   "wear": "face",
+   "set": "dolls",
+   "layers": [
+    "front"
+   ],
+   "at": {
+    "front": {
+     "joint": "head",
+     "z": 83,
+     "tint": false
+    }
+   }
+  },
+  {
+   "type": "extra",
+   "id": "hearing_aids",
+   "name": "Hearing aids",
+   "wear": "ears",
+   "set": "dolls",
+   "layers": [
+    "front"
+   ],
+   "at": {
+    "front": {
+     "joint": "head",
+     "z": 89,
+     "tint": false
+    }
+   }
+  },
+  {
+   "type": "extra",
+   "id": "mittens",
+   "name": "Mittens",
+   "wear": "hands",
+   "set": "dolls",
+   "layers": [
+    "front"
+   ],
+   "at": {
+    "front": {
+     "joint": "armL",
+     "z": 56,
+     "pair": true
+    }
+   }
+  },
+  {
+   "type": "extra",
+   "id": "necklace",
+   "name": "Button necklace",
+   "wear": "neck",
+   "set": "dolls",
+   "layers": [
+    "front"
+   ]
+  },
+  {
+   "type": "extra",
+   "id": "scarf",
+   "name": "Scarf",
+   "wear": "neck",
+   "set": "dolls",
+   "layers": [
+    "front"
+   ]
+  },
+  {
+   "type": "face",
+   "id": "brr",
+   "name": "Chilly",
+   "set": "dolls",
+   "layers": [
+    "open",
+    "closed",
+    "mouth"
+   ]
+  },
+  {
+   "type": "face",
+   "id": "calm",
+   "name": "Calm",
+   "set": "dolls",
+   "layers": [
+    "open",
+    "closed",
+    "mouth"
+   ]
+  },
+  {
+   "type": "face",
+   "id": "eat",
+   "name": "Munching",
+   "set": "dolls",
+   "layers": [
+    "open",
+    "closed",
+    "mouth"
+   ]
+  },
+  {
+   "type": "face",
+   "id": "giggle",
+   "name": "Giggling",
+   "set": "dolls",
+   "layers": [
+    "open",
+    "closed",
+    "mouth"
+   ]
+  },
+  {
+   "type": "face",
+   "id": "happy",
+   "name": "Happy",
+   "set": "dolls",
+   "layers": [
+    "open",
+    "closed",
+    "mouth"
+   ]
+  },
+  {
+   "type": "face",
+   "id": "love",
+   "name": "Loving",
+   "set": "dolls",
+   "layers": [
+    "open",
+    "closed",
+    "mouth"
+   ]
+  },
+  {
+   "type": "face",
+   "id": "silly",
+   "name": "Silly",
+   "set": "dolls",
+   "layers": [
+    "open",
+    "closed",
+    "mouth"
+   ]
+  },
+  {
+   "type": "face",
+   "id": "sleepy",
+   "name": "Sleepy",
+   "set": "dolls",
+   "layers": [
+    "open",
+    "closed",
+    "mouth"
+   ]
+  },
+  {
+   "type": "face",
+   "id": "wink",
+   "name": "Wink",
+   "set": "dolls",
+   "layers": [
+    "open",
+    "closed",
+    "mouth"
+   ]
+  },
+  {
+   "type": "face",
+   "id": "wow",
+   "name": "Surprised",
+   "set": "dolls",
+   "layers": [
+    "open",
+    "closed",
+    "mouth"
+   ]
+  },
+  {
+   "type": "fig",
+   "id": "fig",
+   "name": "Fig",
+   "size": 1,
+   "hitSize": [
+    260,
+    180
+   ],
+   "set": "dolls",
+   "layers": [
+    "tail",
+    "body",
+    "head",
+    "open",
+    "closed",
+    "mouth"
+   ]
+  },
+  {
+   "type": "hair",
+   "id": "bob",
+   "name": "Bob",
+   "set": "dolls",
+   "layers": [
+    "back",
+    "front"
+   ]
+  },
+  {
+   "type": "hair",
+   "id": "braids",
+   "name": "Braids",
+   "set": "dolls",
+   "layers": [
+    "back",
+    "front",
+    "detail"
+   ]
+  },
+  {
+   "type": "hair",
+   "id": "bun",
+   "name": "Bun",
+   "set": "dolls",
+   "layers": [
+    "back",
+    "front",
+    "detail"
+   ]
+  },
+  {
+   "type": "hair",
+   "id": "crop",
+   "name": "Close crop",
+   "set": "dolls",
+   "layers": [
+    "front"
+   ]
+  },
+  {
+   "type": "hair",
+   "id": "curls",
+   "name": "Curls",
+   "set": "dolls",
+   "layers": [
+    "back",
+    "front"
+   ]
+  },
+  {
+   "type": "hair",
+   "id": "locs",
+   "name": "Locs",
+   "set": "dolls",
+   "layers": [
+    "back",
+    "front"
+   ]
+  },
+  {
+   "type": "hair",
+   "id": "long",
+   "name": "Long",
+   "set": "dolls",
+   "layers": [
+    "back",
+    "front"
+   ]
+  },
+  {
+   "type": "hair",
+   "id": "pigtails",
+   "name": "Pigtails",
+   "set": "dolls",
+   "layers": [
+    "back",
+    "front",
+    "detail"
+   ]
+  },
+  {
+   "type": "hair",
+   "id": "ponytail",
+   "name": "Ponytail",
+   "set": "dolls",
+   "layers": [
+    "back",
+    "front",
+    "detail"
+   ]
+  },
+  {
+   "type": "hair",
+   "id": "puffs",
+   "name": "Two puffs",
+   "set": "dolls",
+   "layers": [
+    "back",
+    "front",
+    "detail"
+   ]
+  },
+  {
+   "type": "hair",
+   "id": "short",
+   "name": "Short",
+   "set": "dolls",
+   "layers": [
+    "back",
+    "front"
+   ]
+  },
+  {
+   "type": "hair",
+   "id": "swoop",
+   "name": "Side sweep",
+   "set": "dolls",
+   "layers": [
+    "back",
+    "front"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "bobble_hat",
+   "name": "Bobble hat",
+   "set": "dolls",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "cap",
+   "name": "Cap",
+   "set": "dolls",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "chef_hat",
+   "name": "Chef hat",
+   "set": "dolls",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "flower_crown",
+   "name": "Flower crown",
+   "set": "dolls",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "kerchief",
+   "name": "Kerchief",
+   "set": "dolls",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "paper_crown",
+   "name": "Paper crown",
+   "set": "dolls",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "party_hat",
+   "name": "Party hat",
+   "set": "dolls",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "rain_hat",
+   "name": "Rain hat",
+   "set": "dolls",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "sleep_cap",
+   "name": "Sleep cap",
+   "set": "dolls",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "sun_hat",
+   "name": "Sun hat",
+   "set": "dolls",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "head",
+   "id": "badger",
+   "name": "Badger",
+   "color": "#f1ecee",
+   "kind": "badger",
+   "set": "dolls",
+   "layers": [
+    "base",
+    "detail"
+   ]
+  },
+  {
+   "type": "head",
+   "id": "otter",
+   "name": "Otter",
+   "color": "#c28d68",
+   "kind": "otter",
+   "set": "dolls",
+   "layers": [
+    "base",
+    "detail"
+   ]
+  },
+  {
+   "type": "head",
+   "id": "person_round",
+   "name": "Round face",
+   "kind": "person",
+   "set": "dolls",
+   "layers": [
+    "base"
+   ]
+  },
+  {
+   "type": "head",
+   "id": "person_soft",
+   "name": "Soft face",
+   "kind": "person",
+   "set": "dolls",
+   "layers": [
+    "base"
+   ]
+  },
+  {
+   "type": "head",
+   "id": "rabbit",
+   "name": "Rabbit",
+   "color": "#fbefe3",
+   "kind": "rabbit",
+   "set": "dolls",
+   "layers": [
+    "base",
+    "detail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "apron",
+   "name": "Apron dress",
+   "color": "#7ebdd0",
+   "set": "dolls",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "baker",
+   "name": "Baker",
+   "color": "#ffffff",
+   "set": "dolls",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg",
+    "legDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "coat",
+   "name": "Warm coat",
+   "color": "#479089",
+   "set": "dolls",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg",
+    "legDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "doctor",
+   "name": "Doctor",
+   "color": "#ffffff",
+   "set": "dolls",
+   "layers": [
+    "under",
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "dress",
+   "name": "Dress",
+   "color": "#e25a79",
+   "set": "dolls",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "jumper_skirt",
+   "name": "Jumper and skirt",
+   "color": "#8fb066",
+   "set": "dolls",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "overalls",
+   "name": "Overalls",
+   "color": "#ffc454",
+   "set": "dolls",
+   "layers": [
+    "under",
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "pajamas",
+   "name": "Pajamas",
+   "color": "#9b7ebd",
+   "set": "dolls",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg",
+    "legDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "raincoat",
+   "name": "Raincoat",
+   "color": "#ffc454",
+   "set": "dolls",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "tee_shorts",
+   "name": "Tee and shorts",
+   "color": "#ff8954",
+   "set": "dolls",
+   "layers": [
+    "under",
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "boots",
+   "name": "Boots",
+   "set": "dolls",
+   "layers": [
+    "shoe"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "mary_janes",
+   "name": "Strap shoes",
+   "set": "dolls",
+   "layers": [
+    "shoe"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "sandals",
+   "name": "Sandals",
+   "set": "dolls",
+   "layers": [
+    "shoe"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "slippers",
+   "name": "Slippers",
+   "set": "dolls",
+   "layers": [
+    "shoe"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "sneakers",
+   "name": "Sneakers",
+   "set": "dolls",
+   "layers": [
+    "shoe"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "wellies",
+   "name": "Wellies",
+   "set": "dolls",
+   "layers": [
+    "shoe"
+   ]
+  },
+  {
+   "type": "skin",
+   "id": "body",
+   "name": "Body",
+   "set": "dolls",
+   "layers": [
+    "leg",
+    "body",
+    "arm"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "id": "fig",
+   "name": "Fig",
+   "size": "grownup",
+   "fig": true
+  },
+  {
+   "id": "marlo",
+   "name": "Marlo",
+   "size": "grownup",
+   "head": "person_round",
+   "skin": "#d2976e",
+   "hair": "bun",
+   "hairColor": "#5c3a34",
+   "face": "happy",
+   "outfit": "apron",
+   "outfitColor": "#7ebdd0",
+   "shoes": "boots"
+  },
+  {
+   "id": "nana_tansy",
+   "name": "Nana Tansy",
+   "size": "grownup",
+   "head": "person_soft",
+   "skin": "#e6ae85",
+   "hair": "curls",
+   "hairColor": "#c4c8d2",
+   "face": "calm",
+   "outfit": "jumper_skirt",
+   "outfitColor": "#9b7ebd",
+   "shoes": "slippers",
+   "extras": [
+    "glasses"
+   ]
+  },
+  {
+   "id": "otto",
+   "name": "Otto",
+   "size": "grownup",
+   "head": "badger",
+   "skin": "#f1ecee",
+   "face": "calm",
+   "outfit": "baker",
+   "outfitColor": "#ffffff",
+   "shoes": "boots",
+   "hat": "chef_hat"
+  },
+  {
+   "id": "pip",
+   "name": "Pip",
+   "size": "child",
+   "head": "rabbit",
+   "skin": "#fbefe3",
+   "face": "brr",
+   "outfit": "overalls",
+   "outfitColor": "#ffc454",
+   "shoes": "sneakers"
+  },
+  {
+   "id": "wren",
+   "name": "Wren",
+   "size": "child",
+   "head": "person_round",
+   "skin": "#ffd9b8",
+   "hair": "braids",
+   "hairColor": "#f29a4e",
+   "face": "happy",
+   "outfit": "dress",
+   "outfitColor": "#e25a79",
+   "shoes": "mary_janes"
+  }
+ ],
+ "ui": [],
+ "frames": {
+  "doll/extra/backpack/back": {
+   "x": -129.333,
+   "y": -236,
+   "w": 258.667,
+   "h": 159.333,
+   "sheet": "dolls-0"
+  },
+  "doll/extra/backpack/front": {
+   "x": -59.333,
+   "y": -238.667,
+   "w": 118.667,
+   "h": 97.333,
+   "sheet": "dolls-1"
+  },
+  "doll/extra/bow/front": {
+   "x": -87.333,
+   "y": -390.667,
+   "w": 84,
+   "h": 42,
+   "sheet": "dolls-0"
+  },
+  "doll/extra/cape/back": {
+   "x": -137.333,
+   "y": -233.333,
+   "w": 274.667,
+   "h": 176,
+   "sheet": "dolls-0"
+  },
+  "doll/extra/cape/front": {
+   "x": -50,
+   "y": -234,
+   "w": 100,
+   "h": 34.667,
+   "sheet": "dolls-0"
+  },
+  "doll/extra/glasses/front": {
+   "x": -76.667,
+   "y": -318.667,
+   "w": 153.333,
+   "h": 47.333,
+   "sheet": "dolls-0"
+  },
+  "doll/extra/hearing_aids/front": {
+   "x": -94.667,
+   "y": -328,
+   "w": 189.333,
+   "h": 53.333,
+   "sheet": "dolls-0"
+  },
+  "doll/extra/mittens/front": {
+   "x": -121.333,
+   "y": -125.333,
+   "w": 67.333,
+   "h": 56.667,
+   "sheet": "dolls-0"
+  },
+  "doll/extra/necklace/front": {
+   "x": -35.333,
+   "y": -227.333,
+   "w": 70.667,
+   "h": 60,
+   "sheet": "dolls-1"
+  },
+  "doll/extra/scarf/front": {
+   "x": -54.667,
+   "y": -237.333,
+   "w": 109.333,
+   "h": 109.333,
+   "sheet": "dolls-1"
+  },
+  "doll/face/brr/closed": {
+   "x": -42,
+   "y": -326,
+   "w": 84,
+   "h": 37.333,
+   "sheet": "dolls-0"
+  },
+  "doll/face/brr/mouth": {
+   "x": -63.333,
+   "y": -289.333,
+   "w": 126.667,
+   "h": 34.667,
+   "sheet": "dolls-1"
+  },
+  "doll/face/brr/open": {
+   "x": -42,
+   "y": -326,
+   "w": 84,
+   "h": 40,
+   "sheet": "dolls-0"
+  },
+  "doll/face/calm/closed": {
+   "x": -42,
+   "y": -320.667,
+   "w": 84,
+   "h": 29.333,
+   "sheet": "dolls-0"
+  },
+  "doll/face/calm/mouth": {
+   "x": -63.333,
+   "y": -289.333,
+   "w": 126.667,
+   "h": 34.667,
+   "sheet": "dolls-1"
+  },
+  "doll/face/calm/open": {
+   "x": -40,
+   "y": -320.667,
+   "w": 80,
+   "h": 34.667,
+   "sheet": "dolls-1"
+  },
+  "doll/face/eat/closed": {
+   "x": -42,
+   "y": -320.667,
+   "w": 84,
+   "h": 32,
+   "sheet": "dolls-0"
+  },
+  "doll/face/eat/mouth": {
+   "x": -63.333,
+   "y": -289.333,
+   "w": 126.667,
+   "h": 42,
+   "sheet": "dolls-0"
+  },
+  "doll/face/eat/open": {
+   "x": -42,
+   "y": -320.667,
+   "w": 84,
+   "h": 29.333,
+   "sheet": "dolls-0"
+  },
+  "doll/face/giggle/closed": {
+   "x": -42,
+   "y": -320.667,
+   "w": 84,
+   "h": 32,
+   "sheet": "dolls-0"
+  },
+  "doll/face/giggle/mouth": {
+   "x": -63.333,
+   "y": -289.333,
+   "w": 126.667,
+   "h": 52,
+   "sheet": "dolls-0"
+  },
+  "doll/face/giggle/open": {
+   "x": -42,
+   "y": -320.667,
+   "w": 84,
+   "h": 29.333,
+   "sheet": "dolls-0"
+  },
+  "doll/face/happy/closed": {
+   "x": -42,
+   "y": -320.667,
+   "w": 84,
+   "h": 32,
+   "sheet": "dolls-0"
+  },
+  "doll/face/happy/mouth": {
+   "x": -63.333,
+   "y": -289.333,
+   "w": 126.667,
+   "h": 35.333,
+   "sheet": "dolls-0"
+  },
+  "doll/face/happy/open": {
+   "x": -40,
+   "y": -320.667,
+   "w": 80,
+   "h": 34.667,
+   "sheet": "dolls-1"
+  },
+  "doll/face/love/closed": {
+   "x": -42,
+   "y": -320.667,
+   "w": 84,
+   "h": 32,
+   "sheet": "dolls-0"
+  },
+  "doll/face/love/mouth": {
+   "x": -63.333,
+   "y": -289.333,
+   "w": 126.667,
+   "h": 38,
+   "sheet": "dolls-0"
+  },
+  "doll/face/love/open": {
+   "x": -40,
+   "y": -320.667,
+   "w": 80,
+   "h": 36.667,
+   "sheet": "dolls-1"
+  },
+  "doll/face/silly/closed": {
+   "x": -42,
+   "y": -320.667,
+   "w": 84,
+   "h": 32,
+   "sheet": "dolls-0"
+  },
+  "doll/face/silly/mouth": {
+   "x": -63.333,
+   "y": -289.333,
+   "w": 126.667,
+   "h": 49.333,
+   "sheet": "dolls-0"
+  },
+  "doll/face/silly/open": {
+   "x": -40,
+   "y": -320.667,
+   "w": 80,
+   "h": 34.667,
+   "sheet": "dolls-1"
+  },
+  "doll/face/sleepy/closed": {
+   "x": -42,
+   "y": -320.667,
+   "w": 84,
+   "h": 32,
+   "sheet": "dolls-0"
+  },
+  "doll/face/sleepy/mouth": {
+   "x": -63.333,
+   "y": -289.333,
+   "w": 126.667,
+   "h": 42,
+   "sheet": "dolls-0"
+  },
+  "doll/face/sleepy/open": {
+   "x": -42,
+   "y": -320.667,
+   "w": 84,
+   "h": 32,
+   "sheet": "dolls-0"
+  },
+  "doll/face/wink/closed": {
+   "x": -42,
+   "y": -320.667,
+   "w": 84,
+   "h": 32,
+   "sheet": "dolls-0"
+  },
+  "doll/face/wink/mouth": {
+   "x": -63.333,
+   "y": -289.333,
+   "w": 126.667,
+   "h": 35.333,
+   "sheet": "dolls-0"
+  },
+  "doll/face/wink/open": {
+   "x": -40,
+   "y": -320.667,
+   "w": 82,
+   "h": 34.667,
+   "sheet": "dolls-1"
+  },
+  "doll/face/wow/closed": {
+   "x": -42,
+   "y": -320.667,
+   "w": 84,
+   "h": 32,
+   "sheet": "dolls-0"
+  },
+  "doll/face/wow/mouth": {
+   "x": -63.333,
+   "y": -289.333,
+   "w": 126.667,
+   "h": 47.333,
+   "sheet": "dolls-0"
+  },
+  "doll/face/wow/open": {
+   "x": -40.667,
+   "y": -327.333,
+   "w": 81.333,
+   "h": 43.333,
+   "sheet": "dolls-1"
+  },
+  "doll/fig/fig/body": {
+   "x": -84,
+   "y": -105.333,
+   "w": 169.333,
+   "h": 106.667,
+   "sheet": "dolls-0"
+  },
+  "doll/fig/fig/closed": {
+   "x": -120.667,
+   "y": -128.667,
+   "w": 85.333,
+   "h": 31.333,
+   "sheet": "dolls-0"
+  },
+  "doll/fig/fig/head": {
+   "x": -152.667,
+   "y": -164.667,
+   "w": 136.667,
+   "h": 97.333,
+   "sheet": "dolls-0"
+  },
+  "doll/fig/fig/mouth": {
+   "x": -92.667,
+   "y": -93.333,
+   "w": 29.333,
+   "h": 8,
+   "sheet": "dolls-0"
+  },
+  "doll/fig/fig/open": {
+   "x": -120.667,
+   "y": -131.333,
+   "w": 85.333,
+   "h": 34,
+   "sheet": "dolls-0"
+  },
+  "doll/fig/fig/tail": {
+   "x": 50.667,
+   "y": -145.333,
+   "w": 60.667,
+   "h": 88.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/bob/back": {
+   "x": -101.333,
+   "y": -385.333,
+   "w": 202.667,
+   "h": 169.333,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/bob/front": {
+   "x": -80,
+   "y": -377.333,
+   "w": 160,
+   "h": 88.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/braids/back": {
+   "x": -110.667,
+   "y": -381.333,
+   "w": 221.333,
+   "h": 233.333,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/braids/detail": {
+   "x": -106.667,
+   "y": -185.333,
+   "w": 213.333,
+   "h": 18.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/braids/front": {
+   "x": -80.667,
+   "y": -377.333,
+   "w": 161.333,
+   "h": 90.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/bun/back": {
+   "x": -80,
+   "y": -423.333,
+   "w": 160,
+   "h": 182,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/bun/detail": {
+   "x": -32,
+   "y": -380,
+   "w": 64,
+   "h": 14,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/bun/front": {
+   "x": -80,
+   "y": -377.333,
+   "w": 160,
+   "h": 86.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/crop/front": {
+   "x": -79.333,
+   "y": -376.667,
+   "w": 158.667,
+   "h": 76,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/curls/back": {
+   "x": -120.667,
+   "y": -417.333,
+   "w": 243.333,
+   "h": 200.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/curls/front": {
+   "x": -77.333,
+   "y": -385.333,
+   "w": 152.667,
+   "h": 60.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/locs/back": {
+   "x": -112,
+   "y": -370.667,
+   "w": 227.333,
+   "h": 165.333,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/locs/front": {
+   "x": -94,
+   "y": -382,
+   "w": 188,
+   "h": 120,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/long/back": {
+   "x": -104.667,
+   "y": -387.333,
+   "w": 209.333,
+   "h": 235.333,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/long/front": {
+   "x": -80,
+   "y": -377.333,
+   "w": 160,
+   "h": 88.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/pigtails/back": {
+   "x": -137.333,
+   "y": -381.333,
+   "w": 274.667,
+   "h": 160.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/pigtails/detail": {
+   "x": -94,
+   "y": -340,
+   "w": 188,
+   "h": 28,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/pigtails/front": {
+   "x": -80.667,
+   "y": -377.333,
+   "w": 161.333,
+   "h": 90.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/ponytail/back": {
+   "x": -80,
+   "y": -381.333,
+   "w": 227.333,
+   "h": 145.333,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/ponytail/detail": {
+   "x": 42,
+   "y": -376,
+   "w": 28,
+   "h": 28,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/ponytail/front": {
+   "x": -80.667,
+   "y": -377.333,
+   "w": 161.333,
+   "h": 88.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/puffs/back": {
+   "x": -119.333,
+   "y": -405.333,
+   "w": 238.667,
+   "h": 154,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/puffs/detail": {
+   "x": -60,
+   "y": -372,
+   "w": 120,
+   "h": 20,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/puffs/front": {
+   "x": -80,
+   "y": -377.333,
+   "w": 160,
+   "h": 82.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/short/back": {
+   "x": -82,
+   "y": -381.333,
+   "w": 164,
+   "h": 114.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/short/front": {
+   "x": -80,
+   "y": -379.333,
+   "w": 160,
+   "h": 80.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/swoop/back": {
+   "x": -82.667,
+   "y": -381.333,
+   "w": 165.333,
+   "h": 142.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hair/swoop/front": {
+   "x": -82.667,
+   "y": -379.333,
+   "w": 165.333,
+   "h": 92.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hat/bobble_hat/main": {
+   "x": -81.333,
+   "y": -434.667,
+   "w": 162.667,
+   "h": 115.333,
+   "sheet": "dolls-0"
+  },
+  "doll/hat/cap/main": {
+   "x": -70,
+   "y": -405.333,
+   "w": 177.333,
+   "h": 84,
+   "sheet": "dolls-0"
+  },
+  "doll/hat/chef_hat/main": {
+   "x": -83.333,
+   "y": -451.333,
+   "w": 168.667,
+   "h": 112.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hat/flower_crown/main": {
+   "x": -80.667,
+   "y": -380,
+   "w": 162.667,
+   "h": 52.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hat/kerchief/main": {
+   "x": -82,
+   "y": -387.333,
+   "w": 195.333,
+   "h": 88.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hat/paper_crown/main": {
+   "x": -79.333,
+   "y": -449.333,
+   "w": 158.667,
+   "h": 106.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hat/party_hat/main": {
+   "x": -45.333,
+   "y": -463.333,
+   "w": 90.667,
+   "h": 118.667,
+   "sheet": "dolls-1"
+  },
+  "doll/hat/rain_hat/main": {
+   "x": -107.333,
+   "y": -405.333,
+   "w": 214.667,
+   "h": 88,
+   "sheet": "dolls-0"
+  },
+  "doll/hat/sleep_cap/main": {
+   "x": -84,
+   "y": -417.333,
+   "w": 205.333,
+   "h": 146.667,
+   "sheet": "dolls-0"
+  },
+  "doll/hat/sun_hat/main": {
+   "x": -105.333,
+   "y": -401.333,
+   "w": 210.667,
+   "h": 76.667,
+   "sheet": "dolls-0"
+  },
+  "doll/head/badger/base": {
+   "x": -83.333,
+   "y": -381.333,
+   "w": 166.667,
+   "h": 154.667,
+   "sheet": "dolls-0"
+  },
+  "doll/head/badger/detail": {
+   "x": -70,
+   "y": -368.667,
+   "w": 140,
+   "h": 129.333,
+   "sheet": "dolls-0"
+  },
+  "doll/head/otter/base": {
+   "x": -84.667,
+   "y": -369.333,
+   "w": 169.333,
+   "h": 142.667,
+   "sheet": "dolls-0"
+  },
+  "doll/head/otter/detail": {
+   "x": -74.667,
+   "y": -350.667,
+   "w": 149.333,
+   "h": 120.667,
+   "sheet": "dolls-0"
+  },
+  "doll/head/person_round/base": {
+   "x": -86.667,
+   "y": -369.333,
+   "w": 173.333,
+   "h": 142.667,
+   "sheet": "dolls-0"
+  },
+  "doll/head/person_soft/base": {
+   "x": -86.667,
+   "y": -369.333,
+   "w": 173.333,
+   "h": 142.667,
+   "sheet": "dolls-0"
+  },
+  "doll/head/rabbit/base": {
+   "x": -76.667,
+   "y": -466,
+   "w": 153.333,
+   "h": 239.333,
+   "sheet": "dolls-0"
+  },
+  "doll/head/rabbit/detail": {
+   "x": -69.333,
+   "y": -438,
+   "w": 138.667,
+   "h": 197.333,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/apron/detail": {
+   "x": -60,
+   "y": -234,
+   "w": 120,
+   "h": 171.333,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/apron/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/apron/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/apron/torso": {
+   "x": -88.667,
+   "y": -239.333,
+   "w": 177.333,
+   "h": 196.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/baker/detail": {
+   "x": -65.333,
+   "y": -235.333,
+   "w": 130.667,
+   "h": 182,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/baker/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/baker/legDetail": {
+   "x": -42,
+   "y": -66,
+   "w": 30,
+   "h": 46,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/baker/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/baker/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/baker/torso": {
+   "x": -67.333,
+   "y": -239.333,
+   "w": 134.667,
+   "h": 166,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/coat/detail": {
+   "x": -83.333,
+   "y": -237.333,
+   "w": 164,
+   "h": 192,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/coat/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/coat/legDetail": {
+   "x": -42,
+   "y": -48,
+   "w": 30,
+   "h": 14,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/coat/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/coat/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/coat/torso": {
+   "x": -94,
+   "y": -239.333,
+   "w": 188,
+   "h": 210,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/doctor/detail": {
+   "x": -67.333,
+   "y": -237.333,
+   "w": 134.667,
+   "h": 152.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/doctor/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/doctor/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/doctor/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/doctor/torso": {
+   "x": -64,
+   "y": -237.333,
+   "w": 148,
+   "h": 189.333,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/doctor/under": {
+   "x": -67.333,
+   "y": -239.333,
+   "w": 134.667,
+   "h": 166,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/dress/detail": {
+   "x": -77.333,
+   "y": -234,
+   "w": 151.333,
+   "h": 172.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/dress/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/dress/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/dress/torso": {
+   "x": -88.667,
+   "y": -239.333,
+   "w": 177.333,
+   "h": 196.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/jumper_skirt/detail": {
+   "x": -66,
+   "y": -232.667,
+   "w": 132,
+   "h": 174.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/jumper_skirt/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/jumper_skirt/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/jumper_skirt/torso": {
+   "x": -84.667,
+   "y": -239.333,
+   "w": 169.333,
+   "h": 192,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/overalls/detail": {
+   "x": -59.333,
+   "y": -166.667,
+   "w": 118.667,
+   "h": 102.667,
+   "sheet": "dolls-1"
+  },
+  "doll/outfit/overalls/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/overalls/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/overalls/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/overalls/torso": {
+   "x": -67.333,
+   "y": -236.667,
+   "w": 134.667,
+   "h": 182.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/overalls/under": {
+   "x": -67.333,
+   "y": -239.333,
+   "w": 134.667,
+   "h": 166,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/pajamas/detail": {
+   "x": -60.667,
+   "y": -234,
+   "w": 121.333,
+   "h": 154,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/pajamas/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/pajamas/legDetail": {
+   "x": -44.667,
+   "y": -38,
+   "w": 35.333,
+   "h": 8,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/pajamas/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/pajamas/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/pajamas/torso": {
+   "x": -67.333,
+   "y": -239.333,
+   "w": 134.667,
+   "h": 166,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/raincoat/detail": {
+   "x": -77.333,
+   "y": -234,
+   "w": 151.333,
+   "h": 178,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/raincoat/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/raincoat/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/raincoat/torso": {
+   "x": -88.667,
+   "y": -239.333,
+   "w": 177.333,
+   "h": 196.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/tee_shorts/detail": {
+   "x": -59.333,
+   "y": -235.333,
+   "w": 118.667,
+   "h": 128.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/tee_shorts/leg": {
+   "x": -44.667,
+   "y": -69.333,
+   "w": 35.333,
+   "h": 22.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/tee_shorts/sleeve": {
+   "x": -87.333,
+   "y": -229.333,
+   "w": 67.333,
+   "h": 70.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/tee_shorts/sleeveDetail": {
+   "x": -88,
+   "y": -174.667,
+   "w": 42,
+   "h": 17.333,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/tee_shorts/torso": {
+   "x": -69.333,
+   "y": -239.333,
+   "w": 138.667,
+   "h": 142.667,
+   "sheet": "dolls-0"
+  },
+  "doll/outfit/tee_shorts/under": {
+   "x": -69.333,
+   "y": -119.333,
+   "w": 138.667,
+   "h": 68.667,
+   "sheet": "dolls-0"
+  },
+  "doll/shoes/boots/shoe": {
+   "x": -61.333,
+   "y": -32.667,
+   "w": 56.667,
+   "h": 34,
+   "sheet": "dolls-0"
+  },
+  "doll/shoes/mary_janes/shoe": {
+   "x": -61.333,
+   "y": -39.333,
+   "w": 56.667,
+   "h": 40.667,
+   "sheet": "dolls-0"
+  },
+  "doll/shoes/sandals/shoe": {
+   "x": -58,
+   "y": -32.667,
+   "w": 50,
+   "h": 34.667,
+   "sheet": "dolls-0"
+  },
+  "doll/shoes/slippers/shoe": {
+   "x": -61.333,
+   "y": -35.333,
+   "w": 58,
+   "h": 36.667,
+   "sheet": "dolls-0"
+  },
+  "doll/shoes/sneakers/shoe": {
+   "x": -62,
+   "y": -32.667,
+   "w": 57.333,
+   "h": 34,
+   "sheet": "dolls-0"
+  },
+  "doll/shoes/wellies/shoe": {
+   "x": -62,
+   "y": -66,
+   "w": 55.333,
+   "h": 67.333,
+   "sheet": "dolls-1"
+  },
+  "doll/skin/body/arm": {
+   "x": -116,
+   "y": -224,
+   "w": 82.667,
+   "h": 151.333,
+   "sheet": "dolls-0"
+  },
+  "doll/skin/body/body": {
+   "x": -61.333,
+   "y": -251.333,
+   "w": 122.667,
+   "h": 171.333,
+   "sheet": "dolls-0"
+  },
+  "doll/skin/body/leg": {
+   "x": -49.333,
+   "y": -69.333,
+   "w": 40.667,
+   "h": 70.667,
+   "sheet": "dolls-0"
+  }
+ },
+ "sheets": {
+  "dolls": [
+   {
+    "name": "dolls-0",
+    "image": "dolls-0.webp",
+    "data": "dolls-0.json",
+    "w": 2048,
+    "h": 2048
+   },
+   {
+    "name": "dolls-1",
+    "image": "dolls-1.webp",
+    "data": "dolls-1.json",
+    "w": 1736,
+    "h": 182
+   }
+  ]
+ }
+}

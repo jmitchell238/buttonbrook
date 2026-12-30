@@ -1,0 +1,3376 @@
+{
+ "format": 1,
+ "set": "new_year",
+ "items": [
+  {
+   "id": "balloon_drop",
+   "name": "Balloon drop",
+   "set": "new_year",
+   "size": [
+    300,
+    150
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "decoration",
+    "hanging",
+    "balloon"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "open"
+    },
+    "tap": {
+     "sound": "whoosh",
+     "effect": "confetti"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "balloon_pup",
+   "name": "Balloon puppy",
+   "set": "new_year",
+   "size": [
+    150,
+    130
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "animal",
+    "balloon"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "squeak",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "buffet_table",
+   "name": "Party table",
+   "set": "new_year",
+   "size": [
+    540,
+    244
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -256,
+      256,
+      -238
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "clacker",
+   "name": "Clacker",
+   "set": "new_year",
+   "size": [
+    104,
+    130
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "noisy",
+    "music"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "crackle",
+     "effect": "notes"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "confetti_jar",
+   "name": "Confetti jar",
+   "set": "new_year",
+   "size": [
+    96,
+    120
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "container",
+    "toy"
+   ],
+   "parts": {
+    "source": {
+     "gives": "confetti_pile",
+     "max": 6
+    },
+    "tap": {
+     "sound": "rustle",
+     "effect": "confetti"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "confetti_pile",
+   "name": "Confetti",
+   "set": "new_year",
+   "size": [
+    124,
+    48
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "confetti",
+    "paper"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "rustle",
+     "effect": "confetti"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "countdown_clock",
+   "name": "Countdown clock",
+   "set": "new_year",
+   "size": [
+    320,
+    370
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "furniture",
+    "wall"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "countdown_clock_midnight",
+   "name": "Countdown clock",
+   "set": "new_year",
+   "size": [
+    320,
+    370
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "furniture",
+    "wall"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "countdown_clock_soon",
+   "name": "Countdown clock",
+   "set": "new_year",
+   "size": [
+    320,
+    370
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "furniture",
+    "wall"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cupcake_stand",
+   "name": "Cupcake stand",
+   "set": "new_year",
+   "size": [
+    180,
+    200
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "dish",
+    "food",
+    "sweet"
+   ],
+   "parts": {
+    "source": {
+     "gives": "party_cupcake",
+     "max": 6
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "dance_tile",
+   "name": "Dancing square",
+   "set": "new_year",
+   "size": [
+    170,
+    42
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "light"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -18,
+      170,
+      "#ff9ad0"
+     ]
+    },
+    "surface": [
+     [
+      -56,
+      56,
+      -18
+     ]
+    ],
+    "tap": {
+     "sound": "xylophone",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "felt_bunny",
+   "name": "Little felt bunny",
+   "set": "new_year",
+   "size": [
+    80,
+    120
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "animal",
+    "soft"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "squeak",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "fruit_skewer",
+   "name": "Fruit stick",
+   "set": "new_year",
+   "size": [
+    160,
+    56
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "food",
+    "fruit",
+    "sweet",
+    "snack"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "greeting_card",
+   "name": "Greeting card",
+   "set": "new_year",
+   "size": [
+    110,
+    110
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "paper",
+    "photo",
+    "book"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "open"
+    },
+    "tap": {
+     "sound": "paper",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "hand_bell",
+   "name": "Hand bell",
+   "set": "new_year",
+   "size": [
+    90,
+    120
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "noisy",
+    "music"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "bell",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "heart_balloon",
+   "name": "Heart balloon",
+   "set": "new_year",
+   "size": [
+    120,
+    270
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "balloon",
+    "toy"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "popped"
+    },
+    "tap": {
+     "sound": "pop",
+     "effect": "confetti"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "popped"
+   ]
+  },
+  {
+   "id": "instant_photo",
+   "name": "Party photo",
+   "set": "new_year",
+   "size": [
+    96,
+    108
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "paper",
+    "photo"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "paper",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "juice_bottle",
+   "name": "Apple juice jug",
+   "set": "new_year",
+   "size": [
+    150,
+    142
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "drink",
+    "pourable"
+   ],
+   "parts": {
+    "drink": true,
+    "tap": {
+     "sound": "pour",
+     "effect": "bubbles"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "juice_glass",
+   "name": "Cup of juice",
+   "set": "new_year",
+   "size": [
+    70,
+    92
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "drink",
+    "cup",
+    "dish"
+   ],
+   "parts": {
+    "drink": true,
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "juice_tower",
+   "name": "Juice cup tower",
+   "set": "new_year",
+   "size": [
+    210,
+    236
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "drink",
+    "dish"
+   ],
+   "parts": {
+    "source": {
+     "gives": "juice_glass",
+     "max": 6
+    },
+    "tap": {
+     "sound": "clink",
+     "effect": "sparkle"
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "magic_hat",
+   "name": "Magic hat",
+   "set": "new_year",
+   "size": [
+    130,
+    100
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "container"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "bunny"
+    },
+    "tap": {
+     "sound": "magic",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "bunny"
+   ]
+  },
+  {
+   "id": "maraca",
+   "name": "Shaker",
+   "set": "new_year",
+   "size": [
+    70,
+    130
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "noisy",
+    "music"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "rustle",
+     "effect": "notes"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "memory_wall",
+   "name": "Memory wall",
+   "set": "new_year",
+   "size": [
+    380,
+    260
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "furniture",
+    "wall"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -112,
+       -126
+      ],
+      [
+       0,
+       -122
+      ],
+      [
+       112,
+       -126
+      ],
+      [
+       -112,
+       -22
+      ],
+      [
+       0,
+       -18
+      ],
+      [
+       112,
+       -22
+      ]
+     ],
+     "accepts": [
+      "photo"
+     ]
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "microphone",
+   "name": "Microphone",
+   "set": "new_year",
+   "size": [
+    70,
+    130
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "noisy",
+    "music"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "cheer",
+     "effect": "notes"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "midnight_cake",
+   "name": "Midnight cake",
+   "set": "new_year",
+   "size": [
+    186,
+    196
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "food",
+    "sweet",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "mirror_ball",
+   "name": "Mirror ball",
+   "set": "new_year",
+   "size": [
+    140,
+    190
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "light",
+    "decoration",
+    "hanging",
+    "sparkly"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "lit",
+     "light": [
+      0,
+      -66,
+      320,
+      "#cfb8ff"
+     ]
+    },
+    "tap": {
+     "sound": "magic",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "lit"
+   ]
+  },
+  {
+   "id": "ny_pretzel",
+   "name": "Pretzel",
+   "set": "new_year",
+   "size": [
+    86,
+    62
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "food",
+    "snack",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "ny_pretzel_bowl",
+   "name": "Pretzel bowl",
+   "set": "new_year",
+   "size": [
+    150,
+    108
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "dish",
+    "food",
+    "container"
+   ],
+   "parts": {
+    "source": {
+     "gives": "ny_pretzel",
+     "max": 6
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "paper_lantern",
+   "name": "Paper lantern",
+   "set": "new_year",
+   "size": [
+    120,
+    150
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "light",
+    "decoration",
+    "hanging",
+    "paper"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -74,
+      260,
+      "#ffb04f"
+     ]
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "party_blower",
+   "name": "Party blower",
+   "set": "new_year",
+   "size": [
+    150,
+    66
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "noisy",
+    "music"
+   ],
+   "parts": {
+    "wear": "hand",
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "toot",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "party_camera",
+   "name": "Camera",
+   "set": "new_year",
+   "size": [
+    124,
+    96
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "machine"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "camera",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "party_cupcake",
+   "name": "Cupcake",
+   "set": "new_year",
+   "size": [
+    70,
+    80
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "food",
+    "sweet",
+    "baking",
+    "snack"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "party_drum",
+   "name": "Party drum",
+   "set": "new_year",
+   "size": [
+    128,
+    112
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "noisy",
+    "music"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -30,
+      30,
+      -92
+     ]
+    ],
+    "tap": {
+     "sound": "drum",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "party_grapes",
+   "name": "Bunch of grapes",
+   "set": "new_year",
+   "size": [
+    100,
+    110
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "food",
+    "fruit",
+    "snack"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "party_horn",
+   "name": "Party horn",
+   "set": "new_year",
+   "size": [
+    160,
+    80
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "noisy",
+    "music"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "horn",
+     "effect": "notes"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "party_lights",
+   "name": "String of lights",
+   "set": "new_year",
+   "size": [
+    340,
+    100
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "light",
+    "decoration",
+    "hanging"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -40,
+      300,
+      "#ffd27a"
+     ]
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "party_mouse",
+   "name": "Party mouse",
+   "set": "new_year",
+   "size": [
+    130,
+    124
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "animal",
+    "soft"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "party_popper",
+   "name": "Party popper",
+   "set": "new_year",
+   "size": [
+    90,
+    120
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "confetti"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "pop",
+     "effect": "confetti"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "party_side_table",
+   "name": "Little round table",
+   "set": "new_year",
+   "size": [
+    210,
+    190
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -92,
+      92,
+      -184
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "photo_booth",
+   "name": "Photo corner",
+   "set": "new_year",
+   "size": [
+    480,
+    500
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "furniture",
+    "decoration"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "pizza_slice",
+   "name": "Pizza slice",
+   "set": "new_year",
+   "size": [
+    128,
+    70
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "food",
+    "snack"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "popcorn_tub",
+   "name": "Popcorn",
+   "set": "new_year",
+   "size": [
+    110,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "food",
+    "snack"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "prop_crown",
+   "name": "Crown on a stick",
+   "set": "new_year",
+   "size": [
+    110,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "decoration",
+    "sparkly"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "sparkle",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "prop_frame",
+   "name": "Golden frame",
+   "set": "new_year",
+   "size": [
+    150,
+    130
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "decoration",
+    "photo"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "camera",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "prop_heart",
+   "name": "Heart sign",
+   "set": "new_year",
+   "size": [
+    110,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "decoration",
+    "photo"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "chime",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "prop_mustache",
+   "name": "Pretend moustache",
+   "set": "new_year",
+   "size": [
+    120,
+    110
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "decoration"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "giggle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "punch_bowl",
+   "name": "Fruit punch bowl",
+   "set": "new_year",
+   "size": [
+    180,
+    130
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "dish",
+    "drink",
+    "container"
+   ],
+   "parts": {
+    "source": {
+     "gives": "juice_glass",
+     "max": 6
+    },
+    "tap": {
+     "sound": "splash",
+     "effect": "bubbles"
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "record_player",
+   "name": "Record player",
+   "set": "new_year",
+   "size": [
+    170,
+    100
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "machine",
+    "music"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "music",
+     "effect": "notes"
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "ribbon_basket",
+   "name": "Ribbon basket",
+   "set": "new_year",
+   "size": [
+    128,
+    100
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "container"
+   ],
+   "parts": {
+    "source": {
+     "gives": "wish_ribbon",
+     "max": 6
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "round_balloon",
+   "name": "Round balloon",
+   "set": "new_year",
+   "size": [
+    120,
+    270
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "balloon",
+    "toy"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "popped"
+    },
+    "tap": {
+     "sound": "pop",
+     "effect": "confetti"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "popped"
+   ]
+  },
+  {
+   "id": "sleepy_mouse",
+   "name": "Sleepy mouse",
+   "set": "new_year",
+   "size": [
+    130,
+    90
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "animal",
+    "soft"
+   ],
+   "parts": {
+    "emits": "sleepy",
+    "tap": {
+     "sound": "snore"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "spot_lamp",
+   "name": "Party spotlight",
+   "set": "new_year",
+   "size": [
+    110,
+    132
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "light",
+    "machine"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      20,
+      -130,
+      260,
+      "#ffe08a"
+     ]
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "star_balloon",
+   "name": "Star balloon",
+   "set": "new_year",
+   "size": [
+    120,
+    270
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "balloon",
+    "toy"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "popped"
+    },
+    "tap": {
+     "sound": "pop",
+     "effect": "confetti"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "popped"
+   ]
+  },
+  {
+   "id": "star_banner",
+   "name": "Star banner",
+   "set": "new_year",
+   "size": [
+    360,
+    90
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "decoration",
+    "hanging",
+    "paper"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "sparkle",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "star_lantern",
+   "name": "Star lantern",
+   "set": "new_year",
+   "size": [
+    150,
+    160
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "light",
+    "decoration",
+    "hanging",
+    "paper",
+    "sparkly"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -74,
+      260,
+      "#ffe08a"
+     ]
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "star_sandwich",
+   "name": "Star sandwich",
+   "set": "new_year",
+   "size": [
+    100,
+    92
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "food",
+    "snack"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "streamer_roll",
+   "name": "Streamers",
+   "set": "new_year",
+   "size": [
+    170,
+    100
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "decoration",
+    "toy"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "whoosh",
+     "effect": "confetti"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sundae",
+   "name": "Ice cream sundae",
+   "set": "new_year",
+   "size": [
+    96,
+    150
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "food",
+    "sweet",
+    "frozen"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "emits": "cold",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "surprise_box",
+   "name": "Surprise box",
+   "set": "new_year",
+   "size": [
+    140,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "container",
+    "gift"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       0,
+       -52
+      ]
+     ],
+     "accepts": null,
+     "opens": true
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "tambourine",
+   "name": "Tambourine",
+   "set": "new_year",
+   "size": [
+    112,
+    108
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "noisy",
+    "music"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "sleigh_bells",
+     "effect": "notes"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "velvet_sofa",
+   "name": "Velvet sofa",
+   "set": "new_year",
+   "size": [
+    420,
+    230
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": -92,
+      "y": -100,
+      "pose": "sit"
+     },
+     {
+      "x": 92,
+      "y": -100,
+      "pose": "sit"
+     }
+    ],
+    "surface": [
+     [
+      -140,
+      140,
+      -104
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "wish_drawing",
+   "name": "Wish picture",
+   "set": "new_year",
+   "size": [
+    96,
+    108
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "paper",
+    "photo"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "paper",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "wish_ribbon",
+   "name": "Wish ribbon",
+   "set": "new_year",
+   "size": [
+    90,
+    80
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "ribbon",
+    "fabric",
+    "decoration"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "sparkle",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "wish_tree",
+   "name": "Wish tree",
+   "set": "new_year",
+   "size": [
+    280,
+    340
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "furniture",
+    "plant",
+    "decoration"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base",
+    "tied"
+   ]
+  },
+  {
+   "id": "xylophone",
+   "name": "Xylophone",
+   "set": "new_year",
+   "size": [
+    180,
+    92
+   ],
+   "tags": [
+    "new_year",
+    "party",
+    "toy",
+    "noisy",
+    "music"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "xylophone",
+     "effect": "notes"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "priority": 0,
+   "id": "ny_balloon_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "balloon"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "giggle"
+    },
+    {
+     "sound": "boing"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_balloons_squeak",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "balloon"
+    },
+    "on": {
+     "tag": "balloon"
+    }
+   },
+   "then": [
+    {
+     "sound": "squeak"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_blanket_mouse",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "blanket"
+    },
+    "on": {
+     "id": "party_mouse"
+    }
+   },
+   "then": [
+    {
+     "make": "sleepy_mouse"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "yawn"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_camera_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "party_camera"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "make": "instant_photo"
+    },
+    {
+     "react": "wink"
+    },
+    {
+     "sound": "camera"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_cheers",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "cup"
+    },
+    "on": {
+     "tag": "cup"
+    }
+   },
+   "then": [
+    {
+     "sound": "glass"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_clock_again",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "countdown_clock_midnight"
+    }
+   },
+   "then": [
+    {
+     "make": "countdown_clock"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_clock_midnight",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "countdown_clock_soon"
+    }
+   },
+   "then": [
+    {
+     "make": "countdown_clock_midnight"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "bell"
+    },
+    {
+     "sound": "cheer"
+    },
+    {
+     "effect": "confetti"
+    },
+    {
+     "effect": "fireworks"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_clock_soon",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "countdown_clock"
+    }
+   },
+   "then": [
+    {
+     "make": "countdown_clock_soon"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "click"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_confetti_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "confetti"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "giggle"
+    },
+    {
+     "effect": "confetti"
+    },
+    {
+     "sound": "confetti"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_doll_dances",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "doll"
+    },
+    "on": {
+     "id": "dance_tile"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "react": "happy"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "sound": "music"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_doll_photo_corner",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "doll"
+    },
+    "on": {
+     "id": "photo_booth"
+    }
+   },
+   "then": [
+    {
+     "react": "silly"
+    },
+    {
+     "sound": "camera"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_drink_punch",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "pourable"
+    },
+    "on": {
+     "id": "punch_bowl"
+    }
+   },
+   "then": [
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "bubbles"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_flower_wish",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "flower"
+    },
+    "on": {
+     "id": "wish_tree"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "tied"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_noise_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "noisy"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "silly"
+    },
+    {
+     "effect": "notes"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_noise_mirror_ball",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "noisy"
+    },
+    "on": {
+     "id": "mirror_ball"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "lit"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "notes"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_noise_near_mouse",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "noisy"
+    },
+    "on": {
+     "id": "sleepy_mouse"
+    }
+   },
+   "then": [
+    {
+     "make": "party_mouse"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "squeak"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_noise_pops_balloon",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "noisy"
+    },
+    "on": {
+     "tag": "balloon"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "popped"
+    },
+    {
+     "sound": "pop"
+    },
+    {
+     "effect": "confetti"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_noise_wakes_mouse",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "noisy"
+    },
+    "on": {
+     "id": "sleepy_mouse"
+    }
+   },
+   "then": [
+    {
+     "make": "party_mouse"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "squeak"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_photo_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "photo"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "wow"
+    },
+    {
+     "sound": "chime"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_ribbon_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "ribbon"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "love"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_ribbon_wish",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "ribbon"
+    },
+    "on": {
+     "id": "wish_tree"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "tied"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_sparkle_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "sparkly"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "wow"
+    },
+    {
+     "sound": "sparkle"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_sparkle_magic_hat",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "sparkly"
+    },
+    "on": {
+     "id": "magic_hat"
+    }
+   },
+   "then": [
+    {
+     "make": "felt_bunny"
+    },
+    {
+     "state": "on",
+     "to": "bunny"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_sweet_cake_stand",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "sweet"
+    },
+    "on": {
+     "id": "midnight_cake"
+    }
+   },
+   "then": [
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "ny_toy_dances",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "animal"
+    },
+    "on": {
+     "id": "dance_tile"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "sound": "xylophone"
+    }
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "type": "extra",
+   "id": "ny_boa",
+   "name": "Feather wrap",
+   "wear": "neck",
+   "set": "new_year",
+   "layers": [
+    "front"
+   ]
+  },
+  {
+   "type": "extra",
+   "id": "ny_bow_tie",
+   "name": "Bow tie",
+   "wear": "neck",
+   "set": "new_year",
+   "layers": [
+    "front"
+   ]
+  },
+  {
+   "type": "extra",
+   "id": "ny_heart_glasses",
+   "name": "Heart glasses",
+   "wear": "face",
+   "set": "new_year",
+   "layers": [
+    "front"
+   ],
+   "at": {
+    "front": {
+     "joint": "head",
+     "z": 83,
+     "tint": false
+    }
+   }
+  },
+  {
+   "type": "extra",
+   "id": "ny_star_glasses",
+   "name": "Star glasses",
+   "wear": "face",
+   "set": "new_year",
+   "layers": [
+    "front"
+   ],
+   "at": {
+    "front": {
+     "joint": "head",
+     "z": 83,
+     "tint": false
+    }
+   }
+  },
+  {
+   "type": "hat",
+   "id": "ny_cone_hat",
+   "name": "Gold fringe hat",
+   "set": "new_year",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "ny_star_band",
+   "name": "Star headband",
+   "set": "new_year",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "ny_tiara",
+   "name": "Tiara",
+   "set": "new_year",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "ny_top_hat",
+   "name": "Sparkly top hat",
+   "set": "new_year",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "ny_disco_jumpsuit",
+   "name": "Shiny jumpsuit",
+   "color": "#d9699c",
+   "set": "new_year",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg",
+    "legDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "ny_party_suit",
+   "name": "Party suit",
+   "color": "#3f8f96",
+   "set": "new_year",
+   "layers": [
+    "under",
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg",
+    "legDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "ny_sparkle_dress",
+   "name": "Twinkle dress",
+   "color": "#6b63b0",
+   "set": "new_year",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "ny_glitter_shoes",
+   "name": "Glitter shoes",
+   "set": "new_year",
+   "layers": [
+    "shoe"
+   ]
+  }
+ ],
+ "cast": [],
+ "ui": [],
+ "frames": {
+  "doll/extra/ny_boa/front": {
+   "x": -73.333,
+   "y": -248.667,
+   "w": 146.667,
+   "h": 104,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/extra/ny_bow_tie/front": {
+   "x": -47.333,
+   "y": -237.333,
+   "w": 94.667,
+   "h": 42.667,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/extra/ny_heart_glasses/front": {
+   "x": -78.667,
+   "y": -313.333,
+   "w": 157.333,
+   "h": 46,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/extra/ny_star_glasses/front": {
+   "x": -78.667,
+   "y": -328,
+   "w": 157.333,
+   "h": 62,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/hat/ny_cone_hat/main": {
+   "x": -57.333,
+   "y": -474.667,
+   "w": 114.667,
+   "h": 140,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/hat/ny_star_band/main": {
+   "x": -80.667,
+   "y": -444.667,
+   "w": 161.333,
+   "h": 113.333,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/hat/ny_tiara/main": {
+   "x": -74,
+   "y": -413.333,
+   "w": 148,
+   "h": 73.333,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/hat/ny_top_hat/main": {
+   "x": -91.333,
+   "y": -446.667,
+   "w": 182.667,
+   "h": 116,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_disco_jumpsuit/detail": {
+   "x": -61.333,
+   "y": -235.333,
+   "w": 122.667,
+   "h": 114.667,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_disco_jumpsuit/leg": {
+   "x": -54.667,
+   "y": -69.333,
+   "w": 51.333,
+   "h": 52.667,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_disco_jumpsuit/legDetail": {
+   "x": -50,
+   "y": -28,
+   "w": 46,
+   "h": 8,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_disco_jumpsuit/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_disco_jumpsuit/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_disco_jumpsuit/torso": {
+   "x": -67.333,
+   "y": -239.333,
+   "w": 134.667,
+   "h": 166,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_party_suit/detail": {
+   "x": -49.333,
+   "y": -237.333,
+   "w": 98.667,
+   "h": 125.333,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_party_suit/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_party_suit/legDetail": {
+   "x": -30,
+   "y": -64,
+   "w": 4,
+   "h": 44,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_party_suit/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_party_suit/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_party_suit/torso": {
+   "x": -69.333,
+   "y": -237.333,
+   "w": 138.667,
+   "h": 143.333,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_party_suit/under": {
+   "x": -67.333,
+   "y": -239.333,
+   "w": 134.667,
+   "h": 166,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_sparkle_dress/detail": {
+   "x": -64,
+   "y": -232,
+   "w": 124.667,
+   "h": 164,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_sparkle_dress/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_sparkle_dress/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/outfit/ny_sparkle_dress/torso": {
+   "x": -88.667,
+   "y": -239.333,
+   "w": 177.333,
+   "h": 196.667,
+   "sheet": "dolls_new_year-0"
+  },
+  "doll/shoes/ny_glitter_shoes/shoe": {
+   "x": -61.333,
+   "y": -36,
+   "w": 56.667,
+   "h": 37.333,
+   "sheet": "dolls_new_year-0"
+  },
+  "item/balloon_drop/base": {
+   "x": -145.333,
+   "y": -153.333,
+   "w": 290.667,
+   "h": 156,
+   "sheet": "new_year-0"
+  },
+  "item/balloon_drop/open": {
+   "x": -145.333,
+   "y": -153.333,
+   "w": 290.667,
+   "h": 142,
+   "sheet": "new_year-0"
+  },
+  "item/balloon_pup/base": {
+   "x": -87.333,
+   "y": -135.667,
+   "w": 164,
+   "h": 141.333,
+   "sheet": "new_year-1"
+  },
+  "item/buffet_table/base": {
+   "x": -267.333,
+   "y": -243.333,
+   "w": 534.667,
+   "h": 254.667,
+   "sheet": "new_year-0"
+  },
+  "item/clacker/base": {
+   "x": -47.667,
+   "y": -131,
+   "w": 100.667,
+   "h": 134.667,
+   "sheet": "new_year-1"
+  },
+  "item/confetti_jar/base": {
+   "x": -45.333,
+   "y": -111.333,
+   "w": 90.667,
+   "h": 116.667,
+   "sheet": "new_year-1"
+  },
+  "item/confetti_pile/base": {
+   "x": -59.333,
+   "y": -46,
+   "w": 118.667,
+   "h": 51.333,
+   "sheet": "new_year-1"
+  },
+  "item/countdown_clock/base": {
+   "x": -143.333,
+   "y": -361.333,
+   "w": 286.667,
+   "h": 360.667,
+   "sheet": "new_year-0"
+  },
+  "item/countdown_clock_midnight/base": {
+   "x": -222,
+   "y": -408,
+   "w": 444,
+   "h": 444,
+   "sheet": "new_year-0"
+  },
+  "item/countdown_clock_soon/base": {
+   "x": -143.333,
+   "y": -361.333,
+   "w": 286.667,
+   "h": 360.667,
+   "sheet": "new_year-0"
+  },
+  "item/cupcake_stand/base": {
+   "x": -85.333,
+   "y": -204.667,
+   "w": 170.667,
+   "h": 211.333,
+   "sheet": "new_year-0"
+  },
+  "item/dance_tile/base": {
+   "x": -85.667,
+   "y": -41.333,
+   "w": 171.333,
+   "h": 42,
+   "sheet": "new_year-0"
+  },
+  "item/dance_tile/on": {
+   "x": -105,
+   "y": -122.667,
+   "w": 210,
+   "h": 209.333,
+   "sheet": "new_year-1"
+  },
+  "item/felt_bunny/base": {
+   "x": -34.667,
+   "y": -130,
+   "w": 69.333,
+   "h": 134.667,
+   "sheet": "new_year-1"
+  },
+  "item/fruit_skewer/base": {
+   "x": -80.667,
+   "y": -46.667,
+   "w": 161.333,
+   "h": 49.333,
+   "sheet": "new_year-0"
+  },
+  "item/greeting_card/base": {
+   "x": -48.333,
+   "y": -106,
+   "w": 97.333,
+   "h": 110,
+   "sheet": "new_year-1"
+  },
+  "item/greeting_card/open": {
+   "x": -55,
+   "y": -109.333,
+   "w": 112,
+   "h": 113.333,
+   "sheet": "new_year-1"
+  },
+  "item/hand_bell/base": {
+   "x": -45.667,
+   "y": -121.333,
+   "w": 91.333,
+   "h": 126,
+   "sheet": "new_year-1"
+  },
+  "item/heart_balloon/base": {
+   "x": -56.667,
+   "y": -267.333,
+   "w": 113.333,
+   "h": 272,
+   "sheet": "new_year-1"
+  },
+  "item/heart_balloon/popped": {
+   "x": -61.333,
+   "y": -78,
+   "w": 124.667,
+   "h": 82.667,
+   "sheet": "new_year-1"
+  },
+  "item/instant_photo/base": {
+   "x": -45.333,
+   "y": -107.333,
+   "w": 92.667,
+   "h": 110,
+   "sheet": "new_year-1"
+  },
+  "item/instant_photo/on": {
+   "x": -45.333,
+   "y": -107.333,
+   "w": 92.667,
+   "h": 110,
+   "sheet": "new_year-1"
+  },
+  "item/juice_bottle/base": {
+   "x": -71.333,
+   "y": -139.667,
+   "w": 150.667,
+   "h": 145.333,
+   "sheet": "new_year-1"
+  },
+  "item/juice_glass/base": {
+   "x": -42.333,
+   "y": -90,
+   "w": 77.333,
+   "h": 94,
+   "sheet": "new_year-1"
+  },
+  "item/juice_tower/base": {
+   "x": -104.667,
+   "y": -235.667,
+   "w": 206,
+   "h": 243.333,
+   "sheet": "new_year-0"
+  },
+  "item/magic_hat/base": {
+   "x": -63.667,
+   "y": -95.333,
+   "w": 127.333,
+   "h": 102,
+   "sheet": "new_year-1"
+  },
+  "item/magic_hat/bunny": {
+   "x": -67.667,
+   "y": -172,
+   "w": 131.333,
+   "h": 178.667,
+   "sheet": "new_year-1"
+  },
+  "item/maraca/base": {
+   "x": -33.333,
+   "y": -129.667,
+   "w": 66.667,
+   "h": 133.333,
+   "sheet": "new_year-1"
+  },
+  "item/memory_wall/base": {
+   "x": -191.333,
+   "y": -264.667,
+   "w": 382.667,
+   "h": 264,
+   "sheet": "new_year-0"
+  },
+  "item/microphone/base": {
+   "x": -28.667,
+   "y": -130.333,
+   "w": 57.333,
+   "h": 134,
+   "sheet": "new_year-0"
+  },
+  "item/midnight_cake/base": {
+   "x": -91.333,
+   "y": -193.667,
+   "w": 182.667,
+   "h": 200,
+   "sheet": "new_year-1"
+  },
+  "item/mirror_ball/base": {
+   "x": -63.333,
+   "y": -192.667,
+   "w": 126.667,
+   "h": 190,
+   "sheet": "new_year-1"
+  },
+  "item/mirror_ball/lit": {
+   "x": -113.333,
+   "y": -192.667,
+   "w": 226.667,
+   "h": 240,
+   "sheet": "new_year-1"
+  },
+  "item/ny_pretzel/base": {
+   "x": -42.333,
+   "y": -57.333,
+   "w": 84.667,
+   "h": 60,
+   "sheet": "new_year-0"
+  },
+  "item/ny_pretzel_bowl/base": {
+   "x": -82.667,
+   "y": -111.667,
+   "w": 166.667,
+   "h": 117.333,
+   "sheet": "new_year-0"
+  },
+  "item/paper_lantern/base": {
+   "x": -57.333,
+   "y": -152,
+   "w": 114.667,
+   "h": 152,
+   "sheet": "new_year-1"
+  },
+  "item/paper_lantern/on": {
+   "x": -105.333,
+   "y": -171.333,
+   "w": 210.667,
+   "h": 210.667,
+   "sheet": "new_year-1"
+  },
+  "item/party_blower/base": {
+   "x": -67.667,
+   "y": -56.667,
+   "w": 130.667,
+   "h": 62,
+   "sheet": "new_year-1"
+  },
+  "item/party_blower/on": {
+   "x": -67.667,
+   "y": -64.667,
+   "w": 146.667,
+   "h": 70,
+   "sheet": "new_year-0"
+  },
+  "item/party_camera/base": {
+   "x": -59.333,
+   "y": -93.333,
+   "w": 118.667,
+   "h": 98.667,
+   "sheet": "new_year-1"
+  },
+  "item/party_cupcake/base": {
+   "x": -35,
+   "y": -78.667,
+   "w": 70,
+   "h": 82.667,
+   "sheet": "new_year-1"
+  },
+  "item/party_drum/base": {
+   "x": -62.667,
+   "y": -116,
+   "w": 125.333,
+   "h": 122.667,
+   "sheet": "new_year-1"
+  },
+  "item/party_grapes/base": {
+   "x": -43.333,
+   "y": -112,
+   "w": 90.667,
+   "h": 116,
+   "sheet": "new_year-1"
+  },
+  "item/party_horn/base": {
+   "x": -79.333,
+   "y": -79.333,
+   "w": 166,
+   "h": 84.667,
+   "sheet": "new_year-0"
+  },
+  "item/party_lights/base": {
+   "x": -162.667,
+   "y": -94.667,
+   "w": 330,
+   "h": 89.333,
+   "sheet": "new_year-0"
+  },
+  "item/party_lights/on": {
+   "x": -168.667,
+   "y": -96.667,
+   "w": 355.333,
+   "h": 105.333,
+   "sheet": "new_year-0"
+  },
+  "item/party_mouse/base": {
+   "x": -63.333,
+   "y": -123,
+   "w": 134,
+   "h": 128.667,
+   "sheet": "new_year-1"
+  },
+  "item/party_popper/base": {
+   "x": -34.333,
+   "y": -97.333,
+   "w": 69.333,
+   "h": 102,
+   "sheet": "new_year-1"
+  },
+  "item/party_popper/on": {
+   "x": -52.333,
+   "y": -174.667,
+   "w": 111.333,
+   "h": 179.333,
+   "sheet": "new_year-0"
+  },
+  "item/party_side_table/base": {
+   "x": -103.333,
+   "y": -191.667,
+   "w": 206.667,
+   "h": 197.333,
+   "sheet": "new_year-1"
+  },
+  "item/photo_booth/base": {
+   "x": -254.667,
+   "y": -475.333,
+   "w": 509.333,
+   "h": 484.667,
+   "sheet": "new_year-0"
+  },
+  "item/pizza_slice/base": {
+   "x": -61.333,
+   "y": -70,
+   "w": 134,
+   "h": 74,
+   "sheet": "new_year-1"
+  },
+  "item/popcorn_tub/base": {
+   "x": -52.333,
+   "y": -140.667,
+   "w": 106.667,
+   "h": 145.333,
+   "sheet": "new_year-1"
+  },
+  "item/prop_crown/base": {
+   "x": -61.667,
+   "y": -149.333,
+   "w": 123.333,
+   "h": 152,
+   "sheet": "new_year-1"
+  },
+  "item/prop_frame/base": {
+   "x": -71.333,
+   "y": -136.333,
+   "w": 142.667,
+   "h": 140.667,
+   "sheet": "new_year-1"
+  },
+  "item/prop_heart/base": {
+   "x": -39.667,
+   "y": -140,
+   "w": 79.333,
+   "h": 142.667,
+   "sheet": "new_year-0"
+  },
+  "item/prop_mustache/base": {
+   "x": -59.333,
+   "y": -105.333,
+   "w": 118.667,
+   "h": 108,
+   "sheet": "new_year-1"
+  },
+  "item/punch_bowl/base": {
+   "x": -85.333,
+   "y": -128.667,
+   "w": 170.667,
+   "h": 135.333,
+   "sheet": "new_year-0"
+  },
+  "item/record_player/base": {
+   "x": -79.667,
+   "y": -118,
+   "w": 159.333,
+   "h": 124.667,
+   "sheet": "new_year-1"
+  },
+  "item/record_player/on": {
+   "x": -79.667,
+   "y": -138.667,
+   "w": 159.333,
+   "h": 145.333,
+   "sheet": "new_year-1"
+  },
+  "item/ribbon_basket/base": {
+   "x": -63.333,
+   "y": -108.667,
+   "w": 126.667,
+   "h": 114,
+   "sheet": "new_year-1"
+  },
+  "item/round_balloon/base": {
+   "x": -58,
+   "y": -269.333,
+   "w": 116,
+   "h": 274,
+   "sheet": "new_year-1"
+  },
+  "item/round_balloon/popped": {
+   "x": -61.333,
+   "y": -78,
+   "w": 124.667,
+   "h": 82.667,
+   "sheet": "new_year-1"
+  },
+  "item/sleepy_mouse/base": {
+   "x": -63.667,
+   "y": -104,
+   "w": 134.667,
+   "h": 109.333,
+   "sheet": "new_year-1"
+  },
+  "item/spot_lamp/base": {
+   "x": -38.333,
+   "y": -131.333,
+   "w": 88.667,
+   "h": 136,
+   "sheet": "new_year-1"
+  },
+  "item/spot_lamp/on": {
+   "x": -78.333,
+   "y": -220.667,
+   "w": 184.667,
+   "h": 225.333,
+   "sheet": "new_year-1"
+  },
+  "item/star_balloon/base": {
+   "x": -56.667,
+   "y": -273.333,
+   "w": 113.333,
+   "h": 278,
+   "sheet": "new_year-0"
+  },
+  "item/star_balloon/popped": {
+   "x": -60.667,
+   "y": -80.667,
+   "w": 124,
+   "h": 85.333,
+   "sheet": "new_year-1"
+  },
+  "item/star_banner/base": {
+   "x": -176.667,
+   "y": -80.667,
+   "w": 353.333,
+   "h": 78.667,
+   "sheet": "new_year-0"
+  },
+  "item/star_lantern/base": {
+   "x": -70.333,
+   "y": -162,
+   "w": 140.667,
+   "h": 148,
+   "sheet": "new_year-1"
+  },
+  "item/star_lantern/on": {
+   "x": -111,
+   "y": -185.333,
+   "w": 222,
+   "h": 222.667,
+   "sheet": "new_year-1"
+  },
+  "item/star_sandwich/base": {
+   "x": -45.333,
+   "y": -91.333,
+   "w": 90.667,
+   "h": 95.333,
+   "sheet": "new_year-1"
+  },
+  "item/streamer_roll/base": {
+   "x": -61.667,
+   "y": -93.333,
+   "w": 123.333,
+   "h": 98.667,
+   "sheet": "new_year-1"
+  },
+  "item/streamer_roll/on": {
+   "x": -83,
+   "y": -140.667,
+   "w": 170,
+   "h": 146,
+   "sheet": "new_year-1"
+  },
+  "item/sundae/base": {
+   "x": -47.667,
+   "y": -152.333,
+   "w": 95.333,
+   "h": 156,
+   "sheet": "new_year-0"
+  },
+  "item/surprise_box/base": {
+   "x": -67.333,
+   "y": -126,
+   "w": 134.667,
+   "h": 132.667,
+   "sheet": "new_year-1"
+  },
+  "item/surprise_box/open": {
+   "x": -110.667,
+   "y": -143.333,
+   "w": 175.333,
+   "h": 155.333,
+   "sheet": "new_year-0"
+  },
+  "item/surprise_box/open/front": {
+   "x": -59.333,
+   "y": -87.333,
+   "w": 118.667,
+   "h": 86.667,
+   "sheet": "new_year-1"
+  },
+  "item/tambourine/base": {
+   "x": -53.333,
+   "y": -108.667,
+   "w": 106.667,
+   "h": 114,
+   "sheet": "new_year-1"
+  },
+  "item/velvet_sofa/base": {
+   "x": -213.333,
+   "y": -253.333,
+   "w": 426.667,
+   "h": 266.667,
+   "sheet": "new_year-0"
+  },
+  "item/wish_drawing/base": {
+   "x": -45.333,
+   "y": -107.333,
+   "w": 92.667,
+   "h": 110,
+   "sheet": "new_year-1"
+  },
+  "item/wish_ribbon/base": {
+   "x": -43,
+   "y": -71.333,
+   "w": 86,
+   "h": 74,
+   "sheet": "new_year-0"
+  },
+  "item/wish_tree/base": {
+   "x": -137.333,
+   "y": -333.333,
+   "w": 272.667,
+   "h": 342.667,
+   "sheet": "new_year-0"
+  },
+  "item/wish_tree/tied": {
+   "x": -181.333,
+   "y": -405.333,
+   "w": 362.667,
+   "h": 414.667,
+   "sheet": "new_year-0"
+  },
+  "item/xylophone/base": {
+   "x": -83.333,
+   "y": -99.333,
+   "w": 166.667,
+   "h": 104.667,
+   "sheet": "new_year-0"
+  }
+ },
+ "sheets": {
+  "new_year": [
+   {
+    "name": "new_year-0",
+    "image": "new_year-0.webp",
+    "data": "new_year-0.json",
+    "w": 2044,
+    "h": 2044
+   },
+   {
+    "name": "new_year-1",
+    "image": "new_year-1.webp",
+    "data": "new_year-1.json",
+    "w": 2047,
+    "h": 1319
+   },
+   {
+    "name": "dolls_new_year-0",
+    "image": "dolls_new_year-0.webp",
+    "data": "dolls_new_year-0.json",
+    "w": 2045,
+    "h": 391
+   }
+  ]
+ }
+}

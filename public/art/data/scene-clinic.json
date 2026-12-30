@@ -1,0 +1,303 @@
+{
+ "format": 1,
+ "set": "clinic",
+ "scenes": [
+  {
+   "id": "clinic",
+   "name": "Mending clinic",
+   "width": 2600,
+   "sets": [
+    "clinic"
+   ],
+   "theme": "day",
+   "place": [
+    {
+     "item": "clinic_cupboard",
+     "x": 180,
+     "y": 930,
+     "has": [
+      "clinic_bag",
+      "clinic_patches",
+      "clinic_hot_bottle",
+      "clinic_ice_pack",
+      "clinic_card",
+      "clinic_lolly"
+     ]
+    },
+    {
+     "item": "clinic_paw_poster",
+     "x": 180,
+     "y": 420
+    },
+    {
+     "item": "clinic_clock",
+     "x": 545,
+     "y": 290
+    },
+    {
+     "item": "clinic_eye_chart",
+     "x": 545,
+     "y": 560
+    },
+    {
+     "item": "clinic_shelf",
+     "x": 820,
+     "y": 500
+    },
+    {
+     "item": "clinic_plaster_tin",
+     "x": 675,
+     "y": 456
+    },
+    {
+     "item": "clinic_stuffing_bag",
+     "x": 815,
+     "y": 456
+    },
+    {
+     "item": "clinic_button_jar",
+     "x": 945,
+     "y": 456
+    },
+    {
+     "item": "clinic_desk",
+     "x": 980,
+     "y": 950
+    },
+    {
+     "item": "clinic_bell",
+     "x": 860,
+     "y": 746
+    },
+    {
+     "item": "clinic_phone",
+     "x": 990,
+     "y": 746
+    },
+    {
+     "item": "clinic_lamp",
+     "x": 1180,
+     "y": 990,
+     "state": "on"
+    },
+    {
+     "item": "clinic_exam_table",
+     "x": 1420,
+     "y": 1000
+    },
+    {
+     "item": "clinic_sore_teddy",
+     "x": 1450,
+     "y": 804
+    },
+    {
+     "item": "clinic_bandage",
+     "x": 1570,
+     "y": 804
+    },
+    {
+     "item": "clinic_xray",
+     "x": 1615,
+     "y": 556
+    },
+    {
+     "item": "clinic_height_chart",
+     "x": 1850,
+     "y": 620
+    },
+    {
+     "item": "clinic_trolley",
+     "x": 1765,
+     "y": 990
+    },
+    {
+     "item": "clinic_stethoscope",
+     "x": 1735,
+     "y": 820
+    },
+    {
+     "item": "clinic_thermometer",
+     "x": 1815,
+     "y": 820
+    },
+    {
+     "item": "clinic_bench",
+     "x": 2120,
+     "y": 970
+    },
+    {
+     "item": "clinic_sore_puppy",
+     "x": 2030,
+     "y": 820
+    },
+    {
+     "item": "clinic_sore_kitten",
+     "x": 2212,
+     "y": 820
+    },
+    {
+     "item": "clinic_basin",
+     "x": 2450,
+     "y": 935
+    },
+    {
+     "item": "clinic_fish_tank",
+     "x": 150,
+     "y": 1130
+    },
+    {
+     "item": "clinic_mending_box",
+     "x": 930,
+     "y": 1130
+    },
+    {
+     "item": "clinic_pet_bed",
+     "x": 1390,
+     "y": 1128
+    },
+    {
+     "item": "clinic_sore_bunny",
+     "x": 1390,
+     "y": 1088
+    },
+    {
+     "item": "clinic_scale",
+     "x": 1680,
+     "y": 1130
+    },
+    {
+     "item": "clinic_sore_tortoise",
+     "x": 1910,
+     "y": 1120
+    },
+    {
+     "item": "clinic_wheelchair",
+     "x": 2290,
+     "y": 1125
+    },
+    {
+     "item": "clinic_stick",
+     "x": 2490,
+     "y": 1110
+    }
+   ],
+   "dolls": [
+    "clinic_clover",
+    "clinic_bramble"
+   ],
+   "lights": [
+    [
+     1700,
+     760,
+     380,
+     "#ffd998"
+    ],
+    [
+     930,
+     560,
+     340,
+     "#ffd27a"
+    ],
+    [
+     2200,
+     520,
+     360,
+     "#ffc890"
+    ],
+    [
+     300,
+     500,
+     320,
+     "#ffc890"
+    ]
+   ],
+   "ambient": "indoor",
+   "order": 8,
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "clinic": {
+   "day": [
+    {
+     "file": "scene-clinic-day-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-clinic-day-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-clinic-day-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-clinic-dusk-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-clinic-dusk-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-clinic-dusk-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-clinic-night-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-clinic-night-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-clinic-night-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/clinic": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_clinic-0"
+  }
+ },
+ "sheets": {
+  "map_clinic": [
+   {
+    "name": "map_clinic-0",
+    "image": "map_clinic-0.webp",
+    "data": "map_clinic-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ]
+ }
+}

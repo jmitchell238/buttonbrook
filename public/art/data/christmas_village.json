@@ -1,0 +1,3452 @@
+{
+ "format": 1,
+ "set": "christmas_village",
+ "items": [
+  {
+   "id": "xv_bell",
+   "name": "Church bell",
+   "set": "christmas_village",
+   "size": [
+    210,
+    250
+   ],
+   "tags": [
+    "christmas",
+    "music",
+    "decoration"
+   ],
+   "parts": {
+    "fixed": true,
+    "toggle": {
+     "on": "ring"
+    },
+    "tap": {
+     "sound": "bell",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base",
+    "ring"
+   ]
+  },
+  {
+   "id": "xv_bell_cookie",
+   "name": "Bell cookie",
+   "set": "christmas_village",
+   "size": [
+    78,
+    72
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "baking",
+    "cookie"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "bitten"
+   ]
+  },
+  {
+   "id": "xv_bench",
+   "name": "Snowy bench",
+   "set": "christmas_village",
+   "size": [
+    290,
+    198
+   ],
+   "tags": [
+    "christmas",
+    "furniture",
+    "outdoor"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": -64,
+      "y": -82,
+      "pose": "sit"
+     },
+     {
+      "x": 64,
+      "y": -82,
+      "pose": "sit"
+     }
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_bird_feeder",
+   "name": "Bird table",
+   "set": "christmas_village",
+   "size": [
+    170,
+    264
+   ],
+   "tags": [
+    "christmas",
+    "decoration",
+    "outdoor"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base",
+    "robin"
+   ]
+  },
+  {
+   "id": "xv_brazier",
+   "name": "Warm fire basket",
+   "set": "christmas_village",
+   "size": [
+    160,
+    186
+   ],
+   "tags": [
+    "christmas",
+    "hot",
+    "light",
+    "cooking"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -120,
+      280,
+      "#ff9a3d"
+     ]
+    },
+    "surface": [
+     [
+      -50,
+      50,
+      -116
+     ]
+    ],
+    "cook": "bake",
+    "emits": "warm",
+    "weight": "heavy",
+    "tap": {
+     "sound": "crackle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "xv_brick_maker",
+   "name": "Snow brick maker",
+   "set": "christmas_village",
+   "size": [
+    108,
+    82
+   ],
+   "tags": [
+    "christmas",
+    "tool",
+    "snow",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "snow",
+     "effect": "snow"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_bucket",
+   "name": "Snow bucket",
+   "set": "christmas_village",
+   "size": [
+    96,
+    112
+   ],
+   "tags": [
+    "christmas",
+    "tool",
+    "snow",
+    "container",
+    "wearable"
+   ],
+   "parts": {
+    "wear": "hat",
+    "tap": {
+     "sound": "metal"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_candy_apple",
+   "name": "Toffee apple",
+   "set": "christmas_village",
+   "size": [
+    80,
+    112
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "fruit"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light",
+    "wear": "hand"
+   },
+   "states": [
+    "base",
+    "bitten"
+   ]
+  },
+  {
+   "id": "xv_card",
+   "name": "Christmas card",
+   "set": "christmas_village",
+   "size": [
+    130,
+    90
+   ],
+   "tags": [
+    "christmas",
+    "letter",
+    "paper"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "open"
+    },
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "paper"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "xv_carol_lantern",
+   "name": "Lantern on a crook",
+   "set": "christmas_village",
+   "size": [
+    90,
+    196
+   ],
+   "tags": [
+    "christmas",
+    "light",
+    "carol"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      16,
+      -112,
+      180,
+      "#ffd27a"
+     ]
+    },
+    "wear": "hand"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "xv_carrot",
+   "name": "Carrot nose",
+   "set": "christmas_village",
+   "size": [
+    80,
+    46
+   ],
+   "tags": [
+    "christmas",
+    "snow_nose",
+    "vegetable",
+    "food"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_chestnuts",
+   "name": "Chestnut cone",
+   "set": "christmas_village",
+   "size": [
+    76,
+    98
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "chestnut"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_church",
+   "name": "Little church",
+   "set": "christmas_village",
+   "size": [
+    420,
+    640
+   ],
+   "tags": [
+    "christmas",
+    "furniture",
+    "light",
+    "decoration"
+   ],
+   "parts": {
+    "fixed": true,
+    "toggle": {
+     "on": "on",
+     "light": [
+      -20,
+      -200,
+      360,
+      "#ffd27a"
+     ]
+    },
+    "tap": {
+     "sound": "bell",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "xv_coal",
+   "name": "Coal pieces",
+   "set": "christmas_village",
+   "size": [
+    86,
+    40
+   ],
+   "tags": [
+    "christmas",
+    "snow_eyes"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "click"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_cocoa_cup",
+   "name": "Cup of cocoa",
+   "set": "christmas_village",
+   "size": [
+    64,
+    106
+   ],
+   "tags": [
+    "christmas",
+    "drink",
+    "dish",
+    "hot"
+   ],
+   "parts": {
+    "drink": true,
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_cocoa_stall",
+   "name": "Cocoa stall",
+   "set": "christmas_village",
+   "size": [
+    360,
+    402
+   ],
+   "tags": [
+    "christmas",
+    "furniture",
+    "market"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -168,
+      168,
+      -150
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_cocoa_urn",
+   "name": "Cocoa urn",
+   "set": "christmas_village",
+   "size": [
+    150,
+    164
+   ],
+   "tags": [
+    "christmas",
+    "cocoa",
+    "pourable",
+    "dish",
+    "hot",
+    "container"
+   ],
+   "parts": {
+    "source": {
+     "gives": "xv_cocoa_cup",
+     "max": 6
+    },
+    "emits": "warm",
+    "tap": {
+     "sound": "pour",
+     "effect": "steam"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_cone_wreath",
+   "name": "Pinecone wreath",
+   "set": "christmas_village",
+   "size": [
+    172,
+    164
+   ],
+   "tags": [
+    "christmas",
+    "decoration",
+    "wall",
+    "plant",
+    "wreath"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_cookie_stall",
+   "name": "Cookie stall",
+   "set": "christmas_village",
+   "size": [
+    360,
+    402
+   ],
+   "tags": [
+    "christmas",
+    "furniture",
+    "market"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -168,
+      168,
+      -150
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_cookie_tray",
+   "name": "Cookie tray",
+   "set": "christmas_village",
+   "size": [
+    180,
+    74
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "dish"
+   ],
+   "parts": {
+    "source": {
+     "gives": "xv_bell_cookie",
+     "max": 6
+    },
+    "tap": {
+     "sound": "clink"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_drift",
+   "name": "Snowdrift",
+   "set": "christmas_village",
+   "size": [
+    260,
+    110
+   ],
+   "tags": [
+    "christmas",
+    "snow",
+    "outdoor",
+    "drift"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "snow",
+     "effect": "snow"
+    }
+   },
+   "states": [
+    "base",
+    "hare"
+   ]
+  },
+  {
+   "id": "xv_ginger_heart",
+   "name": "Gingerbread heart",
+   "set": "christmas_village",
+   "size": [
+    96,
+    108
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "baking",
+    "cookie",
+    "wearable"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light",
+    "wear": "neck"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_hand_bell",
+   "name": "Hand bell",
+   "set": "christmas_village",
+   "size": [
+    88,
+    126
+   ],
+   "tags": [
+    "christmas",
+    "music",
+    "carol"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "ting",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_holly",
+   "name": "Holly sprig",
+   "set": "christmas_village",
+   "size": [
+    110,
+    74
+   ],
+   "tags": [
+    "christmas",
+    "decoration",
+    "plant",
+    "ornament"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_ice_star",
+   "name": "Ice star",
+   "set": "christmas_village",
+   "size": [
+    90,
+    92
+   ],
+   "tags": [
+    "christmas",
+    "ornament",
+    "decoration",
+    "frozen"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_jingle_strap",
+   "name": "Sleigh bells",
+   "set": "christmas_village",
+   "size": [
+    156,
+    60
+   ],
+   "tags": [
+    "christmas",
+    "music",
+    "wearable"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "sleigh_bells",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_lamppost",
+   "name": "Lamppost",
+   "set": "christmas_village",
+   "size": [
+    120,
+    405
+   ],
+   "tags": [
+    "christmas",
+    "light",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -330,
+      300,
+      "#ffd27a"
+     ]
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "xv_letter",
+   "name": "Letter",
+   "set": "christmas_village",
+   "size": [
+    86,
+    56
+   ],
+   "tags": [
+    "christmas",
+    "letter",
+    "paper"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "paper"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_little_fir",
+   "name": "Little fir",
+   "set": "christmas_village",
+   "size": [
+    130,
+    180
+   ],
+   "tags": [
+    "christmas",
+    "plant",
+    "decoration",
+    "light"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -100,
+      150,
+      "#ffd27a"
+     ]
+    },
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "xv_logs",
+   "name": "Log pile",
+   "set": "christmas_village",
+   "size": [
+    190,
+    100
+   ],
+   "tags": [
+    "christmas",
+    "outdoor"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -40,
+      40,
+      -84
+     ]
+    ],
+    "weight": "heavy",
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_mail_box",
+   "name": "Letter box",
+   "set": "christmas_village",
+   "size": [
+    140,
+    214
+   ],
+   "tags": [
+    "christmas",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "metal"
+    }
+   },
+   "states": [
+    "base",
+    "flag"
+   ]
+  },
+  {
+   "id": "xv_parcel",
+   "name": "Parcel",
+   "set": "christmas_village",
+   "size": [
+    130,
+    108
+   ],
+   "tags": [
+    "christmas",
+    "gift",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       0,
+       -38
+      ]
+     ],
+     "accepts": [
+      "toy",
+      "food",
+      "sweet",
+      "gift",
+      "ornament",
+      "book",
+      "clothing",
+      "fabric",
+      "letter"
+     ],
+     "opens": true
+    },
+    "tap": {
+     "sound": "unwrap",
+     "effect": "confetti"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "xv_penguin",
+   "name": "Skating penguin",
+   "set": "christmas_village",
+   "size": [
+    132,
+    172
+   ],
+   "tags": [
+    "christmas",
+    "animal",
+    "toy",
+    "soft",
+    "snow"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "squeak",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_pinecone",
+   "name": "Pinecone",
+   "set": "christmas_village",
+   "size": [
+    60,
+    68
+   ],
+   "tags": [
+    "christmas",
+    "decoration",
+    "plant",
+    "ornament"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_pretzel",
+   "name": "Warm pretzel",
+   "set": "christmas_village",
+   "size": [
+    92,
+    74
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "bitten"
+   ]
+  },
+  {
+   "id": "xv_reindeer",
+   "name": "Felt reindeer",
+   "set": "christmas_village",
+   "size": [
+    230,
+    274
+   ],
+   "tags": [
+    "christmas",
+    "animal",
+    "toy",
+    "soft"
+   ],
+   "parts": {
+    "weight": "heavy",
+    "tap": {
+     "sound": "jingle",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base",
+    "glow"
+   ]
+  },
+  {
+   "id": "xv_robin",
+   "name": "Felt robin",
+   "set": "christmas_village",
+   "size": [
+    90,
+    66
+   ],
+   "tags": [
+    "christmas",
+    "animal",
+    "toy",
+    "soft"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "tweet",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_satchel",
+   "name": "Post bag",
+   "set": "christmas_village",
+   "size": [
+    116,
+    112
+   ],
+   "tags": [
+    "christmas",
+    "container",
+    "fabric"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -18,
+       -48
+      ],
+      [
+       20,
+       -48
+      ]
+     ],
+     "accepts": [
+      "letter",
+      "gift",
+      "paper",
+      "toy"
+     ]
+    },
+    "wear": "hand",
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_saucer",
+   "name": "Saucer sled",
+   "set": "christmas_village",
+   "size": [
+    184,
+    68
+   ],
+   "tags": [
+    "christmas",
+    "vehicle",
+    "toy",
+    "snow",
+    "sled",
+    "round"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": 0,
+      "y": -34,
+      "pose": "sit"
+     }
+    ],
+    "tap": {
+     "sound": "whoosh",
+     "effect": "snow"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_shop",
+   "name": "Evergreen shop",
+   "set": "christmas_village",
+   "size": [
+    430,
+    430
+   ],
+   "tags": [
+    "christmas",
+    "furniture",
+    "shop"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       96,
+       -96
+      ],
+      [
+       96,
+       -12
+      ]
+     ],
+     "accepts": [
+      "decoration",
+      "plant",
+      "gift",
+      "toy"
+     ],
+     "opens": true
+    },
+    "tap": {
+     "sound": "door"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "xv_shovel",
+   "name": "Snow shovel",
+   "set": "christmas_village",
+   "size": [
+    84,
+    180
+   ],
+   "tags": [
+    "christmas",
+    "tool",
+    "snow"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "snow",
+     "effect": "snow"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_signpost",
+   "name": "Signpost",
+   "set": "christmas_village",
+   "size": [
+    160,
+    216
+   ],
+   "tags": [
+    "christmas",
+    "decoration",
+    "outdoor"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_sled",
+   "name": "Wooden sled",
+   "set": "christmas_village",
+   "size": [
+    228,
+    84
+   ],
+   "tags": [
+    "christmas",
+    "vehicle",
+    "toy",
+    "snow",
+    "sled"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": -20,
+      "y": -52,
+      "pose": "sit"
+     }
+    ],
+    "tap": {
+     "sound": "whoosh",
+     "effect": "snow"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_sleigh",
+   "name": "Sleigh",
+   "set": "christmas_village",
+   "size": [
+    340,
+    206
+   ],
+   "tags": [
+    "christmas",
+    "vehicle",
+    "snow",
+    "sleigh"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": -30,
+      "y": -112,
+      "pose": "sit"
+     }
+    ],
+    "container": {
+     "slots": [
+      [
+       48,
+       -108
+      ]
+     ],
+     "accepts": [
+      "gift",
+      "toy"
+     ]
+    },
+    "tap": {
+     "sound": "sleigh_bells",
+     "effect": "snow"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_snow_base",
+   "name": "Big snowball",
+   "set": "christmas_village",
+   "size": [
+    164,
+    130
+   ],
+   "tags": [
+    "christmas",
+    "snow",
+    "frozen",
+    "snow_base",
+    "round"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -24,
+      24,
+      -118
+     ]
+    ],
+    "tap": {
+     "sound": "snow",
+     "effect": "snow"
+    }
+   },
+   "states": [
+    "base",
+    "buttons"
+   ]
+  },
+  {
+   "id": "xv_snow_buttons",
+   "name": "Big buttons",
+   "set": "christmas_village",
+   "size": [
+    96,
+    60
+   ],
+   "tags": [
+    "christmas",
+    "snow_buttons"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "click"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_snow_hat",
+   "name": "Holly top hat",
+   "set": "christmas_village",
+   "size": [
+    126,
+    92
+   ],
+   "tags": [
+    "christmas",
+    "wearable",
+    "clothing"
+   ],
+   "parts": {
+    "wear": "hat",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_snow_head",
+   "name": "Snowman head",
+   "set": "christmas_village",
+   "size": [
+    98,
+    90
+   ],
+   "tags": [
+    "christmas",
+    "snow",
+    "frozen",
+    "snow_head",
+    "round"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       2,
+       -24
+      ]
+     ],
+     "accepts": [
+      "snow_nose"
+     ]
+    },
+    "surface": [
+     [
+      -14,
+      14,
+      -80
+     ]
+    ],
+    "tap": {
+     "sound": "snow",
+     "effect": "snow"
+    }
+   },
+   "states": [
+    "base",
+    "face"
+   ]
+  },
+  {
+   "id": "xv_snow_lantern",
+   "name": "Snowball lantern",
+   "set": "christmas_village",
+   "size": [
+    134,
+    112
+   ],
+   "tags": [
+    "christmas",
+    "light",
+    "snow",
+    "decoration"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -40,
+      170,
+      "#ffc25c"
+     ]
+    },
+    "tap": {
+     "sound": "chime"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "xv_snow_middle",
+   "name": "Snowman middle",
+   "set": "christmas_village",
+   "size": [
+    124,
+    102
+   ],
+   "tags": [
+    "christmas",
+    "snow",
+    "frozen",
+    "snow_middle",
+    "round"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -18,
+      18,
+      -92
+     ]
+    ],
+    "tap": {
+     "sound": "snow",
+     "effect": "snow"
+    }
+   },
+   "states": [
+    "base",
+    "arms"
+   ]
+  },
+  {
+   "id": "xv_snow_pile",
+   "name": "Snow pile",
+   "set": "christmas_village",
+   "size": [
+    270,
+    140
+   ],
+   "tags": [
+    "christmas",
+    "snow",
+    "outdoor"
+   ],
+   "parts": {
+    "source": {
+     "gives": "xv_snowball",
+     "max": 8
+    },
+    "tap": {
+     "sound": "snow",
+     "effect": "snow"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_snow_scarf",
+   "name": "Stripy scarf",
+   "set": "christmas_village",
+   "size": [
+    136,
+    44
+   ],
+   "tags": [
+    "christmas",
+    "wearable",
+    "clothing",
+    "fabric",
+    "soft"
+   ],
+   "parts": {
+    "wear": "neck",
+    "weight": "light",
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_snowball",
+   "name": "Snowball",
+   "set": "christmas_village",
+   "size": [
+    72,
+    66
+   ],
+   "tags": [
+    "christmas",
+    "snowball",
+    "snow",
+    "frozen",
+    "round"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "snow",
+     "effect": "snow"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_song_stand",
+   "name": "Carol stand",
+   "set": "christmas_village",
+   "size": [
+    152,
+    208
+   ],
+   "tags": [
+    "christmas",
+    "music",
+    "furniture",
+    "carol"
+   ],
+   "parts": {
+    "weight": "heavy",
+    "tap": {
+     "sound": "carol",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_songbook",
+   "name": "Carol songbook",
+   "set": "christmas_village",
+   "size": [
+    148,
+    82
+   ],
+   "tags": [
+    "christmas",
+    "book",
+    "paper",
+    "music",
+    "carol"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "open"
+    },
+    "wear": "hand",
+    "tap": {
+     "sound": "carol",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "xv_squeezebox",
+   "name": "Squeezebox",
+   "set": "christmas_village",
+   "size": [
+    148,
+    94
+   ],
+   "tags": [
+    "christmas",
+    "music",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "music",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_star_wreath",
+   "name": "Star wreath",
+   "set": "christmas_village",
+   "size": [
+    180,
+    168
+   ],
+   "tags": [
+    "christmas",
+    "decoration",
+    "wall",
+    "plant",
+    "wreath"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "rustle",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_stick_arms",
+   "name": "Stick arms",
+   "set": "christmas_village",
+   "size": [
+    154,
+    64
+   ],
+   "tags": [
+    "christmas",
+    "snow_arms"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xv_village_tree",
+   "name": "Village tree",
+   "set": "christmas_village",
+   "size": [
+    370,
+    580
+   ],
+   "tags": [
+    "christmas",
+    "furniture",
+    "plant",
+    "decoration",
+    "tree",
+    "light"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -96,
+       -106
+      ],
+      [
+       60,
+       -96
+      ],
+      [
+       -40,
+       -196
+      ],
+      [
+       84,
+       -218
+      ],
+      [
+       -62,
+       -308
+      ],
+      [
+       30,
+       -300
+      ],
+      [
+       -6,
+       -412
+      ]
+     ],
+     "accepts": [
+      "ornament"
+     ]
+    },
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -280,
+      420,
+      "#ffd27a"
+     ]
+    },
+    "tap": {
+     "sound": "sparkle",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "priority": 0,
+   "id": "xv_bell_answers",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "music"
+    },
+    "on": {
+     "id": "xv_bell"
+    }
+   },
+   "then": [
+    {
+     "sound": "bell"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_carol_together",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "music"
+    },
+    "on": {
+     "tag": "carol"
+    }
+   },
+   "then": [
+    {
+     "sound": "carol"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_carols_by_church",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "music"
+    },
+    "on": {
+     "id": "xv_church"
+    }
+   },
+   "then": [
+    {
+     "sound": "carol"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "calm"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_cozy_drink",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "drink"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "happy"
+    },
+    {
+     "effect": "steam"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_flag_down",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "xv_mail_box"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "base"
+    },
+    {
+     "sound": "metal"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_hang_wreath",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "wreath"
+    },
+    "on": {
+     "id": "xv_shop"
+    }
+   },
+   "then": [
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_hare_hides",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "snowball"
+    },
+    "on": {
+     "id": "xv_drift"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "state": "on",
+     "to": "base"
+    },
+    {
+     "effect": "snow"
+    },
+    {
+     "sound": "snow"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_hare_peeks",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "xv_drift"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "hare"
+    },
+    {
+     "effect": "snow"
+    },
+    {
+     "sound": "boing"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_harness_up",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "music"
+    },
+    "on": {
+     "id": "xv_reindeer"
+    }
+   },
+   "then": [
+    {
+     "sound": "sleigh_bells"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_load_sleigh",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "gift"
+    },
+    "on": {
+     "tag": "sleigh"
+    }
+   },
+   "then": [
+    {
+     "sound": "sleigh_bells"
+    },
+    {
+     "effect": "snow"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_penguin_wave",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "id": "xv_penguin"
+    }
+   },
+   "then": [
+    {
+     "sound": "squeak"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_post_letter",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "letter"
+    },
+    "on": {
+     "id": "xv_mail_box"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "state": "on",
+     "to": "flag"
+    },
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_reindeer_glows",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "xv_carrot"
+    },
+    "on": {
+     "id": "xv_reindeer"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "state": "on",
+     "to": "glow"
+    },
+    {
+     "sound": "sleigh_bells"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_roast_chestnuts",
+   "when": {
+    "do": "cook",
+    "item": {
+     "tag": "chestnut"
+    },
+    "on": {
+     "tag": "hot"
+    }
+   },
+   "then": [
+    {
+     "set": "item",
+     "quality": "warm"
+    },
+    {
+     "sound": "crackle"
+    },
+    {
+     "effect": "steam"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_robin_visits",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "cookie"
+    },
+    "on": {
+     "id": "xv_bird_feeder"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "state": "on",
+     "to": "robin"
+    },
+    {
+     "sound": "tweet"
+    },
+    {
+     "effect": "crumbs"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_roll_base",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "snow_middle"
+    },
+    "on": {
+     "tag": "snow_middle"
+    }
+   },
+   "then": [
+    {
+     "make": "xv_snow_base"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "effect": "snow"
+    },
+    {
+     "sound": "thud"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_roll_bigger",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "snowball"
+    },
+    "on": {
+     "tag": "snow_middle"
+    }
+   },
+   "then": [
+    {
+     "make": "xv_snow_head"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "effect": "snow"
+    },
+    {
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_roll_middle",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "snowball"
+    },
+    "on": {
+     "tag": "snowball"
+    }
+   },
+   "then": [
+    {
+     "make": "xv_snow_middle"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "effect": "snow"
+    },
+    {
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_sing_carol",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "carol"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "love"
+    },
+    {
+     "sound": "carol"
+    },
+    {
+     "effect": "notes"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_sled_ride",
+   "when": {
+    "do": "tap",
+    "item": {
+     "tag": "sled"
+    }
+   },
+   "then": [
+    {
+     "sound": "whoosh"
+    },
+    {
+     "effect": "snow"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_snow_arms",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "snow_arms"
+    },
+    "on": {
+     "tag": "snow_middle"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "arms"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "wood"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_snow_button_up",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "snow_buttons"
+    },
+    "on": {
+     "tag": "snow_base"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "buttons"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "click"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_snow_face",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "snow_eyes"
+    },
+    "on": {
+     "tag": "snow_head"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "face"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_snow_nose",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "snow_nose"
+    },
+    "on": {
+     "tag": "snow_head"
+    }
+   },
+   "then": [
+    {
+     "sound": "boing"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_snowball_melts",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "snowball"
+    },
+    "on": {
+     "tag": "hot"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "sizzle"
+    },
+    {
+     "effect": "steam"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_snowball_puff",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "snowball"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "effect": "snow"
+    },
+    {
+     "sound": "snow"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_trim_little_fir",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "ornament"
+    },
+    "on": {
+     "id": "xv_little_fir"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_trim_the_tree",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "ornament"
+    },
+    "on": {
+     "id": "xv_village_tree"
+    }
+   },
+   "then": [
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xv_warm_hands",
+   "when": {
+    "do": "drop",
+    "item": {
+     "quality": "cold"
+    },
+    "on": {
+     "tag": "hot"
+    }
+   },
+   "then": [
+    {
+     "set": "item",
+     "quality": "warm"
+    },
+    {
+     "sound": "crackle"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "type": "extra",
+   "id": "xv_knit_scarf",
+   "name": "Knitted scarf",
+   "wear": "neck",
+   "set": "christmas_village",
+   "layers": [
+    "front"
+   ]
+  },
+  {
+   "type": "extra",
+   "id": "xv_wool_mittens",
+   "name": "Snowflake mittens",
+   "wear": "hands",
+   "set": "christmas_village",
+   "layers": [
+    "front"
+   ],
+   "at": {
+    "front": {
+     "joint": "armL",
+     "z": 56,
+     "pair": true
+    }
+   }
+  },
+  {
+   "type": "hat",
+   "id": "xv_earmuffs",
+   "name": "Earmuffs",
+   "set": "christmas_village",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "xv_flap_hat",
+   "name": "Earflap hat",
+   "set": "christmas_village",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "xv_fur_hood",
+   "name": "Fluffy hood",
+   "set": "christmas_village",
+   "layers": [
+    "main",
+    "back"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "xv_duffle_coat",
+   "name": "Duffle coat",
+   "color": "#b8574a",
+   "set": "christmas_village",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "xv_skating_dress",
+   "name": "Skating dress",
+   "color": "#a55a9a",
+   "set": "christmas_village",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "xv_snow_jumper",
+   "name": "Snowflake jumper",
+   "color": "#4f8f74",
+   "set": "christmas_village",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "xv_snowsuit",
+   "name": "Puffy snowsuit",
+   "color": "#4f8fc0",
+   "set": "christmas_village",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg",
+    "legDetail"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "xv_ice_skates",
+   "name": "Ice skates",
+   "set": "christmas_village",
+   "layers": [
+    "shoe"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "xv_snow_boots",
+   "name": "Snow boots",
+   "set": "christmas_village",
+   "layers": [
+    "shoe"
+   ]
+  }
+ ],
+ "cast": [],
+ "ui": [],
+ "frames": {
+  "doll/extra/xv_knit_scarf/front": {
+   "x": -54.667,
+   "y": -237.333,
+   "w": 109.333,
+   "h": 118,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/extra/xv_wool_mittens/front": {
+   "x": -126,
+   "y": -129.333,
+   "w": 77.333,
+   "h": 65.333,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/hat/xv_earmuffs/main": {
+   "x": -106.667,
+   "y": -399.333,
+   "w": 213.333,
+   "h": 134.667,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/hat/xv_flap_hat/main": {
+   "x": -79.333,
+   "y": -426.667,
+   "w": 158.667,
+   "h": 197.333,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/hat/xv_fur_hood/back": {
+   "x": -100,
+   "y": -411.333,
+   "w": 200,
+   "h": 188.667,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/hat/xv_fur_hood/main": {
+   "x": -102.667,
+   "y": -398.667,
+   "w": 205.333,
+   "h": 112,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_duffle_coat/detail": {
+   "x": -53.333,
+   "y": -235.333,
+   "w": 106.667,
+   "h": 171.333,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_duffle_coat/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_duffle_coat/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_duffle_coat/sleeveDetail": {
+   "x": -110,
+   "y": -129.333,
+   "w": 52,
+   "h": 26,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_duffle_coat/torso": {
+   "x": -71.333,
+   "y": -239.333,
+   "w": 142.667,
+   "h": 178.667,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_skating_dress/detail": {
+   "x": -80.667,
+   "y": -236,
+   "w": 161.333,
+   "h": 180,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_skating_dress/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_skating_dress/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_skating_dress/sleeveDetail": {
+   "x": -110,
+   "y": -129.333,
+   "w": 52,
+   "h": 26,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_skating_dress/torso": {
+   "x": -88.667,
+   "y": -239.333,
+   "w": 177.333,
+   "h": 196.667,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_snow_jumper/detail": {
+   "x": -61.333,
+   "y": -236,
+   "w": 122.667,
+   "h": 128,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_snow_jumper/leg": {
+   "x": -45.333,
+   "y": -73.333,
+   "w": 36.667,
+   "h": 58.667,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_snow_jumper/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_snow_jumper/sleeveDetail": {
+   "x": -110,
+   "y": -187.333,
+   "w": 69.333,
+   "h": 84,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_snow_jumper/torso": {
+   "x": -71.333,
+   "y": -239.333,
+   "w": 142.667,
+   "h": 146,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_snowsuit/detail": {
+   "x": -61.333,
+   "y": -239.333,
+   "w": 122.667,
+   "h": 136.667,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_snowsuit/leg": {
+   "x": -45.333,
+   "y": -73.333,
+   "w": 36.667,
+   "h": 58.667,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_snowsuit/legDetail": {
+   "x": -49.333,
+   "y": -31.333,
+   "w": 44.667,
+   "h": 10.667,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_snowsuit/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_snowsuit/sleeveDetail": {
+   "x": -110,
+   "y": -182,
+   "w": 66,
+   "h": 78.667,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/outfit/xv_snowsuit/torso": {
+   "x": -67.333,
+   "y": -239.333,
+   "w": 134.667,
+   "h": 166,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/shoes/xv_ice_skates/shoe": {
+   "x": -64,
+   "y": -56,
+   "w": 68,
+   "h": 62.667,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "doll/shoes/xv_snow_boots/shoe": {
+   "x": -62,
+   "y": -62.667,
+   "w": 64,
+   "h": 64,
+   "sheet": "dolls_christmas_village-0"
+  },
+  "item/xv_bell/base": {
+   "x": -103.333,
+   "y": -245.667,
+   "w": 206.667,
+   "h": 253.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_bell/ring": {
+   "x": -103.333,
+   "y": -245.667,
+   "w": 206.667,
+   "h": 253.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_bell_cookie/base": {
+   "x": -41,
+   "y": -71.333,
+   "w": 82,
+   "h": 74.667,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_bell_cookie/bitten": {
+   "x": -39.667,
+   "y": -71.333,
+   "w": 49.333,
+   "h": 62.667,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_bench/base": {
+   "x": -145.333,
+   "y": -201,
+   "w": 290.667,
+   "h": 211.333,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_bird_feeder/base": {
+   "x": -81.333,
+   "y": -263.667,
+   "w": 162.667,
+   "h": 268,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_bird_feeder/robin": {
+   "x": -81.333,
+   "y": -263.667,
+   "w": 162.667,
+   "h": 268,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_brazier/base": {
+   "x": -77.333,
+   "y": -123.333,
+   "w": 154.667,
+   "h": 130.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_brazier/on": {
+   "x": -124.667,
+   "y": -236.667,
+   "w": 249.333,
+   "h": 249.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_brick_maker/base": {
+   "x": -61.333,
+   "y": -75.333,
+   "w": 131.333,
+   "h": 79.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_bucket/base": {
+   "x": -45.333,
+   "y": -101.333,
+   "w": 90.667,
+   "h": 106,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_candy_apple/base": {
+   "x": -39.333,
+   "y": -114.667,
+   "w": 78.667,
+   "h": 117.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_candy_apple/bitten": {
+   "x": -40,
+   "y": -114.667,
+   "w": 75.333,
+   "h": 117.333,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_card/base": {
+   "x": -42,
+   "y": -87.667,
+   "w": 84,
+   "h": 91.333,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_card/open": {
+   "x": -65.333,
+   "y": -82.333,
+   "w": 130.667,
+   "h": 86,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_carol_lantern/base": {
+   "x": -55.333,
+   "y": -198.333,
+   "w": 102.667,
+   "h": 202,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_carol_lantern/on": {
+   "x": -84,
+   "y": -207.667,
+   "w": 192,
+   "h": 211.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_carrot/base": {
+   "x": -44,
+   "y": -49.333,
+   "w": 82,
+   "h": 42,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_chestnuts/base": {
+   "x": -40,
+   "y": -97.333,
+   "w": 80,
+   "h": 101.333,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_church/base": {
+   "x": -209.333,
+   "y": -629.333,
+   "w": 424.667,
+   "h": 645.333,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_church/on": {
+   "x": -209.333,
+   "y": -629.333,
+   "w": 441.333,
+   "h": 645.333,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_coal/base": {
+   "x": -43.667,
+   "y": -38,
+   "w": 87.333,
+   "h": 42,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_cocoa_cup/base": {
+   "x": -32.667,
+   "y": -108,
+   "w": 65.333,
+   "h": 110.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_cocoa_stall/base": {
+   "x": -177.667,
+   "y": -403,
+   "w": 355.333,
+   "h": 417.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_cocoa_urn/base": {
+   "x": -82.667,
+   "y": -164.333,
+   "w": 165.333,
+   "h": 170,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_cone_wreath/base": {
+   "x": -80,
+   "y": -165.333,
+   "w": 160,
+   "h": 171.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_cookie_stall/base": {
+   "x": -177.667,
+   "y": -403,
+   "w": 355.333,
+   "h": 417.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_cookie_tray/base": {
+   "x": -89.333,
+   "y": -69.333,
+   "w": 178.667,
+   "h": 74.667,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_drift/base": {
+   "x": -118,
+   "y": -103.333,
+   "w": 239.333,
+   "h": 110.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_drift/hare": {
+   "x": -118,
+   "y": -167.333,
+   "w": 239.333,
+   "h": 174.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_ginger_heart/base": {
+   "x": -45.333,
+   "y": -102,
+   "w": 90.667,
+   "h": 103.333,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_hand_bell/base": {
+   "x": -46,
+   "y": -126.667,
+   "w": 92,
+   "h": 130.667,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_holly/base": {
+   "x": -59,
+   "y": -74,
+   "w": 118,
+   "h": 81.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_ice_star/base": {
+   "x": -53.667,
+   "y": -97.333,
+   "w": 107.333,
+   "h": 106.667,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_jingle_strap/base": {
+   "x": -77,
+   "y": -63,
+   "w": 154,
+   "h": 66.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_lamppost/base": {
+   "x": -51.333,
+   "y": -404.333,
+   "w": 102.667,
+   "h": 409.333,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_lamppost/on": {
+   "x": -124.667,
+   "y": -456.333,
+   "w": 249.333,
+   "h": 461.333,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_letter/base": {
+   "x": -43.667,
+   "y": -55.333,
+   "w": 87.333,
+   "h": 54.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_little_fir/base": {
+   "x": -59.667,
+   "y": -177.333,
+   "w": 119.333,
+   "h": 182.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_little_fir/on": {
+   "x": -103.667,
+   "y": -204,
+   "w": 207.333,
+   "h": 210,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_logs/base": {
+   "x": -97.333,
+   "y": -95,
+   "w": 190,
+   "h": 100.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_mail_box/base": {
+   "x": -57.333,
+   "y": -214.667,
+   "w": 162.667,
+   "h": 220,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_mail_box/flag": {
+   "x": -75.333,
+   "y": -239.333,
+   "w": 174.667,
+   "h": 244.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_parcel/base": {
+   "x": -66.667,
+   "y": -91.667,
+   "w": 133.333,
+   "h": 97.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_parcel/open": {
+   "x": -83.333,
+   "y": -95.667,
+   "w": 166.667,
+   "h": 101.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_parcel/open/front": {
+   "x": -61.333,
+   "y": -71,
+   "w": 122.667,
+   "h": 72,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_penguin/base": {
+   "x": -66.667,
+   "y": -171.333,
+   "w": 133.333,
+   "h": 176.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_pinecone/base": {
+   "x": -32.667,
+   "y": -68,
+   "w": 65.333,
+   "h": 70.667,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_pretzel/base": {
+   "x": -48,
+   "y": -80.667,
+   "w": 96,
+   "h": 85.333,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_pretzel/bitten": {
+   "x": -49.333,
+   "y": -45.333,
+   "w": 76,
+   "h": 50,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_reindeer/base": {
+   "x": -103.667,
+   "y": -280,
+   "w": 231.333,
+   "h": 286.667,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_reindeer/glow": {
+   "x": -103.667,
+   "y": -280,
+   "w": 231.333,
+   "h": 286.667,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_robin/base": {
+   "x": -45.667,
+   "y": -63.333,
+   "w": 81.333,
+   "h": 66,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_satchel/base": {
+   "x": -58.667,
+   "y": -108,
+   "w": 117.333,
+   "h": 112.667,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_satchel/base/front": {
+   "x": -57.333,
+   "y": -59.333,
+   "w": 114.667,
+   "h": 58.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_saucer/base": {
+   "x": -91.667,
+   "y": -67.667,
+   "w": 183.333,
+   "h": 73.333,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_shop/base": {
+   "x": -215.333,
+   "y": -430.333,
+   "w": 430.667,
+   "h": 444.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_shop/open": {
+   "x": -215.333,
+   "y": -430.333,
+   "w": 430.667,
+   "h": 446,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_shovel/base": {
+   "x": -41.333,
+   "y": -176,
+   "w": 82.667,
+   "h": 180,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_signpost/base": {
+   "x": -79.667,
+   "y": -215,
+   "w": 159.333,
+   "h": 219.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_sled/base": {
+   "x": -109.333,
+   "y": -78.667,
+   "w": 228,
+   "h": 84,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_sleigh/base": {
+   "x": -176,
+   "y": -194,
+   "w": 352,
+   "h": 204,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_sleigh/base/front": {
+   "x": -151.333,
+   "y": -194,
+   "w": 290.667,
+   "h": 153.333,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_snow_base/base": {
+   "x": -85.667,
+   "y": -129,
+   "w": 171.333,
+   "h": 137.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_snow_base/buttons": {
+   "x": -85.667,
+   "y": -129,
+   "w": 171.333,
+   "h": 137.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_snow_buttons/base": {
+   "x": -49.333,
+   "y": -59.333,
+   "w": 98.667,
+   "h": 63.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_snow_hat/base": {
+   "x": -63.667,
+   "y": -86.667,
+   "w": 127.333,
+   "h": 91.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_snow_head/base": {
+   "x": -47.667,
+   "y": -88.667,
+   "w": 95.333,
+   "h": 92.667,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_snow_head/face": {
+   "x": -47.667,
+   "y": -88.667,
+   "w": 95.333,
+   "h": 92.667,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_snow_lantern/base": {
+   "x": -66.333,
+   "y": -111.333,
+   "w": 132.667,
+   "h": 116.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_snow_lantern/on": {
+   "x": -105.667,
+   "y": -151.333,
+   "w": 211.333,
+   "h": 210.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_snow_middle/arms": {
+   "x": -113.333,
+   "y": -105.333,
+   "w": 226.667,
+   "h": 110.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_snow_middle/base": {
+   "x": -60,
+   "y": -100.667,
+   "w": 120,
+   "h": 106,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_snow_pile/base": {
+   "x": -133.333,
+   "y": -141.667,
+   "w": 266.667,
+   "h": 150,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_snow_scarf/base": {
+   "x": -67.667,
+   "y": -33.667,
+   "w": 135.333,
+   "h": 42.667,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_snowball/base": {
+   "x": -36,
+   "y": -64.667,
+   "w": 72,
+   "h": 68.667,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_song_stand/base": {
+   "x": -73.333,
+   "y": -213.333,
+   "w": 146.667,
+   "h": 218.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_songbook/base": {
+   "x": -49.333,
+   "y": -77.333,
+   "w": 98.667,
+   "h": 81.333,
+   "sheet": "christmas_village-2"
+  },
+  "item/xv_songbook/open": {
+   "x": -73.333,
+   "y": -75.333,
+   "w": 146.667,
+   "h": 79.333,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_squeezebox/base": {
+   "x": -76,
+   "y": -93.333,
+   "w": 152,
+   "h": 98,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_star_wreath/base": {
+   "x": -94,
+   "y": -180,
+   "w": 188,
+   "h": 180.667,
+   "sheet": "christmas_village-1"
+  },
+  "item/xv_stick_arms/base": {
+   "x": -82.333,
+   "y": -66.667,
+   "w": 158.667,
+   "h": 70.667,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_village_tree/base": {
+   "x": -181.667,
+   "y": -573.333,
+   "w": 363.333,
+   "h": 589.333,
+   "sheet": "christmas_village-0"
+  },
+  "item/xv_village_tree/on": {
+   "x": -273,
+   "y": -607.333,
+   "w": 546,
+   "h": 623.333,
+   "sheet": "christmas_village-0"
+  }
+ },
+ "sheets": {
+  "christmas_village": [
+   {
+    "name": "christmas_village-0",
+    "image": "christmas_village-0.webp",
+    "data": "christmas_village-0.json",
+    "w": 2030,
+    "h": 2045
+   },
+   {
+    "name": "christmas_village-1",
+    "image": "christmas_village-1.webp",
+    "data": "christmas_village-1.json",
+    "w": 2035,
+    "h": 2048
+   },
+   {
+    "name": "christmas_village-2",
+    "image": "christmas_village-2.webp",
+    "data": "christmas_village-2.json",
+    "w": 1905,
+    "h": 180
+   },
+   {
+    "name": "dolls_christmas_village-0",
+    "image": "dolls_christmas_village-0.webp",
+    "data": "dolls_christmas_village-0.json",
+    "w": 2026,
+    "h": 493
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Buttonbrook" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#f6e3c5" />
+    <link rel="icon" type="image/png" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png" />
+    <title>Buttonbrook</title>
+  </head>
+  <body>
+    <div id="game"></div>
+    <div id="ui"></div>
+    <!-- Shown until the start screen is up. The button appears by itself if that takes too long. -->
+    <div id="loading" role="status" aria-label="Loading">
+      <style>
+        #loading { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 36px; background: #f6e3c5; }
+        #loading svg.spin { width: 128px; height: 128px; animation: turn 2.4s ease-in-out infinite; }
+        #loading button { visibility: hidden; animation: appear 0s 12s forwards; width: 108px; height: 108px; border-radius: 50%; border: 5px solid #5b3a52; background: #e8ae4a; padding: 14px; }
+        #loading.stuck button { visibility: visible; }
+        #loading.stuck svg.spin { animation: none; }
+        @keyframes turn { to { transform: rotate(360deg); } }
+        @keyframes appear { to { visibility: visible; } }
+        @media (prefers-reduced-motion: reduce) { #loading svg.spin { animation: none; } }
+      </style>
+      <svg class="spin" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#c8506b" /><circle cx="50" cy="50" r="33" fill="none" stroke="#fbf1de" stroke-width="3" stroke-dasharray="7 6" /><g fill="#5b3a52"><circle cx="39" cy="39" r="6" /><circle cx="61" cy="39" r="6" /><circle cx="39" cy="61" r="6" /><circle cx="61" cy="61" r="6" /></g></svg>
+      <button type="button" aria-label="Try again" onclick="location.reload()">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M76 40a28 28 0 1 0 2 18M78 18v24H54" fill="none" stroke="#5b3a52" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" /></svg>
+      </button>
+    </div>
+    <script>
+      // A script that never arrives must not leave the spinner going round.
+      addEventListener('error', function (e) { if (e.target && e.target.tagName === 'SCRIPT') document.getElementById('loading').classList.add('stuck'); }, true);
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

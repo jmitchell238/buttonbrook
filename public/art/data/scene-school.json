@@ -1,0 +1,311 @@
+{
+ "format": 1,
+ "set": "school",
+ "scenes": [
+  {
+   "id": "school",
+   "name": "Schoolroom",
+   "width": 2800,
+   "sets": [
+    "school"
+   ],
+   "theme": "day",
+   "place": [
+    {
+     "item": "sch_cubby",
+     "x": 162,
+     "y": 946,
+     "has": [
+      "sch_owl_bag",
+      "sch_rocket_bag",
+      "sch_lunchbox",
+      "sch_books"
+     ]
+    },
+    {
+     "item": "sch_globe",
+     "x": 162,
+     "y": 614
+    },
+    {
+     "item": "sch_teacher_desk",
+     "x": 750,
+     "y": 942
+    },
+    {
+     "item": "sch_bell",
+     "x": 632,
+     "y": 692
+    },
+    {
+     "item": "sch_slate",
+     "x": 772,
+     "y": 692
+    },
+    {
+     "item": "sch_sprout",
+     "x": 900,
+     "y": 692
+    },
+    {
+     "item": "sch_clock",
+     "x": 750,
+     "y": 390
+    },
+    {
+     "item": "sch_chalk",
+     "x": 1090,
+     "y": 588
+    },
+    {
+     "item": "sch_eraser",
+     "x": 1210,
+     "y": 588
+    },
+    {
+     "item": "sch_sun",
+     "x": 1060,
+     "y": 360
+    },
+    {
+     "item": "sch_cloud",
+     "x": 1230,
+     "y": 330
+    },
+    {
+     "item": "sch_apple",
+     "x": 1370,
+     "y": 450
+    },
+    {
+     "item": "sch_star",
+     "x": 1500,
+     "y": 390
+    },
+    {
+     "item": "sch_fish",
+     "x": 1180,
+     "y": 500
+    },
+    {
+     "item": "sch_chair",
+     "x": 1010,
+     "y": 985
+    },
+    {
+     "item": "sch_cushion",
+     "x": 1130,
+     "y": 1042
+    },
+    {
+     "item": "sch_cushion_green",
+     "x": 1455,
+     "y": 1042
+    },
+    {
+     "item": "sch_block",
+     "x": 700,
+     "y": 1084
+    },
+    {
+     "item": "sch_roof",
+     "x": 1080,
+     "y": 1138
+    },
+    {
+     "item": "sch_book",
+     "x": 1300,
+     "y": 1134
+    },
+    {
+     "item": "sch_brush",
+     "x": 1932,
+     "y": 1052
+    },
+    {
+     "item": "sch_easel",
+     "x": 1810,
+     "y": 986
+    },
+    {
+     "item": "sch_desk",
+     "x": 2080,
+     "y": 970
+    },
+    {
+     "item": "sch_paint_red",
+     "x": 2012,
+     "y": 794
+    },
+    {
+     "item": "sch_paint_blue",
+     "x": 2080,
+     "y": 794
+    },
+    {
+     "item": "sch_paint_yellow",
+     "x": 2148,
+     "y": 794
+    },
+    {
+     "item": "sch_beanbag",
+     "x": 1765,
+     "y": 1140
+    },
+    {
+     "item": "sch_bookshelf",
+     "x": 2330,
+     "y": 960
+    },
+    {
+     "item": "sch_tank",
+     "x": 2330,
+     "y": 656
+    },
+    {
+     "item": "sch_water_cup",
+     "x": 2372,
+     "y": 792
+    },
+    {
+     "item": "sch_cage",
+     "x": 2620,
+     "y": 990,
+     "has": [
+      "sch_hamster"
+     ]
+    },
+    {
+     "item": "sch_wheel",
+     "x": 2690,
+     "y": 1140
+    },
+    {
+     "item": "sch_seed_bag",
+     "x": 2520,
+     "y": 1134
+    },
+    {
+     "item": "sch_chimes",
+     "x": 2230,
+     "y": 1120
+    },
+    {
+     "item": "sch_bongos",
+     "x": 2010,
+     "y": 1140
+    }
+   ],
+   "dolls": [
+    "juniper"
+   ],
+   "lights": [
+    [
+     420,
+     250,
+     430,
+     "#ffd998"
+    ],
+    [
+     1800,
+     250,
+     430,
+     "#ffd998"
+    ],
+    [
+     2480,
+     560,
+     300,
+     "#ffd998"
+    ]
+   ],
+   "ambient": "indoor",
+   "order": 6,
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "school": {
+   "day": [
+    {
+     "file": "scene-school-day-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-school-day-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-school-day-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-school-dusk-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-school-dusk-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-school-dusk-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-school-night-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-school-night-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-school-night-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/school": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_school-0"
+  }
+ },
+ "sheets": {
+  "map_school": [
+   {
+    "name": "map_school-0",
+    "image": "map_school-0.webp",
+    "data": "map_school-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ]
+ }
+}

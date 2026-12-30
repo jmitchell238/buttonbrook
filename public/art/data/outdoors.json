@@ -1,0 +1,3656 @@
+{
+ "format": 1,
+ "set": "outdoors",
+ "items": [
+  {
+   "id": "od_bed_buds",
+   "name": "Sunflower buds",
+   "set": "outdoors",
+   "size": [
+    276,
+    172
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "plant",
+    "flowerpatch"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_bed_soil",
+   "name": "Empty flower bed",
+   "set": "outdoors",
+   "size": [
+    276,
+    62
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "flowerpatch"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_bed_sprouts",
+   "name": "Sprouting flower bed",
+   "set": "outdoors",
+   "size": [
+    276,
+    118
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "plant",
+    "flowerpatch"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_bed_sunflowers",
+   "name": "Sunflower bed",
+   "set": "outdoors",
+   "size": [
+    276,
+    206
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "plant",
+    "flower",
+    "flowerpatch"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_bed_tulips",
+   "name": "Tulip bed",
+   "set": "outdoors",
+   "size": [
+    276,
+    128
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "plant",
+    "flower",
+    "flowerpatch"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_bench",
+   "name": "Park bench",
+   "set": "outdoors",
+   "size": [
+    350,
+    206
+   ],
+   "tags": [
+    "outdoor",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": -85,
+      "y": -102,
+      "pose": "sit"
+     },
+     {
+      "x": 85,
+      "y": -102,
+      "pose": "sit"
+     }
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_bicycle",
+   "name": "Bicycle",
+   "set": "outdoors",
+   "size": [
+    272,
+    176
+   ],
+   "tags": [
+    "outdoor",
+    "vehicle",
+    "toy"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": -32,
+      "y": -140,
+      "pose": "sit"
+     }
+    ],
+    "tap": {
+     "sound": "bell"
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_bird_bath",
+   "name": "Bird bath",
+   "set": "outdoors",
+   "size": [
+    186,
+    156
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "water",
+    "wash"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -60,
+      60,
+      -138
+     ]
+    ],
+    "source": {
+     "gives": "wet"
+    },
+    "tap": {
+     "sound": "splash",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_birdhouse",
+   "name": "Birdhouse",
+   "set": "outdoors",
+   "size": [
+    166,
+    320
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "decoration"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_birdhouse_bird",
+   "name": "Birdhouse with a chick",
+   "set": "outdoors",
+   "size": [
+    166,
+    320
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "decoration",
+    "animal"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_bluebird",
+   "name": "Bluebird",
+   "set": "outdoors",
+   "size": [
+    100,
+    92
+   ],
+   "tags": [
+    "outdoor",
+    "animal",
+    "critter",
+    "toy"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "tweet",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_boot",
+   "name": "Old boot",
+   "set": "outdoors",
+   "size": [
+    112,
+    140
+   ],
+   "tags": [
+    "outdoor",
+    "clothing",
+    "container"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "squeak"
+    },
+    "container": {
+     "slots": [
+      [
+       14,
+       -106
+      ]
+     ],
+     "accepts": [
+      "animal",
+      "flower",
+      "fish"
+     ]
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_bridge",
+   "name": "Little bridge",
+   "set": "outdoors",
+   "size": [
+    500,
+    176
+   ],
+   "tags": [
+    "outdoor",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -70,
+      70,
+      -84
+     ]
+    ],
+    "seat": [
+     {
+      "x": -100,
+      "y": -72,
+      "pose": "sit"
+     },
+     {
+      "x": 100,
+      "y": -72,
+      "pose": "sit"
+     }
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_bucket",
+   "name": "Water bucket",
+   "set": "outdoors",
+   "size": [
+    90,
+    112
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "water",
+    "pourable",
+    "container",
+    "tool"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "splash",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_butterfly",
+   "name": "Butterfly",
+   "set": "outdoors",
+   "size": [
+    116,
+    90
+   ],
+   "tags": [
+    "outdoor",
+    "animal",
+    "hanging"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hat",
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_campfire",
+   "name": "Campfire",
+   "set": "outdoors",
+   "size": [
+    188,
+    160
+   ],
+   "tags": [
+    "outdoor",
+    "fire",
+    "light"
+   ],
+   "parts": {
+    "fixed": true,
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -60,
+      340,
+      "#ff9a4a"
+     ]
+    },
+    "emits": "warm",
+    "tap": {
+     "sound": "crackle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "od_duck",
+   "name": "Duck",
+   "set": "outdoors",
+   "size": [
+    150,
+    120
+   ],
+   "tags": [
+    "outdoor",
+    "animal",
+    "duck",
+    "toy"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "quack"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_duck_family",
+   "name": "Duck family",
+   "set": "outdoors",
+   "size": [
+    300,
+    122
+   ],
+   "tags": [
+    "outdoor",
+    "animal",
+    "duck"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "quack",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_duck_sign",
+   "name": "Duck sign",
+   "set": "outdoors",
+   "size": [
+    150,
+    198
+   ],
+   "tags": [
+    "outdoor",
+    "decoration"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_duckling",
+   "name": "Duckling",
+   "set": "outdoors",
+   "size": [
+    84,
+    68
+   ],
+   "tags": [
+    "outdoor",
+    "animal",
+    "duck",
+    "soft"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "quack",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_fish_kite",
+   "name": "Fish kite",
+   "set": "outdoors",
+   "size": [
+    244,
+    180
+   ],
+   "tags": [
+    "outdoor",
+    "toy",
+    "hanging"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "whoosh"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_fish_orange",
+   "name": "Orange fish",
+   "set": "outdoors",
+   "size": [
+    134,
+    84
+   ],
+   "tags": [
+    "outdoor",
+    "fish",
+    "toy",
+    "soft"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "bubble",
+     "effect": "bubbles"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_fish_spotty",
+   "name": "Spotty fish",
+   "set": "outdoors",
+   "size": [
+    134,
+    84
+   ],
+   "tags": [
+    "outdoor",
+    "fish",
+    "toy",
+    "soft"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "bubble",
+     "effect": "bubbles"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_fishing_rod",
+   "name": "Magnet fishing rod",
+   "set": "outdoors",
+   "size": [
+    110,
+    204
+   ],
+   "tags": [
+    "outdoor",
+    "toy",
+    "tool",
+    "sport"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "whoosh"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_flashlight",
+   "name": "Flashlight",
+   "set": "outdoors",
+   "size": [
+    116,
+    48
+   ],
+   "tags": [
+    "outdoor",
+    "light",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "toggle": {
+     "on": "on"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "od_flower_crown",
+   "name": "Flower crown",
+   "set": "outdoors",
+   "size": [
+    128,
+    46
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "flower",
+    "wearable"
+   ],
+   "parts": {
+    "wear": "hat",
+    "weight": "light",
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_frog",
+   "name": "Frog",
+   "set": "outdoors",
+   "size": [
+    122,
+    88
+   ],
+   "tags": [
+    "outdoor",
+    "animal",
+    "critter"
+   ],
+   "parts": {
+    "bounce": true,
+    "weight": "light",
+    "tap": {
+     "sound": "boing",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_gloves",
+   "name": "Garden gloves",
+   "set": "outdoors",
+   "size": [
+    116,
+    74
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "fabric",
+    "wearable"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_gnome",
+   "name": "Garden gnome",
+   "set": "outdoors",
+   "size": [
+    76,
+    164
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "decoration",
+    "toy"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "giggle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_hedgehog",
+   "name": "Hedgehog",
+   "set": "outdoors",
+   "size": [
+    106,
+    72
+   ],
+   "tags": [
+    "outdoor",
+    "animal",
+    "critter",
+    "soft"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "squeak",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_jump_rope",
+   "name": "Jump rope",
+   "set": "outdoors",
+   "size": [
+    150,
+    54
+   ],
+   "tags": [
+    "outdoor",
+    "toy",
+    "sport"
+   ],
+   "parts": {
+    "wear": "neck",
+    "weight": "light",
+    "tap": {
+     "sound": "boing"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_kite",
+   "name": "Kite",
+   "set": "outdoors",
+   "size": [
+    178,
+    332
+   ],
+   "tags": [
+    "outdoor",
+    "toy",
+    "hanging"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "whoosh"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_ladybug",
+   "name": "Ladybug",
+   "set": "outdoors",
+   "size": [
+    82,
+    52
+   ],
+   "tags": [
+    "outdoor",
+    "animal",
+    "critter",
+    "garden"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "squeak",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_lantern",
+   "name": "Lantern",
+   "set": "outdoors",
+   "size": [
+    84,
+    150
+   ],
+   "tags": [
+    "outdoor",
+    "light"
+   ],
+   "parts": {
+    "wear": "hand",
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -65,
+      240,
+      "#ffd27a"
+     ]
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "od_leaf_pile",
+   "name": "Leaf pile",
+   "set": "outdoors",
+   "size": [
+    214,
+    94
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "plant",
+    "soft"
+   ],
+   "parts": {},
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_leaf_pile_hog",
+   "name": "Leaf pile with a hedgehog",
+   "set": "outdoors",
+   "size": [
+    214,
+    108
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "soft",
+    "animal"
+   ],
+   "parts": {},
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_lemon_glass",
+   "name": "Glass of lemonade",
+   "set": "outdoors",
+   "size": [
+    66,
+    96
+   ],
+   "tags": [
+    "outdoor",
+    "drink",
+    "cup",
+    "dish"
+   ],
+   "parts": {
+    "drink": true,
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_lemonade",
+   "name": "Lemonade jug",
+   "set": "outdoors",
+   "size": [
+    104,
+    136
+   ],
+   "tags": [
+    "outdoor",
+    "drink",
+    "pourable"
+   ],
+   "parts": {
+    "drink": true,
+    "tap": {
+     "sound": "pour"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_lily_pad",
+   "name": "Lily pad",
+   "set": "outdoors",
+   "size": [
+    158,
+    68
+   ],
+   "tags": [
+    "outdoor",
+    "water",
+    "plant",
+    "flower"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -50,
+      30,
+      -20
+     ]
+    ],
+    "weight": "light",
+    "tap": {
+     "sound": "drip",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_log_seat",
+   "name": "Log seat",
+   "set": "outdoors",
+   "size": [
+    250,
+    74
+   ],
+   "tags": [
+    "outdoor",
+    "furniture"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": -55,
+      "y": -68,
+      "pose": "sit"
+     },
+     {
+      "x": 45,
+      "y": -68,
+      "pose": "sit"
+     }
+    ],
+    "surface": [
+     [
+      -100,
+      90,
+      -70
+     ]
+    ],
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_mallow_bag",
+   "name": "Marshmallows",
+   "set": "outdoors",
+   "size": [
+    90,
+    100
+   ],
+   "tags": [
+    "outdoor",
+    "container",
+    "sweet"
+   ],
+   "parts": {
+    "source": {
+     "gives": "od_marshmallow",
+     "max": 6
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_mallow_stick",
+   "name": "Marshmallow on a stick",
+   "set": "outdoors",
+   "size": [
+    152,
+    58
+   ],
+   "tags": [
+    "outdoor",
+    "food",
+    "sweet"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_marshmallow",
+   "name": "Marshmallow",
+   "set": "outdoors",
+   "size": [
+    48,
+    40
+   ],
+   "tags": [
+    "outdoor",
+    "food",
+    "sweet",
+    "soft"
+   ],
+   "parts": {
+    "food": {
+     "bites": 1
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_melon",
+   "name": "Watermelon",
+   "set": "outdoors",
+   "size": [
+    124,
+    62
+   ],
+   "tags": [
+    "outdoor",
+    "food",
+    "fruit",
+    "sweet"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_net",
+   "name": "Pond net",
+   "set": "outdoors",
+   "size": [
+    96,
+    180
+   ],
+   "tags": [
+    "outdoor",
+    "toy",
+    "tool"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "whoosh"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_owl_tree",
+   "name": "Hollow tree",
+   "set": "outdoors",
+   "size": [
+    220,
+    268
+   ],
+   "tags": [
+    "outdoor",
+    "plant",
+    "decoration"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_owl_tree_owl",
+   "name": "Owl in the hollow tree",
+   "set": "outdoors",
+   "size": [
+    220,
+    268
+   ],
+   "tags": [
+    "outdoor",
+    "plant",
+    "animal"
+   ],
+   "parts": {
+    "fixed": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_park_lamp",
+   "name": "Park lamp",
+   "set": "outdoors",
+   "size": [
+    116,
+    478
+   ],
+   "tags": [
+    "outdoor",
+    "light",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -395,
+      330,
+      "#ffd27a"
+     ]
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "od_pear",
+   "name": "Pear",
+   "set": "outdoors",
+   "size": [
+    62,
+    92
+   ],
+   "tags": [
+    "outdoor",
+    "food",
+    "fruit",
+    "sweet"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_pear_tree",
+   "name": "Pear tree",
+   "set": "outdoors",
+   "size": [
+    480,
+    610
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "plant"
+   ],
+   "parts": {
+    "fixed": true,
+    "source": {
+     "gives": "od_pear",
+     "max": 5
+    },
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_picnic_basket",
+   "name": "Picnic basket",
+   "set": "outdoors",
+   "size": [
+    136,
+    118
+   ],
+   "tags": [
+    "outdoor",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -30,
+       -58
+      ],
+      [
+       4,
+       -64
+      ],
+      [
+       32,
+       -56
+      ]
+     ],
+     "accepts": [
+      "food",
+      "drink"
+     ],
+     "opens": true
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "od_picnic_blanket",
+   "name": "Picnic blanket",
+   "set": "outdoors",
+   "size": [
+    384,
+    56
+   ],
+   "tags": [
+    "outdoor",
+    "fabric",
+    "blanket",
+    "soft"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -150,
+      150,
+      -28
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_pie",
+   "name": "Cherry pie",
+   "set": "outdoors",
+   "size": [
+    138,
+    78
+   ],
+   "tags": [
+    "outdoor",
+    "food",
+    "sweet",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_pinwheel",
+   "name": "Pinwheel",
+   "set": "outdoors",
+   "size": [
+    128,
+    206
+   ],
+   "tags": [
+    "outdoor",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "whoosh",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_pond",
+   "name": "Duck pond",
+   "set": "outdoors",
+   "size": [
+    470,
+    144
+   ],
+   "tags": [
+    "outdoor",
+    "water",
+    "fishing",
+    "wash"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -150,
+      150,
+      -50
+     ]
+    ],
+    "tap": {
+     "sound": "splash",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_rain_barrel",
+   "name": "Rain barrel",
+   "set": "outdoors",
+   "size": [
+    146,
+    196
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "water",
+    "wash"
+   ],
+   "parts": {
+    "fixed": true,
+    "source": {
+     "gives": "wet"
+    },
+    "tap": {
+     "sound": "splash",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_rake",
+   "name": "Rake",
+   "set": "outdoors",
+   "size": [
+    96,
+    242
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "tool"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_sand_pail",
+   "name": "Sand pail",
+   "set": "outdoors",
+   "size": [
+    76,
+    92
+   ],
+   "tags": [
+    "outdoor",
+    "toy",
+    "sand",
+    "container"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_sand_spade",
+   "name": "Sand spade",
+   "set": "outdoors",
+   "size": [
+    132,
+    40
+   ],
+   "tags": [
+    "outdoor",
+    "toy",
+    "sand",
+    "tool"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_sandbox",
+   "name": "Sandbox",
+   "set": "outdoors",
+   "size": [
+    460,
+    80
+   ],
+   "tags": [
+    "outdoor",
+    "furniture",
+    "sand"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": -110,
+      "y": -38,
+      "pose": "sit"
+     },
+     {
+      "x": 110,
+      "y": -38,
+      "pose": "sit"
+     }
+    ],
+    "surface": [
+     [
+      -180,
+      180,
+      -36
+     ]
+    ],
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_sandcastle",
+   "name": "Sandcastle",
+   "set": "outdoors",
+   "size": [
+    180,
+    154
+   ],
+   "tags": [
+    "outdoor",
+    "toy",
+    "decoration"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "rustle",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_sandwich",
+   "name": "Sandwich",
+   "set": "outdoors",
+   "size": [
+    114,
+    70
+   ],
+   "tags": [
+    "outdoor",
+    "food"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_seesaw",
+   "name": "Seesaw",
+   "set": "outdoors",
+   "size": [
+    468,
+    156
+   ],
+   "tags": [
+    "outdoor",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": -195,
+      "y": -116,
+      "pose": "sit"
+     },
+     {
+      "x": 195,
+      "y": -116,
+      "pose": "sit"
+     }
+    ],
+    "tap": {
+     "sound": "boing"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_sleeping_bag",
+   "name": "Sleeping bag",
+   "set": "outdoors",
+   "size": [
+    346,
+    76
+   ],
+   "tags": [
+    "outdoor",
+    "furniture",
+    "soft",
+    "blanket"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": 0,
+      "y": -42,
+      "pose": "lie"
+     }
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_slide",
+   "name": "Slide",
+   "set": "outdoors",
+   "size": [
+    464,
+    362
+   ],
+   "tags": [
+    "outdoor",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": -130,
+      "y": -270,
+      "pose": "sit"
+     },
+     {
+      "x": 160,
+      "y": -56,
+      "pose": "sit"
+     }
+    ],
+    "tap": {
+     "sound": "whoosh"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_snail",
+   "name": "Snail",
+   "set": "outdoors",
+   "size": [
+    104,
+    76
+   ],
+   "tags": [
+    "outdoor",
+    "animal",
+    "critter",
+    "garden"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "squeak"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_stepping_stones",
+   "name": "Stepping stones",
+   "set": "outdoors",
+   "size": [
+    424,
+    58
+   ],
+   "tags": [
+    "outdoor",
+    "water",
+    "fishing"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -190,
+      -110,
+      -46
+     ],
+     [
+      -55,
+      40,
+      -42
+     ],
+     [
+      105,
+      180,
+      -50
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_stick",
+   "name": "Stick",
+   "set": "outdoors",
+   "size": [
+    146,
+    44
+   ],
+   "tags": [
+    "outdoor",
+    "stick",
+    "garden"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_string_lights",
+   "name": "Party lights",
+   "set": "outdoors",
+   "size": [
+    480,
+    130
+   ],
+   "tags": [
+    "outdoor",
+    "decoration",
+    "light",
+    "hanging"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -40,
+      260,
+      "#ffd27a"
+     ]
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "od_sun_hat",
+   "name": "Straw hat",
+   "set": "outdoors",
+   "size": [
+    146,
+    76
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "clothing",
+    "wearable"
+   ],
+   "parts": {
+    "wear": "hat",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_sun_seeds",
+   "name": "Sunflower seeds",
+   "set": "outdoors",
+   "size": [
+    62,
+    90
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "seed",
+    "paper"
+   ],
+   "parts": {
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_swing",
+   "name": "Swing",
+   "set": "outdoors",
+   "size": [
+    400,
+    496
+   ],
+   "tags": [
+    "outdoor",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": 0,
+      "y": -150,
+      "pose": "sit"
+     }
+    ],
+    "tap": {
+     "sound": "whoosh"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_tadpole_jar",
+   "name": "Tadpole jar",
+   "set": "outdoors",
+   "size": [
+    86,
+    106
+   ],
+   "tags": [
+    "outdoor",
+    "animal",
+    "container",
+    "water"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "bubble",
+     "effect": "bubbles"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_tent",
+   "name": "Tent",
+   "set": "outdoors",
+   "size": [
+    470,
+    326
+   ],
+   "tags": [
+    "outdoor",
+    "furniture",
+    "container"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -44,
+       -22
+      ],
+      [
+       10,
+       -16
+      ],
+      [
+       52,
+       -26
+      ]
+     ],
+     "accepts": [
+      "toy",
+      "soft",
+      "light",
+      "book",
+      "food"
+     ],
+     "opens": true
+    },
+    "tap": {
+     "sound": "zip"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "od_toadstools",
+   "name": "Toadstools",
+   "set": "outdoors",
+   "size": [
+    138,
+    100
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "plant"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "boing",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_toasty_stick",
+   "name": "Toasted marshmallow",
+   "set": "outdoors",
+   "size": [
+    152,
+    58
+   ],
+   "tags": [
+    "outdoor",
+    "food",
+    "sweet"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_toy_boat",
+   "name": "Toy sailboat",
+   "set": "outdoors",
+   "size": [
+    182,
+    158
+   ],
+   "tags": [
+    "outdoor",
+    "toy",
+    "vehicle"
+   ],
+   "parts": {
+    "bounce": true,
+    "weight": "light",
+    "tap": {
+     "sound": "splash",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_treehouse",
+   "name": "Treehouse",
+   "set": "outdoors",
+   "size": [
+    540,
+    712
+   ],
+   "tags": [
+    "outdoor",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": -175,
+      "y": -318,
+      "pose": "sit"
+     },
+     {
+      "x": 40,
+      "y": -318,
+      "pose": "sit"
+     }
+    ],
+    "surface": [
+     [
+      -200,
+      90,
+      -322
+     ]
+    ],
+    "toggle": {
+     "on": "on",
+     "light": [
+      30,
+      -450,
+      240,
+      "#ffd27a"
+     ]
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "od_trowel",
+   "name": "Trowel",
+   "set": "outdoors",
+   "size": [
+    132,
+    40
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "tool"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "metal"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_tulip_seeds",
+   "name": "Tulip seeds",
+   "set": "outdoors",
+   "size": [
+    62,
+    90
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "seed",
+    "paper"
+   ],
+   "parts": {
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_wagon",
+   "name": "Wagon",
+   "set": "outdoors",
+   "size": [
+    268,
+    126
+   ],
+   "tags": [
+    "outdoor",
+    "vehicle",
+    "toy",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -56,
+       -86
+      ],
+      [
+       0,
+       -90
+      ],
+      [
+       56,
+       -86
+      ]
+     ],
+     "accepts": null
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "od_wheelbarrow",
+   "name": "Wheelbarrow",
+   "set": "outdoors",
+   "size": [
+    264,
+    118
+   ],
+   "tags": [
+    "outdoor",
+    "garden",
+    "container",
+    "vehicle"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -52,
+       -92
+      ],
+      [
+       -4,
+       -96
+      ],
+      [
+       44,
+       -92
+      ]
+     ],
+     "accepts": null
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "priority": 0,
+   "id": "od_bread_to_mother",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "id": "od_duck"
+    }
+   },
+   "then": [
+    {
+     "make": "od_duck_family"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "quack"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_build_castle",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "od_sand_pail"
+    },
+    "on": {
+     "id": "od_sandbox"
+    }
+   },
+   "then": [
+    {
+     "make": "od_sandcastle"
+    },
+    {
+     "sound": "rustle"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_catch_critter",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "od_net"
+    },
+    "on": {
+     "tag": "critter"
+    }
+   },
+   "then": [
+    {
+     "sound": "giggle"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_chick_in",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "od_birdhouse_bird"
+    }
+   },
+   "then": [
+    {
+     "make": "od_birdhouse"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "tweet"
+    },
+    {
+     "effect": "notes"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_chick_out",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "od_birdhouse"
+    }
+   },
+   "then": [
+    {
+     "make": "od_birdhouse_bird"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "tweet"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_dig",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "sand"
+    },
+    "on": {
+     "tag": "sand"
+    }
+   },
+   "then": [
+    {
+     "sound": "rustle"
+    },
+    {
+     "effect": "crumbs"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_douse_fire",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "water"
+    },
+    "on": {
+     "tag": "fire"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "off"
+    },
+    {
+     "sound": "sizzle"
+    },
+    {
+     "effect": "steam"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_feed_critter",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "tag": "critter"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "munch"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_feed_duck",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "tag": "duck"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "quack"
+    },
+    {
+     "effect": "crumbs"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_fish_back",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "fish"
+    },
+    "on": {
+     "tag": "fishing"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "bubbles"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_fish_lily",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "od_fishing_rod"
+    },
+    "on": {
+     "id": "od_lily_pad"
+    }
+   },
+   "then": [
+    {
+     "make": "od_boot"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_fish_pond",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "od_fishing_rod"
+    },
+    "on": {
+     "id": "od_pond"
+    }
+   },
+   "then": [
+    {
+     "make": "od_fish_orange"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_fish_stones",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "od_fishing_rod"
+    },
+    "on": {
+     "id": "od_stepping_stones"
+    }
+   },
+   "then": [
+    {
+     "make": "od_fish_spotty"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_grow_suns",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "water"
+    },
+    "on": {
+     "id": "od_bed_buds"
+    }
+   },
+   "then": [
+    {
+     "make": "od_bed_sunflowers"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_grow_suns_wet",
+   "when": {
+    "do": "drop",
+    "item": {
+     "quality": "wet"
+    },
+    "on": {
+     "id": "od_bed_buds"
+    }
+   },
+   "then": [
+    {
+     "make": "od_bed_sunflowers"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_grow_tulips",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "water"
+    },
+    "on": {
+     "id": "od_bed_sprouts"
+    }
+   },
+   "then": [
+    {
+     "make": "od_bed_tulips"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_grow_tulips_wet",
+   "when": {
+    "do": "drop",
+    "item": {
+     "quality": "wet"
+    },
+    "on": {
+     "id": "od_bed_sprouts"
+    }
+   },
+   "then": [
+    {
+     "make": "od_bed_tulips"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_hog_in",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "od_leaf_pile_hog"
+    }
+   },
+   "then": [
+    {
+     "make": "od_leaf_pile"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "rustle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_hog_out",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "od_leaf_pile"
+    }
+   },
+   "then": [
+    {
+     "make": "od_leaf_pile_hog"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "squeak"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_owl_naps",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "od_owl_tree_owl"
+    }
+   },
+   "then": [
+    {
+     "make": "od_owl_tree"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "yawn"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_owl_wakes",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "od_owl_tree"
+    }
+   },
+   "then": [
+    {
+     "make": "od_owl_tree_owl"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_plant_suns",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "od_sun_seeds"
+    },
+    "on": {
+     "id": "od_bed_soil"
+    }
+   },
+   "then": [
+    {
+     "make": "od_bed_buds"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "rustle"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_plant_tulips",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "od_tulip_seeds"
+    },
+    "on": {
+     "id": "od_bed_soil"
+    }
+   },
+   "then": [
+    {
+     "make": "od_bed_sprouts"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "rustle"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_splash_sand",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "water"
+    },
+    "on": {
+     "tag": "sand"
+    }
+   },
+   "then": [
+    {
+     "set": "on",
+     "quality": "wet"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_stick_fire",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "stick"
+    },
+    "on": {
+     "tag": "fire"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "crackle"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_sunflower_visitor",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "od_bed_sunflowers"
+    }
+   },
+   "then": [
+    {
+     "make": "od_butterfly"
+    },
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_thread_mallow",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "od_marshmallow"
+    },
+    "on": {
+     "tag": "stick"
+    }
+   },
+   "then": [
+    {
+     "make": "od_mallow_stick"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_toast_mallow",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "od_mallow_stick"
+    },
+    "on": {
+     "tag": "fire"
+    }
+   },
+   "then": [
+    {
+     "make": "od_toasty_stick"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "sizzle"
+    },
+    {
+     "effect": "steam"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "od_water_plant",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "water"
+    },
+    "on": {
+     "tag": "plant"
+    }
+   },
+   "then": [
+    {
+     "sound": "drip"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  }
+ ],
+ "pieces": [],
+ "cast": [],
+ "ui": [],
+ "frames": {
+  "item/od_bed_buds/base": {
+   "x": -137.667,
+   "y": -157.667,
+   "w": 275.333,
+   "h": 166.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_bed_soil/base": {
+   "x": -137.667,
+   "y": -57.667,
+   "w": 275.333,
+   "h": 66.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_bed_sprouts/base": {
+   "x": -137.667,
+   "y": -87.667,
+   "w": 275.333,
+   "h": 96.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_bed_sunflowers/base": {
+   "x": -137.667,
+   "y": -206.333,
+   "w": 275.333,
+   "h": 215.333,
+   "sheet": "outdoors-1"
+  },
+  "item/od_bed_tulips/base": {
+   "x": -137.667,
+   "y": -141.667,
+   "w": 275.333,
+   "h": 150.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_bench/base": {
+   "x": -176,
+   "y": -213,
+   "w": 352,
+   "h": 222,
+   "sheet": "outdoors-1"
+  },
+  "item/od_bicycle/base": {
+   "x": -137.333,
+   "y": -177.333,
+   "w": 274.667,
+   "h": 184.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_bird_bath/base": {
+   "x": -93.667,
+   "y": -156.667,
+   "w": 187.333,
+   "h": 165.333,
+   "sheet": "outdoors-2"
+  },
+  "item/od_birdhouse/base": {
+   "x": -83.667,
+   "y": -319.333,
+   "w": 167.333,
+   "h": 326,
+   "sheet": "outdoors-1"
+  },
+  "item/od_birdhouse_bird/base": {
+   "x": -83.667,
+   "y": -319.333,
+   "w": 167.333,
+   "h": 326,
+   "sheet": "outdoors-1"
+  },
+  "item/od_bluebird/base": {
+   "x": -37.333,
+   "y": -94.667,
+   "w": 96.667,
+   "h": 97.333,
+   "sheet": "outdoors-2"
+  },
+  "item/od_boot/base": {
+   "x": -66,
+   "y": -146,
+   "w": 125.333,
+   "h": 150.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_bridge/base": {
+   "x": -251.333,
+   "y": -178,
+   "w": 502.667,
+   "h": 189.333,
+   "sheet": "outdoors-0"
+  },
+  "item/od_bucket/base": {
+   "x": -45.667,
+   "y": -108,
+   "w": 91.333,
+   "h": 112.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_butterfly/base": {
+   "x": -60,
+   "y": -86,
+   "w": 120,
+   "h": 92,
+   "sheet": "outdoors-2"
+  },
+  "item/od_campfire/base": {
+   "x": -102.667,
+   "y": -47.333,
+   "w": 205.333,
+   "h": 56.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_campfire/on": {
+   "x": -115.333,
+   "y": -185.333,
+   "w": 230.667,
+   "h": 230.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_duck/base": {
+   "x": -77.333,
+   "y": -125,
+   "w": 144.667,
+   "h": 129.333,
+   "sheet": "outdoors-2"
+  },
+  "item/od_duck_family/base": {
+   "x": -145.333,
+   "y": -124.667,
+   "w": 288,
+   "h": 131.333,
+   "sheet": "outdoors-1"
+  },
+  "item/od_duck_sign/base": {
+   "x": -75.333,
+   "y": -197.667,
+   "w": 150.667,
+   "h": 202.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_duckling/base": {
+   "x": -44,
+   "y": -70.667,
+   "w": 81.333,
+   "h": 74.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_fish_kite/base": {
+   "x": -111.667,
+   "y": -183,
+   "w": 245.333,
+   "h": 190,
+   "sheet": "outdoors-2"
+  },
+  "item/od_fish_orange/base": {
+   "x": -65.667,
+   "y": -83.333,
+   "w": 135.333,
+   "h": 87.333,
+   "sheet": "outdoors-2"
+  },
+  "item/od_fish_spotty/base": {
+   "x": -65.667,
+   "y": -83.333,
+   "w": 135.333,
+   "h": 87.333,
+   "sheet": "outdoors-2"
+  },
+  "item/od_fishing_rod/base": {
+   "x": -47.333,
+   "y": -203,
+   "w": 122.667,
+   "h": 207.333,
+   "sheet": "outdoors-1"
+  },
+  "item/od_flashlight/base": {
+   "x": -61.333,
+   "y": -49.333,
+   "w": 118.667,
+   "h": 52.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_flashlight/on": {
+   "x": -61.333,
+   "y": -78.667,
+   "w": 208,
+   "h": 90,
+   "sheet": "outdoors-2"
+  },
+  "item/od_flower_crown/base": {
+   "x": -63.333,
+   "y": -46,
+   "w": 128.667,
+   "h": 50,
+   "sheet": "outdoors-1"
+  },
+  "item/od_frog/base": {
+   "x": -60.333,
+   "y": -87.333,
+   "w": 120.667,
+   "h": 92,
+   "sheet": "outdoors-2"
+  },
+  "item/od_gloves/base": {
+   "x": -55.333,
+   "y": -68.667,
+   "w": 124.667,
+   "h": 78.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_gnome/base": {
+   "x": -43.667,
+   "y": -162.333,
+   "w": 87.333,
+   "h": 166.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_hedgehog/base": {
+   "x": -55,
+   "y": -66,
+   "w": 110,
+   "h": 70.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_jump_rope/base": {
+   "x": -66.667,
+   "y": -51,
+   "w": 151.333,
+   "h": 55.333,
+   "sheet": "outdoors-2"
+  },
+  "item/od_kite/base": {
+   "x": -89.667,
+   "y": -331.333,
+   "w": 179.333,
+   "h": 331.333,
+   "sheet": "outdoors-0"
+  },
+  "item/od_ladybug/base": {
+   "x": -51.667,
+   "y": -50.667,
+   "w": 89.333,
+   "h": 53.333,
+   "sheet": "outdoors-2"
+  },
+  "item/od_lantern/base": {
+   "x": -41.667,
+   "y": -143.667,
+   "w": 83.333,
+   "h": 148,
+   "sheet": "outdoors-2"
+  },
+  "item/od_lantern/on": {
+   "x": -86.333,
+   "y": -146.333,
+   "w": 172.667,
+   "h": 172.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_leaf_pile/base": {
+   "x": -130.333,
+   "y": -104,
+   "w": 261.333,
+   "h": 112.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_leaf_pile_hog/base": {
+   "x": -130.333,
+   "y": -99.333,
+   "w": 261.333,
+   "h": 108,
+   "sheet": "outdoors-1"
+  },
+  "item/od_lemon_glass/base": {
+   "x": -34.333,
+   "y": -98,
+   "w": 62,
+   "h": 100.667,
+   "sheet": "outdoors-0"
+  },
+  "item/od_lemonade/base": {
+   "x": -44.333,
+   "y": -139.667,
+   "w": 113.333,
+   "h": 144,
+   "sheet": "outdoors-2"
+  },
+  "item/od_lily_pad/base": {
+   "x": -80,
+   "y": -67,
+   "w": 160,
+   "h": 73.333,
+   "sheet": "outdoors-2"
+  },
+  "item/od_log_seat/base": {
+   "x": -124,
+   "y": -99,
+   "w": 255.333,
+   "h": 107.333,
+   "sheet": "outdoors-1"
+  },
+  "item/od_mallow_bag/base": {
+   "x": -44.333,
+   "y": -97.333,
+   "w": 92,
+   "h": 100.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_mallow_stick/base": {
+   "x": -80,
+   "y": -56.667,
+   "w": 156.667,
+   "h": 58.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_marshmallow/base": {
+   "x": -24,
+   "y": -41.333,
+   "w": 48,
+   "h": 44,
+   "sheet": "outdoors-0"
+  },
+  "item/od_melon/base": {
+   "x": -63.333,
+   "y": -61.333,
+   "w": 126.667,
+   "h": 64.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_net/base": {
+   "x": -37.333,
+   "y": -182.667,
+   "w": 99.333,
+   "h": 185.333,
+   "sheet": "outdoors-2"
+  },
+  "item/od_owl_tree/base": {
+   "x": -106.667,
+   "y": -301.333,
+   "w": 213.333,
+   "h": 310.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_owl_tree_owl/base": {
+   "x": -106.667,
+   "y": -301.333,
+   "w": 213.333,
+   "h": 310.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_park_lamp/base": {
+   "x": -53,
+   "y": -478.333,
+   "w": 106,
+   "h": 484.667,
+   "sheet": "outdoors-0"
+  },
+  "item/od_park_lamp/on": {
+   "x": -106.333,
+   "y": -506.333,
+   "w": 212.667,
+   "h": 512.667,
+   "sheet": "outdoors-0"
+  },
+  "item/od_pear/base": {
+   "x": -31.667,
+   "y": -95.333,
+   "w": 64.667,
+   "h": 98,
+   "sheet": "outdoors-0"
+  },
+  "item/od_pear_tree/base": {
+   "x": -233.667,
+   "y": -604.333,
+   "w": 471.333,
+   "h": 619.333,
+   "sheet": "outdoors-1"
+  },
+  "item/od_picnic_basket/base": {
+   "x": -72.333,
+   "y": -123,
+   "w": 144.667,
+   "h": 129.333,
+   "sheet": "outdoors-2"
+  },
+  "item/od_picnic_basket/open": {
+   "x": -87.667,
+   "y": -141.667,
+   "w": 175.333,
+   "h": 148,
+   "sheet": "outdoors-0"
+  },
+  "item/od_picnic_basket/open/front": {
+   "x": -67,
+   "y": -73.667,
+   "w": 134,
+   "h": 75.333,
+   "sheet": "outdoors-2"
+  },
+  "item/od_picnic_blanket/base": {
+   "x": -191.667,
+   "y": -55.667,
+   "w": 383.333,
+   "h": 55.333,
+   "sheet": "outdoors-0"
+  },
+  "item/od_pie/base": {
+   "x": -87.333,
+   "y": -78.333,
+   "w": 152.667,
+   "h": 82.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_pinwheel/base": {
+   "x": -51.333,
+   "y": -201.333,
+   "w": 102.667,
+   "h": 204,
+   "sheet": "outdoors-2"
+  },
+  "item/od_pond/base": {
+   "x": -241.333,
+   "y": -141.667,
+   "w": 486.667,
+   "h": 148,
+   "sheet": "outdoors-0"
+  },
+  "item/od_rain_barrel/base": {
+   "x": -80,
+   "y": -196.333,
+   "w": 160,
+   "h": 205.333,
+   "sheet": "outdoors-1"
+  },
+  "item/od_rake/base": {
+   "x": -47.667,
+   "y": -241.667,
+   "w": 95.333,
+   "h": 245.333,
+   "sheet": "outdoors-0"
+  },
+  "item/od_sand_pail/base": {
+   "x": -37.333,
+   "y": -86.667,
+   "w": 74.667,
+   "h": 89.333,
+   "sheet": "outdoors-0"
+  },
+  "item/od_sand_spade/base": {
+   "x": -66.667,
+   "y": -34,
+   "w": 137.333,
+   "h": 38.667,
+   "sheet": "outdoors-0"
+  },
+  "item/od_sandbox/base": {
+   "x": -229.333,
+   "y": -76.667,
+   "w": 458.667,
+   "h": 88.667,
+   "sheet": "outdoors-0"
+  },
+  "item/od_sandbox/base/front": {
+   "x": -229.333,
+   "y": -54.667,
+   "w": 458.667,
+   "h": 56,
+   "sheet": "outdoors-0"
+  },
+  "item/od_sandcastle/base": {
+   "x": -91.333,
+   "y": -154,
+   "w": 182.667,
+   "h": 161.333,
+   "sheet": "outdoors-2"
+  },
+  "item/od_sandwich/base": {
+   "x": -58.333,
+   "y": -71.333,
+   "w": 116.667,
+   "h": 74.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_seesaw/base": {
+   "x": -235.333,
+   "y": -154.667,
+   "w": 470.667,
+   "h": 163.333,
+   "sheet": "outdoors-0"
+  },
+  "item/od_sleeping_bag/base": {
+   "x": -173.667,
+   "y": -75.333,
+   "w": 347.333,
+   "h": 84,
+   "sheet": "outdoors-1"
+  },
+  "item/od_slide/base": {
+   "x": -215.667,
+   "y": -363,
+   "w": 461.333,
+   "h": 370.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_snail/base": {
+   "x": -55.333,
+   "y": -77.333,
+   "w": 108.667,
+   "h": 80,
+   "sheet": "outdoors-2"
+  },
+  "item/od_stepping_stones/base": {
+   "x": -224.333,
+   "y": -53.667,
+   "w": 438.667,
+   "h": 69.333,
+   "sheet": "outdoors-1"
+  },
+  "item/od_stick/base": {
+   "x": -79,
+   "y": -49.333,
+   "w": 154,
+   "h": 51.333,
+   "sheet": "outdoors-0"
+  },
+  "item/od_string_lights/base": {
+   "x": -238.667,
+   "y": -120.667,
+   "w": 477.333,
+   "h": 108,
+   "sheet": "outdoors-0"
+  },
+  "item/od_string_lights/on": {
+   "x": -238.667,
+   "y": -120.667,
+   "w": 477.333,
+   "h": 118,
+   "sheet": "outdoors-0"
+  },
+  "item/od_sun_hat/base": {
+   "x": -73.667,
+   "y": -75.333,
+   "w": 147.333,
+   "h": 78.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_sun_seeds/base": {
+   "x": -32.333,
+   "y": -85.333,
+   "w": 64.667,
+   "h": 88,
+   "sheet": "outdoors-0"
+  },
+  "item/od_swing/base": {
+   "x": -203,
+   "y": -496.333,
+   "w": 406,
+   "h": 503.333,
+   "sheet": "outdoors-0"
+  },
+  "item/od_tadpole_jar/base": {
+   "x": -45.667,
+   "y": -105.333,
+   "w": 91.333,
+   "h": 108.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_tent/base": {
+   "x": -240,
+   "y": -325.667,
+   "w": 480,
+   "h": 338.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_tent/open": {
+   "x": -240,
+   "y": -325.667,
+   "w": 480,
+   "h": 338.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_toadstools/base": {
+   "x": -67.333,
+   "y": -99.667,
+   "w": 138.667,
+   "h": 105.333,
+   "sheet": "outdoors-2"
+  },
+  "item/od_toasty_stick/base": {
+   "x": -80,
+   "y": -56.667,
+   "w": 156.667,
+   "h": 58.667,
+   "sheet": "outdoors-2"
+  },
+  "item/od_toy_boat/base": {
+   "x": -91.333,
+   "y": -159.667,
+   "w": 182.667,
+   "h": 164,
+   "sheet": "outdoors-2"
+  },
+  "item/od_treehouse/base": {
+   "x": -267.333,
+   "y": -731.333,
+   "w": 532.667,
+   "h": 746,
+   "sheet": "outdoors-0"
+  },
+  "item/od_treehouse/base/front": {
+   "x": -227.333,
+   "y": -373.333,
+   "w": 406.667,
+   "h": 116.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_treehouse/on": {
+   "x": -267.333,
+   "y": -731.333,
+   "w": 532.667,
+   "h": 746,
+   "sheet": "outdoors-0"
+  },
+  "item/od_treehouse/on/front": {
+   "x": -227.333,
+   "y": -373.333,
+   "w": 406.667,
+   "h": 116.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_trowel/base": {
+   "x": -65.333,
+   "y": -37.333,
+   "w": 132.667,
+   "h": 40,
+   "sheet": "outdoors-0"
+  },
+  "item/od_tulip_seeds/base": {
+   "x": -32.333,
+   "y": -85.333,
+   "w": 64.667,
+   "h": 88,
+   "sheet": "outdoors-0"
+  },
+  "item/od_wagon/base": {
+   "x": -166.667,
+   "y": -130.667,
+   "w": 280.667,
+   "h": 138,
+   "sheet": "outdoors-1"
+  },
+  "item/od_wagon/base/front": {
+   "x": -113.333,
+   "y": -113.333,
+   "w": 226.667,
+   "h": 114.667,
+   "sheet": "outdoors-1"
+  },
+  "item/od_wheelbarrow/base": {
+   "x": -109.667,
+   "y": -119.667,
+   "w": 264,
+   "h": 128,
+   "sheet": "outdoors-1"
+  },
+  "item/od_wheelbarrow/base/front": {
+   "x": -109.667,
+   "y": -119.667,
+   "w": 211.333,
+   "h": 121.333,
+   "sheet": "outdoors-2"
+  }
+ },
+ "sheets": {
+  "outdoors": [
+   {
+    "name": "outdoors-0",
+    "image": "outdoors-0.webp",
+    "data": "outdoors-0.json",
+    "w": 2039,
+    "h": 2044
+   },
+   {
+    "name": "outdoors-1",
+    "image": "outdoors-1.webp",
+    "data": "outdoors-1.json",
+    "w": 2045,
+    "h": 2045
+   },
+   {
+    "name": "outdoors-2",
+    "image": "outdoors-2.webp",
+    "data": "outdoors-2.json",
+    "w": 2039,
+    "h": 937
+   }
+  ]
+ }
+}

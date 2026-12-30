@@ -1,0 +1,3403 @@
+{
+ "format": 1,
+ "set": "new_year_sky",
+ "items": [
+  {
+   "id": "sky_astronaut",
+   "name": "Little astronaut",
+   "set": "new_year_sky",
+   "size": [
+    96,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "toy",
+    "soft"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "giggle",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_beanbag",
+   "name": "Beanbag",
+   "set": "new_year_sky",
+   "size": [
+    210,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "cushion",
+    "soft"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": 0,
+      "y": -48,
+      "pose": "sit"
+     }
+    ],
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_binoculars",
+   "name": "Binoculars",
+   "set": "new_year_sky",
+   "size": [
+    110,
+    80
+   ],
+   "tags": [
+    "new_year",
+    "tool",
+    "toy"
+   ],
+   "parts": {
+    "wear": "face",
+    "tap": {
+     "sound": "camera",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_breakfast_table",
+   "name": "Breakfast table",
+   "set": "new_year_sky",
+   "size": [
+    420,
+    190
+   ],
+   "tags": [
+    "new_year",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -190,
+      190,
+      -184
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_breakfast_tray",
+   "name": "Breakfast tray",
+   "set": "new_year_sky",
+   "size": [
+    220,
+    70
+   ],
+   "tags": [
+    "new_year",
+    "container",
+    "dish"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -58,
+       -42
+      ],
+      [
+       2,
+       -42
+      ],
+      [
+       62,
+       -42
+      ]
+     ],
+     "accepts": [
+      "food",
+      "drink",
+      "flower",
+      "dish"
+     ]
+    },
+    "surface": [
+     [
+      -90,
+      90,
+      -42
+     ]
+    ],
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_calendar",
+   "name": "New Year calendar",
+   "set": "new_year_sky",
+   "size": [
+    180,
+    230
+   ],
+   "tags": [
+    "new_year",
+    "paper",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "new"
+    },
+    "tap": {
+     "sound": "paper",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "new"
+   ]
+  },
+  {
+   "id": "sky_cat",
+   "name": "Sleepy roof cat",
+   "set": "new_year_sky",
+   "size": [
+    180,
+    110
+   ],
+   "tags": [
+    "new_year",
+    "animal",
+    "soft"
+   ],
+   "parts": {
+    "emits": "sleepy",
+    "tap": {
+     "sound": "meow",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_cat_awake",
+   "name": "Roof cat",
+   "set": "new_year_sky",
+   "size": [
+    180,
+    150
+   ],
+   "tags": [
+    "new_year",
+    "animal",
+    "soft"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "meow",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_churros",
+   "name": "Churro cone",
+   "set": "new_year_sky",
+   "size": [
+    96,
+    130
+   ],
+   "tags": [
+    "new_year",
+    "food",
+    "sweet",
+    "snack"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_clementine",
+   "name": "Clementine",
+   "set": "new_year_sky",
+   "size": [
+    80,
+    76
+   ],
+   "tags": [
+    "new_year",
+    "food",
+    "fruit",
+    "snack",
+    "round"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_cocoa_cart",
+   "name": "Cocoa cart",
+   "set": "new_year_sky",
+   "size": [
+    300,
+    340
+   ],
+   "tags": [
+    "new_year",
+    "furniture",
+    "cocoa"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -40,
+      122,
+      -158
+     ]
+    ],
+    "source": {
+     "gives": "sky_moon_mug",
+     "max": 6
+    },
+    "tap": {
+     "sound": "pour",
+     "effect": "steam"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_cocoa_flask",
+   "name": "Cocoa flask",
+   "set": "new_year_sky",
+   "size": [
+    80,
+    170
+   ],
+   "tags": [
+    "new_year",
+    "drink",
+    "pourable",
+    "cocoa"
+   ],
+   "parts": {
+    "drink": true,
+    "tap": {
+     "sound": "pour",
+     "effect": "steam"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_crate_table",
+   "name": "Crate table",
+   "set": "new_year_sky",
+   "size": [
+    200,
+    130
+   ],
+   "tags": [
+    "new_year",
+    "furniture",
+    "container"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -86,
+      86,
+      -126
+     ]
+    ],
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_dumpling",
+   "name": "Lucky dumpling",
+   "set": "new_year_sky",
+   "size": [
+    90,
+    70
+   ],
+   "tags": [
+    "new_year",
+    "food",
+    "snack"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_dumpling_steamer",
+   "name": "Dumpling basket",
+   "set": "new_year_sky",
+   "size": [
+    170,
+    100
+   ],
+   "tags": [
+    "new_year",
+    "dish",
+    "container",
+    "cooking"
+   ],
+   "parts": {
+    "source": {
+     "gives": "sky_dumpling",
+     "max": 6
+    },
+    "tap": {
+     "sound": "wood",
+     "effect": "steam"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_egg_cup",
+   "name": "Egg in a cup",
+   "set": "new_year_sky",
+   "size": [
+    70,
+    110
+   ],
+   "tags": [
+    "new_year",
+    "food"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_fairy_arch",
+   "name": "Fairy light arch",
+   "set": "new_year_sky",
+   "size": [
+    410,
+    500
+   ],
+   "tags": [
+    "new_year",
+    "light",
+    "decoration",
+    "furniture",
+    "plant"
+   ],
+   "parts": {
+    "fixed": true,
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -380,
+      320,
+      "#ffd27a"
+     ]
+    },
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sky_flower_launcher",
+   "name": "Flower firework",
+   "set": "new_year_sky",
+   "size": [
+    120,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "firework",
+    "toy",
+    "machine",
+    "sparkly"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -540,
+      330,
+      "#b96bff"
+     ]
+    },
+    "tap": {
+     "sound": "whoosh",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sky_glow_jar",
+   "name": "Glow stick pot",
+   "set": "new_year_sky",
+   "size": [
+    110,
+    160
+   ],
+   "tags": [
+    "new_year",
+    "container",
+    "glow"
+   ],
+   "parts": {
+    "source": {
+     "gives": "sky_glow_stick",
+     "max": 6
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_glow_ring",
+   "name": "Glow ring",
+   "set": "new_year_sky",
+   "size": [
+    130,
+    130
+   ],
+   "tags": [
+    "new_year",
+    "glow",
+    "toy",
+    "light"
+   ],
+   "parts": {
+    "wear": "hand",
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -66,
+      120,
+      "#ff9ad0"
+     ]
+    },
+    "tap": {
+     "sound": "sparkle",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sky_glow_stick",
+   "name": "Glow stick",
+   "set": "new_year_sky",
+   "size": [
+    120,
+    56
+   ],
+   "tags": [
+    "new_year",
+    "glow",
+    "toy",
+    "light"
+   ],
+   "parts": {
+    "wear": "hand",
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -26,
+      90,
+      "#8ff0a0"
+     ]
+    },
+    "tap": {
+     "sound": "click",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sky_heart_lantern",
+   "name": "Heart sky lantern",
+   "set": "new_year_sky",
+   "size": [
+    130,
+    160
+   ],
+   "tags": [
+    "new_year",
+    "skylantern",
+    "light",
+    "paper",
+    "decoration",
+    "hanging"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "fly",
+     "light": [
+      0,
+      -246,
+      220,
+      "#ffcf7a"
+     ]
+    },
+    "tap": {
+     "sound": "whoosh",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "fly"
+   ]
+  },
+  {
+   "id": "sky_heart_launcher",
+   "name": "Heart firework",
+   "set": "new_year_sky",
+   "size": [
+    120,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "firework",
+    "toy",
+    "machine",
+    "sparkly"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -540,
+      330,
+      "#ff6fae"
+     ]
+    },
+    "tap": {
+     "sound": "whoosh",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sky_herb_planter",
+   "name": "Roof garden box",
+   "set": "new_year_sky",
+   "size": [
+    220,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "plant",
+    "garden",
+    "decoration"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "rustle",
+     "effect": "sparkle"
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_hot_bottle",
+   "name": "Snuggly warm bottle",
+   "set": "new_year_sky",
+   "size": [
+    90,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "soft"
+   ],
+   "parts": {
+    "wear": "hand",
+    "emits": "warm",
+    "tap": {
+     "sound": "squeak",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_moon_cushion",
+   "name": "Moon cushion",
+   "set": "new_year_sky",
+   "size": [
+    160,
+    120
+   ],
+   "tags": [
+    "new_year",
+    "cushion",
+    "soft"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": 0,
+      "y": -36,
+      "pose": "sit"
+     }
+    ],
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_moon_gong",
+   "name": "Little gong",
+   "set": "new_year_sky",
+   "size": [
+    150,
+    160
+   ],
+   "tags": [
+    "new_year",
+    "music",
+    "noisy",
+    "toy"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "metal",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_moon_hammock",
+   "name": "Moon hammock",
+   "set": "new_year_sky",
+   "size": [
+    380,
+    250
+   ],
+   "tags": [
+    "new_year",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": 130,
+      "y": -90,
+      "pose": "lie"
+     }
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_moon_lamp",
+   "name": "Moon lamp",
+   "set": "new_year_sky",
+   "size": [
+    130,
+    150
+   ],
+   "tags": [
+    "new_year",
+    "light",
+    "decoration"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -82,
+      240,
+      "#ffe9a8"
+     ]
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sky_moon_launcher",
+   "name": "Moon firework",
+   "set": "new_year_sky",
+   "size": [
+    120,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "firework",
+    "toy",
+    "machine",
+    "sparkly"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -540,
+      330,
+      "#4fc3ff"
+     ]
+    },
+    "tap": {
+     "sound": "whoosh",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sky_moon_mug",
+   "name": "Moon cocoa mug",
+   "set": "new_year_sky",
+   "size": [
+    90,
+    100
+   ],
+   "tags": [
+    "new_year",
+    "cup",
+    "drink",
+    "cocoa",
+    "hot"
+   ],
+   "parts": {
+    "drink": true,
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_moonflower",
+   "name": "Moonflower pot",
+   "set": "new_year_sky",
+   "size": [
+    120,
+    190
+   ],
+   "tags": [
+    "new_year",
+    "plant",
+    "flower"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "rustle",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "bloom"
+   ]
+  },
+  {
+   "id": "sky_noodle_bowl",
+   "name": "Long noodle soup",
+   "set": "new_year_sky",
+   "size": [
+    150,
+    120
+   ],
+   "tags": [
+    "new_year",
+    "food",
+    "dish",
+    "hot"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_owl",
+   "name": "Little felt owl",
+   "set": "new_year_sky",
+   "size": [
+    90,
+    120
+   ],
+   "tags": [
+    "new_year",
+    "animal",
+    "toy",
+    "soft"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "tweet",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_owl_house",
+   "name": "Owl house",
+   "set": "new_year_sky",
+   "size": [
+    150,
+    184
+   ],
+   "tags": [
+    "new_year",
+    "container",
+    "toy"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -2,
+       -13
+      ]
+     ],
+     "accepts": [
+      "animal"
+     ],
+     "opens": true
+    },
+    "tap": {
+     "sound": "door",
+     "effect": "sparkle"
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "sky_parfait",
+   "name": "Berry yogurt",
+   "set": "new_year_sky",
+   "size": [
+    80,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "food",
+    "sweet",
+    "frozen"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_planet_ball",
+   "name": "Planet ball",
+   "set": "new_year_sky",
+   "size": [
+    140,
+    100
+   ],
+   "tags": [
+    "new_year",
+    "toy",
+    "round",
+    "bouncy"
+   ],
+   "parts": {
+    "bounce": true,
+    "tap": {
+     "sound": "boing"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_porridge",
+   "name": "Sunny porridge",
+   "set": "new_year_sky",
+   "size": [
+    130,
+    90
+   ],
+   "tags": [
+    "new_year",
+    "food",
+    "dish",
+    "hot"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_radio",
+   "name": "Rooftop radio",
+   "set": "new_year_sky",
+   "size": [
+    160,
+    130
+   ],
+   "tags": [
+    "new_year",
+    "machine",
+    "music"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "carol",
+     "effect": "notes"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sky_rainbow_launcher",
+   "name": "Rainbow firework",
+   "set": "new_year_sky",
+   "size": [
+    120,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "firework",
+    "toy",
+    "machine",
+    "sparkly"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -540,
+      330,
+      "#ffb86a"
+     ]
+    },
+    "tap": {
+     "sound": "whoosh",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sky_roof_bell",
+   "name": "Rooftop bell",
+   "set": "new_year_sky",
+   "size": [
+    200,
+    250
+   ],
+   "tags": [
+    "new_year",
+    "music",
+    "noisy",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "bell",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_smoothie",
+   "name": "Sunrise smoothie",
+   "set": "new_year_sky",
+   "size": [
+    86,
+    150
+   ],
+   "tags": [
+    "new_year",
+    "drink",
+    "cup",
+    "fruit"
+   ],
+   "parts": {
+    "drink": true,
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_star_cushion",
+   "name": "Star cushion",
+   "set": "new_year_sky",
+   "size": [
+    160,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "cushion",
+    "soft"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": 0,
+      "y": -36,
+      "pose": "sit"
+     }
+    ],
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_star_launcher",
+   "name": "Star firework",
+   "set": "new_year_sky",
+   "size": [
+    120,
+    140
+   ],
+   "tags": [
+    "new_year",
+    "firework",
+    "toy",
+    "machine",
+    "sparkly"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -540,
+      330,
+      "#ffb52e"
+     ]
+    },
+    "tap": {
+     "sound": "whoosh",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sky_star_map",
+   "name": "Star map",
+   "set": "new_year_sky",
+   "size": [
+    150,
+    110
+   ],
+   "tags": [
+    "new_year",
+    "paper",
+    "book"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "open"
+    },
+    "tap": {
+     "sound": "paper",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "sky_star_projector",
+   "name": "Star projector",
+   "set": "new_year_sky",
+   "size": [
+    110,
+    90
+   ],
+   "tags": [
+    "new_year",
+    "light",
+    "machine",
+    "toy",
+    "sparkly"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -200,
+      260,
+      "#b9a8ff"
+     ]
+    },
+    "weight": "light",
+    "tap": {
+     "sound": "lullaby",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sky_star_quilt",
+   "name": "Rolled star blanket",
+   "set": "new_year_sky",
+   "size": [
+    170,
+    90
+   ],
+   "tags": [
+    "new_year",
+    "blanket",
+    "soft",
+    "fabric"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "cloth",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_star_wand",
+   "name": "Wishing wand",
+   "set": "new_year_sky",
+   "size": [
+    90,
+    150
+   ],
+   "tags": [
+    "new_year",
+    "glow",
+    "toy",
+    "sparkly"
+   ],
+   "parts": {
+    "wear": "hand",
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -112,
+      120,
+      "#ffe08a"
+     ]
+    },
+    "tap": {
+     "sound": "magic",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sky_swing_bench",
+   "name": "Swing bench",
+   "set": "new_year_sky",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "new_year",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": -58,
+      "y": -98,
+      "pose": "sit"
+     },
+     {
+      "x": 58,
+      "y": -98,
+      "pose": "sit"
+     }
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_telescope",
+   "name": "Telescope",
+   "set": "new_year_sky",
+   "size": [
+    200,
+    300
+   ],
+   "tags": [
+    "new_year",
+    "scope",
+    "machine",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "magic",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_telescope_comet",
+   "name": "Telescope",
+   "set": "new_year_sky",
+   "size": [
+    200,
+    300
+   ],
+   "tags": [
+    "new_year",
+    "scope",
+    "machine",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "magic",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_telescope_moon",
+   "name": "Telescope",
+   "set": "new_year_sky",
+   "size": [
+    200,
+    300
+   ],
+   "tags": [
+    "new_year",
+    "scope",
+    "machine",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "magic",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_telescope_planet",
+   "name": "Telescope",
+   "set": "new_year_sky",
+   "size": [
+    200,
+    300
+   ],
+   "tags": [
+    "new_year",
+    "scope",
+    "machine",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "magic",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_toy_rocket",
+   "name": "Felt rocket",
+   "set": "new_year_sky",
+   "size": [
+    120,
+    160
+   ],
+   "tags": [
+    "new_year",
+    "toy",
+    "vehicle"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "fly"
+    },
+    "tap": {
+     "sound": "whistle",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "fly"
+   ]
+  },
+  {
+   "id": "sky_waffle",
+   "name": "Waffle",
+   "set": "new_year_sky",
+   "size": [
+    130,
+    90
+   ],
+   "tags": [
+    "new_year",
+    "food",
+    "sweet",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_weather_vane",
+   "name": "Star weather vane",
+   "set": "new_year_sky",
+   "size": [
+    160,
+    190
+   ],
+   "tags": [
+    "new_year",
+    "decoration",
+    "toy"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on"
+    },
+    "tap": {
+     "sound": "whoosh",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "sky_wind_chime",
+   "name": "Wind chime",
+   "set": "new_year_sky",
+   "size": [
+    100,
+    190
+   ],
+   "tags": [
+    "new_year",
+    "music",
+    "noisy",
+    "decoration",
+    "hanging"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "ting",
+     "effect": "notes"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_wish_board",
+   "name": "Wish picture board",
+   "set": "new_year_sky",
+   "size": [
+    330,
+    230
+   ],
+   "tags": [
+    "new_year",
+    "furniture",
+    "wall"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -96,
+       -120
+      ],
+      [
+       0,
+       -120
+      ],
+      [
+       96,
+       -120
+      ],
+      [
+       -96,
+       -26
+      ],
+      [
+       0,
+       -26
+      ],
+      [
+       96,
+       -26
+      ]
+     ],
+     "accepts": [
+      "resolution"
+     ]
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_wish_grow",
+   "name": "Growing wish picture",
+   "set": "new_year_sky",
+   "size": [
+    90,
+    96
+   ],
+   "tags": [
+    "new_year",
+    "resolution",
+    "paper",
+    "photo"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "paper",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_wish_help",
+   "name": "Helping wish picture",
+   "set": "new_year_sky",
+   "size": [
+    90,
+    96
+   ],
+   "tags": [
+    "new_year",
+    "resolution",
+    "paper",
+    "photo"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "paper",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_wish_lantern",
+   "name": "Sky lantern",
+   "set": "new_year_sky",
+   "size": [
+    130,
+    160
+   ],
+   "tags": [
+    "new_year",
+    "skylantern",
+    "light",
+    "paper",
+    "decoration",
+    "hanging"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "fly",
+     "light": [
+      0,
+      -246,
+      220,
+      "#ffcf7a"
+     ]
+    },
+    "tap": {
+     "sound": "whoosh",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "fly"
+   ]
+  },
+  {
+   "id": "sky_wish_pad",
+   "name": "Wish picture box",
+   "set": "new_year_sky",
+   "size": [
+    130,
+    110
+   ],
+   "tags": [
+    "new_year",
+    "container",
+    "paper"
+   ],
+   "parts": {
+    "source": {
+     "gives": "sky_wish_read",
+     "max": 6
+    },
+    "tap": {
+     "sound": "paper",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sky_wish_read",
+   "name": "Reading wish picture",
+   "set": "new_year_sky",
+   "size": [
+    90,
+    96
+   ],
+   "tags": [
+    "new_year",
+    "resolution",
+    "paper",
+    "photo"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "paper",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "priority": 0,
+   "id": "sky_blanket_cat",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "blanket"
+    },
+    "on": {
+     "id": "sky_cat_awake"
+    }
+   },
+   "then": [
+    {
+     "make": "sky_cat"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "lullaby"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_blanket_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "blanket"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "calm"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_cocoa_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "cocoa"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "love"
+    },
+    {
+     "effect": "steam"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_doll_cushion",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "doll"
+    },
+    "on": {
+     "tag": "cushion"
+    }
+   },
+   "then": [
+    {
+     "react": "calm"
+    },
+    {
+     "sound": "cloth"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_doll_hammock",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "doll"
+    },
+    "on": {
+     "id": "sky_moon_hammock"
+    }
+   },
+   "then": [
+    {
+     "react": "sleepy"
+    },
+    {
+     "sound": "lullaby"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_doll_peeks",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "doll"
+    },
+    "on": {
+     "tag": "scope"
+    }
+   },
+   "then": [
+    {
+     "react": "wow"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_doll_rings",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "doll"
+    },
+    "on": {
+     "id": "sky_roof_bell"
+    }
+   },
+   "then": [
+    {
+     "react": "happy"
+    },
+    {
+     "sound": "bell"
+    },
+    {
+     "effect": "notes"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_doll_swings",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "doll"
+    },
+    "on": {
+     "id": "sky_swing_bench"
+    }
+   },
+   "then": [
+    {
+     "react": "happy"
+    },
+    {
+     "sound": "whoosh"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_drink_moonflower",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "drink"
+    },
+    "on": {
+     "id": "sky_moonflower"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "bloom"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_glow_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "glow"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "wow"
+    },
+    {
+     "sound": "sparkle"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_glow_lantern",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "glow"
+    },
+    "on": {
+     "tag": "skylantern"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "fly"
+    },
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_glow_moonflower",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "glow"
+    },
+    "on": {
+     "id": "sky_moonflower"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "bloom"
+    },
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_glow_projector",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "glow"
+    },
+    "on": {
+     "id": "sky_star_projector"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "lullaby"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_glows_meet",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "glow"
+    },
+    "on": {
+     "tag": "glow"
+    }
+   },
+   "then": [
+    {
+     "sound": "ting"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_look_away",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "sky_telescope_comet"
+    }
+   },
+   "then": [
+    {
+     "make": "sky_telescope"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "click"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_look_comet",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "sky_telescope_planet"
+    }
+   },
+   "then": [
+    {
+     "make": "sky_telescope_comet"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "whoosh"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_look_moon",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "sky_telescope"
+    }
+   },
+   "then": [
+    {
+     "make": "sky_telescope_moon"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_look_planet",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "sky_telescope_moon"
+    }
+   },
+   "then": [
+    {
+     "make": "sky_telescope_planet"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "sparkle"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_noise_firework",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "noisy"
+    },
+    "on": {
+     "tag": "firework"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "whoosh"
+    },
+    {
+     "effect": "fireworks"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_noise_wakes_cat",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "noisy"
+    },
+    "on": {
+     "id": "sky_cat"
+    }
+   },
+   "then": [
+    {
+     "make": "sky_cat_awake"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "meow"
+    },
+    {
+     "effect": "notes"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_owl_moon",
+   "when": {
+    "do": "near",
+    "item": {
+     "id": "sky_owl"
+    },
+    "on": {
+     "id": "sky_moon_lamp"
+    }
+   },
+   "then": [
+    {
+     "sound": "tweet"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_snack_wakes_cat",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "id": "sky_cat"
+    }
+   },
+   "then": [
+    {
+     "make": "sky_cat_awake"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "meow"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_sparkle_calendar",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "sparkly"
+    },
+    "on": {
+     "id": "sky_calendar"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "new"
+    },
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_toy_rings",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "toy"
+    },
+    "on": {
+     "id": "sky_roof_bell"
+    }
+   },
+   "then": [
+    {
+     "sound": "bell"
+    },
+    {
+     "effect": "notes"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_wand_firework",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "sparkly"
+    },
+    "on": {
+     "tag": "firework"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "fireworks"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_water_moonflower",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "pourable"
+    },
+    "on": {
+     "id": "sky_moonflower"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "bloom"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_wish_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "resolution"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "love"
+    },
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "sky_wish_lantern",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "resolution"
+    },
+    "on": {
+     "tag": "skylantern"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "fly"
+    },
+    {
+     "sound": "whoosh"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "type": "extra",
+   "id": "sky_glow_bracelets",
+   "name": "Glow bracelets",
+   "wear": "hands",
+   "set": "new_year_sky",
+   "layers": [
+    "front"
+   ],
+   "at": {
+    "front": {
+     "joint": "armL",
+     "z": 56,
+     "pair": true
+    }
+   }
+  },
+  {
+   "type": "extra",
+   "id": "sky_glow_necklace",
+   "name": "Glow necklace",
+   "wear": "neck",
+   "set": "new_year_sky",
+   "layers": [
+    "front"
+   ]
+  },
+  {
+   "type": "extra",
+   "id": "sky_moon_cape",
+   "name": "Moon and star cape",
+   "wear": "back",
+   "set": "new_year_sky",
+   "layers": [
+    "back",
+    "front"
+   ]
+  },
+  {
+   "type": "extra",
+   "id": "sky_patch_cape",
+   "name": "Patchwork blanket cape",
+   "wear": "back",
+   "set": "new_year_sky",
+   "layers": [
+    "back",
+    "front"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "sky_earflap_hat",
+   "name": "Snug star hat",
+   "set": "new_year_sky",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "sky_moon_band",
+   "name": "Moon headband",
+   "set": "new_year_sky",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "sky_knit_poncho",
+   "name": "Snuggle poncho",
+   "color": "#d9748c",
+   "set": "new_year_sky",
+   "layers": [
+    "under",
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "sky_star_pajamas",
+   "name": "Starry pajamas",
+   "color": "#5a64a8",
+   "set": "new_year_sky",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg",
+    "legDetail"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "sky_bunny_slippers",
+   "name": "Bunny slippers",
+   "set": "new_year_sky",
+   "layers": [
+    "shoe"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "sky_star_boots",
+   "name": "Star boots",
+   "set": "new_year_sky",
+   "layers": [
+    "shoe"
+   ]
+  }
+ ],
+ "cast": [],
+ "ui": [],
+ "frames": {
+  "doll/extra/sky_glow_bracelets/front": {
+   "x": -116.667,
+   "y": -151.333,
+   "w": 58,
+   "h": 58,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/extra/sky_glow_necklace/front": {
+   "x": -38,
+   "y": -234,
+   "w": 76,
+   "h": 82,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/extra/sky_moon_cape/back": {
+   "x": -131.333,
+   "y": -233.333,
+   "w": 262.667,
+   "h": 170.667,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/extra/sky_moon_cape/front": {
+   "x": -50,
+   "y": -234,
+   "w": 100,
+   "h": 36,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/extra/sky_patch_cape/back": {
+   "x": -131.333,
+   "y": -233.333,
+   "w": 262.667,
+   "h": 170.667,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/extra/sky_patch_cape/front": {
+   "x": -49.333,
+   "y": -233.333,
+   "w": 98.667,
+   "h": 29.333,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/hat/sky_earflap_hat/main": {
+   "x": -81.333,
+   "y": -432.667,
+   "w": 162.667,
+   "h": 204,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/hat/sky_moon_band/main": {
+   "x": -80.667,
+   "y": -442.667,
+   "w": 166.667,
+   "h": 111.333,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/outfit/sky_knit_poncho/detail": {
+   "x": -94,
+   "y": -237.333,
+   "w": 180.667,
+   "h": 152,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/outfit/sky_knit_poncho/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/outfit/sky_knit_poncho/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/outfit/sky_knit_poncho/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/outfit/sky_knit_poncho/torso": {
+   "x": -101.333,
+   "y": -242.667,
+   "w": 202.667,
+   "h": 148.667,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/outfit/sky_knit_poncho/under": {
+   "x": -67.333,
+   "y": -239.333,
+   "w": 134.667,
+   "h": 166,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/outfit/sky_star_pajamas/detail": {
+   "x": -51.333,
+   "y": -234,
+   "w": 94,
+   "h": 142,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/outfit/sky_star_pajamas/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/outfit/sky_star_pajamas/legDetail": {
+   "x": -45.333,
+   "y": -58,
+   "w": 36.667,
+   "h": 32,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/outfit/sky_star_pajamas/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/outfit/sky_star_pajamas/sleeveDetail": {
+   "x": -110,
+   "y": -178.667,
+   "w": 52.667,
+   "h": 74.667,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/outfit/sky_star_pajamas/torso": {
+   "x": -67.333,
+   "y": -239.333,
+   "w": 134.667,
+   "h": 166,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/shoes/sky_bunny_slippers/shoe": {
+   "x": -61.333,
+   "y": -61.333,
+   "w": 56.667,
+   "h": 62.667,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "doll/shoes/sky_star_boots/shoe": {
+   "x": -60,
+   "y": -69.333,
+   "w": 62.667,
+   "h": 70.667,
+   "sheet": "dolls_new_year_sky-0"
+  },
+  "item/sky_astronaut/base": {
+   "x": -58,
+   "y": -140.667,
+   "w": 114.667,
+   "h": 145.333,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_beanbag/base": {
+   "x": -104.667,
+   "y": -140.333,
+   "w": 210,
+   "h": 150,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_binoculars/base": {
+   "x": -53.667,
+   "y": -87.333,
+   "w": 107.333,
+   "h": 92,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_breakfast_table/base": {
+   "x": -201.333,
+   "y": -187.333,
+   "w": 402.667,
+   "h": 197.333,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_breakfast_tray/base": {
+   "x": -114.667,
+   "y": -70,
+   "w": 229.333,
+   "h": 75.333,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_calendar/base": {
+   "x": -85.667,
+   "y": -231,
+   "w": 172.667,
+   "h": 234.667,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_calendar/new": {
+   "x": -85.667,
+   "y": -231,
+   "w": 172.667,
+   "h": 234.667,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_cat/base": {
+   "x": -85.333,
+   "y": -136,
+   "w": 170.667,
+   "h": 143.333,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_cat_awake/base": {
+   "x": -85.333,
+   "y": -147.333,
+   "w": 170.667,
+   "h": 154.667,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_churros/base": {
+   "x": -37.667,
+   "y": -123,
+   "w": 76.667,
+   "h": 126.667,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_clementine/base": {
+   "x": -37.333,
+   "y": -81.333,
+   "w": 74.667,
+   "h": 85.333,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_cocoa_cart/base": {
+   "x": -150,
+   "y": -345.333,
+   "w": 300,
+   "h": 354.667,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_cocoa_flask/base": {
+   "x": -36.333,
+   "y": -167.667,
+   "w": 91.333,
+   "h": 172,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_crate_table/base": {
+   "x": -101.333,
+   "y": -129.333,
+   "w": 202.667,
+   "h": 136.667,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_dumpling/base": {
+   "x": -44.333,
+   "y": -62,
+   "w": 88.667,
+   "h": 64.667,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_dumpling_steamer/base": {
+   "x": -83.333,
+   "y": -123,
+   "w": 166.667,
+   "h": 129.333,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_egg_cup/base": {
+   "x": -31.667,
+   "y": -101.333,
+   "w": 63.333,
+   "h": 105.333,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_fairy_arch/base": {
+   "x": -215.667,
+   "y": -492,
+   "w": 431.333,
+   "h": 497.333,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_fairy_arch/on": {
+   "x": -215.667,
+   "y": -508.667,
+   "w": 431.333,
+   "h": 514,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_flower_launcher/base": {
+   "x": -60,
+   "y": -136.667,
+   "w": 120,
+   "h": 142,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_flower_launcher/on": {
+   "x": -205.333,
+   "y": -745.333,
+   "w": 410.667,
+   "h": 410.667,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_flower_launcher/on/front": {
+   "x": -60,
+   "y": -336,
+   "w": 120,
+   "h": 341.333,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_glow_jar/base": {
+   "x": -53.667,
+   "y": -166,
+   "w": 111.333,
+   "h": 171.333,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_glow_ring/base": {
+   "x": -62.333,
+   "y": -128,
+   "w": 124.667,
+   "h": 132.667,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_glow_ring/on": {
+   "x": -91.667,
+   "y": -157.333,
+   "w": 183.333,
+   "h": 182.667,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_glow_stick/base": {
+   "x": -64.667,
+   "y": -52.667,
+   "w": 129.333,
+   "h": 56.667,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_glow_stick/on": {
+   "x": -64.667,
+   "y": -70,
+   "w": 129.333,
+   "h": 88,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_heart_lantern/base": {
+   "x": -69.667,
+   "y": -153.333,
+   "w": 139.333,
+   "h": 157.333,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_heart_lantern/fly": {
+   "x": -125,
+   "y": -370.667,
+   "w": 250,
+   "h": 371.333,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_heart_launcher/base": {
+   "x": -60,
+   "y": -136.667,
+   "w": 120,
+   "h": 142,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_heart_launcher/on": {
+   "x": -209.333,
+   "y": -745.333,
+   "w": 414.667,
+   "h": 414.667,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_heart_launcher/on/front": {
+   "x": -60,
+   "y": -336,
+   "w": 120,
+   "h": 341.333,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_herb_planter/base": {
+   "x": -111.333,
+   "y": -149.333,
+   "w": 222.667,
+   "h": 156.667,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_hot_bottle/base": {
+   "x": -49.667,
+   "y": -137.333,
+   "w": 99.333,
+   "h": 142,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_moon_cushion/base": {
+   "x": -70.667,
+   "y": -118,
+   "w": 144,
+   "h": 127.333,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_moon_gong/base": {
+   "x": -80.333,
+   "y": -158,
+   "w": 176,
+   "h": 164.667,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_moon_hammock/base": {
+   "x": -208,
+   "y": -256,
+   "w": 416.667,
+   "h": 276,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_moon_lamp/base": {
+   "x": -63.667,
+   "y": -145.333,
+   "w": 127.333,
+   "h": 150.667,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_moon_lamp/on": {
+   "x": -125,
+   "y": -206.667,
+   "w": 250,
+   "h": 249.333,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_moon_launcher/base": {
+   "x": -60,
+   "y": -136.667,
+   "w": 120,
+   "h": 142,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_moon_launcher/on": {
+   "x": -205.333,
+   "y": -745.333,
+   "w": 410.667,
+   "h": 410.667,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_moon_launcher/on/front": {
+   "x": -60,
+   "y": -336,
+   "w": 120,
+   "h": 341.333,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_moon_mug/base": {
+   "x": -38.333,
+   "y": -100,
+   "w": 94,
+   "h": 104,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_moonflower/base": {
+   "x": -47.333,
+   "y": -193.333,
+   "w": 94.667,
+   "h": 198.667,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_moonflower/bloom": {
+   "x": -84.667,
+   "y": -246.667,
+   "w": 173.333,
+   "h": 252,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_noodle_bowl/base": {
+   "x": -69.333,
+   "y": -117,
+   "w": 154.667,
+   "h": 122.667,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_owl/base": {
+   "x": -43,
+   "y": -115.333,
+   "w": 86,
+   "h": 120,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_owl_house/base": {
+   "x": -75.333,
+   "y": -183.667,
+   "w": 150.667,
+   "h": 190,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_owl_house/open": {
+   "x": -82.667,
+   "y": -183.667,
+   "w": 158,
+   "h": 190,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_parfait/base": {
+   "x": -37.333,
+   "y": -138,
+   "w": 81.333,
+   "h": 142,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_planet_ball/base": {
+   "x": -72,
+   "y": -99.333,
+   "w": 144,
+   "h": 104,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_porridge/base": {
+   "x": -61.333,
+   "y": -92.333,
+   "w": 131.333,
+   "h": 96.667,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_radio/base": {
+   "x": -73.333,
+   "y": -138.667,
+   "w": 152,
+   "h": 145.333,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_radio/on": {
+   "x": -77.333,
+   "y": -148.667,
+   "w": 156,
+   "h": 155.333,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_rainbow_launcher/base": {
+   "x": -60,
+   "y": -136.667,
+   "w": 120,
+   "h": 142,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_rainbow_launcher/on": {
+   "x": -205.333,
+   "y": -745.333,
+   "w": 410.667,
+   "h": 410.667,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_rainbow_launcher/on/front": {
+   "x": -60,
+   "y": -336,
+   "w": 120,
+   "h": 341.333,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_roof_bell/base": {
+   "x": -105.667,
+   "y": -291.667,
+   "w": 211.333,
+   "h": 300,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_smoothie/base": {
+   "x": -33.333,
+   "y": -151,
+   "w": 82,
+   "h": 154.667,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_star_cushion/base": {
+   "x": -78,
+   "y": -149.333,
+   "w": 156,
+   "h": 156,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_star_launcher/base": {
+   "x": -60,
+   "y": -136.667,
+   "w": 120,
+   "h": 142,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_star_launcher/on": {
+   "x": -205.333,
+   "y": -749.333,
+   "w": 410.667,
+   "h": 414.667,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_star_launcher/on/front": {
+   "x": -60,
+   "y": -336,
+   "w": 120,
+   "h": 341.333,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_star_map/base": {
+   "x": -75.333,
+   "y": -57.667,
+   "w": 150.667,
+   "h": 62,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_star_map/open": {
+   "x": -79.333,
+   "y": -113.667,
+   "w": 158.667,
+   "h": 119.333,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_star_projector/base": {
+   "x": -51.667,
+   "y": -85.333,
+   "w": 103.333,
+   "h": 90.667,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_star_projector/on": {
+   "x": -181,
+   "y": -381.333,
+   "w": 362,
+   "h": 386.667,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_star_quilt/base": {
+   "x": -89.333,
+   "y": -84.333,
+   "w": 167.333,
+   "h": 90,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_star_wand/base": {
+   "x": -35.667,
+   "y": -149.333,
+   "w": 71.333,
+   "h": 152,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_star_wand/on": {
+   "x": -71.667,
+   "y": -183.333,
+   "w": 143.333,
+   "h": 186,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_swing_bench/base": {
+   "x": -160,
+   "y": -336.333,
+   "w": 320,
+   "h": 346.667,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_telescope/base": {
+   "x": -109.333,
+   "y": -204.667,
+   "w": 202,
+   "h": 211.333,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_telescope_comet/base": {
+   "x": -142,
+   "y": -488,
+   "w": 284,
+   "h": 494.667,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_telescope_moon/base": {
+   "x": -142,
+   "y": -488,
+   "w": 284,
+   "h": 494.667,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_telescope_planet/base": {
+   "x": -142,
+   "y": -488,
+   "w": 284,
+   "h": 494.667,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_toy_rocket/base": {
+   "x": -60,
+   "y": -149.333,
+   "w": 120,
+   "h": 154.667,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_toy_rocket/fly": {
+   "x": -72.667,
+   "y": -230,
+   "w": 144.667,
+   "h": 233.333,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_waffle/base": {
+   "x": -67.333,
+   "y": -75.667,
+   "w": 134.667,
+   "h": 80,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_weather_vane/base": {
+   "x": -79.667,
+   "y": -191.667,
+   "w": 159.333,
+   "h": 197.333,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_weather_vane/on": {
+   "x": -79.667,
+   "y": -192.333,
+   "w": 159.333,
+   "h": 198,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_wind_chime/base": {
+   "x": -49.667,
+   "y": -189.667,
+   "w": 99.333,
+   "h": 188.667,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_wish_board/base": {
+   "x": -165.333,
+   "y": -243.667,
+   "w": 330.667,
+   "h": 243.333,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_wish_grow/base": {
+   "x": -43,
+   "y": -93.333,
+   "w": 88,
+   "h": 96,
+   "sheet": "new_year_sky-0"
+  },
+  "item/sky_wish_help/base": {
+   "x": -43,
+   "y": -93.333,
+   "w": 88,
+   "h": 96,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_wish_lantern/base": {
+   "x": -63,
+   "y": -153.333,
+   "w": 126,
+   "h": 157.333,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_wish_lantern/fly": {
+   "x": -125,
+   "y": -370.667,
+   "w": 250,
+   "h": 371.333,
+   "sheet": "new_year_sky-1"
+  },
+  "item/sky_wish_pad/base": {
+   "x": -59.333,
+   "y": -115,
+   "w": 130,
+   "h": 120.667,
+   "sheet": "new_year_sky-2"
+  },
+  "item/sky_wish_read/base": {
+   "x": -43,
+   "y": -93.333,
+   "w": 88,
+   "h": 96,
+   "sheet": "new_year_sky-0"
+  }
+ },
+ "sheets": {
+  "new_year_sky": [
+   {
+    "name": "new_year_sky-0",
+    "image": "new_year_sky-0.webp",
+    "data": "new_year_sky-0.json",
+    "w": 2044,
+    "h": 2048
+   },
+   {
+    "name": "new_year_sky-1",
+    "image": "new_year_sky-1.webp",
+    "data": "new_year_sky-1.json",
+    "w": 2045,
+    "h": 2046
+   },
+   {
+    "name": "new_year_sky-2",
+    "image": "new_year_sky-2.webp",
+    "data": "new_year_sky-2.json",
+    "w": 2035,
+    "h": 807
+   },
+   {
+    "name": "dolls_new_year_sky-0",
+    "image": "dolls_new_year_sky-0.webp",
+    "data": "dolls_new_year_sky-0.json",
+    "w": 2027,
+    "h": 442
+   }
+  ]
+ }
+}

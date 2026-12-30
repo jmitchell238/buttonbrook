@@ -1,0 +1,5400 @@
+{
+ "format": 1,
+ "set": "home",
+ "items": [
+  {
+   "id": "apple",
+   "name": "Apple",
+   "set": "home",
+   "size": [
+    92,
+    92
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "fruit",
+    "round"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "ball",
+   "name": "Ball",
+   "set": "home",
+   "size": [
+    84,
+    86
+   ],
+   "tags": [
+    "kitchen",
+    "toy",
+    "round",
+    "bouncy"
+   ],
+   "parts": {
+    "bounce": true,
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "blanket",
+   "name": "Blanket",
+   "set": "home",
+   "size": [
+    136,
+    64
+   ],
+   "tags": [
+    "kitchen",
+    "fabric",
+    "blanket",
+    "soft"
+   ],
+   "parts": {
+    "wear": "back",
+    "emits": "warm"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "bread",
+   "name": "Bread",
+   "set": "home",
+   "size": [
+    120,
+    68
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cardboard_box",
+   "name": "Box",
+   "set": "home",
+   "size": [
+    168,
+    90
+   ],
+   "tags": [
+    "kitchen",
+    "container",
+    "toy"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -30,
+       -56
+      ],
+      [
+       6,
+       -60
+      ],
+      [
+       30,
+       -54
+      ]
+     ],
+     "accepts": null
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "carrot",
+   "name": "Carrot",
+   "set": "home",
+   "size": [
+    124,
+    66
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "vegetable"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cheese",
+   "name": "Cheese",
+   "set": "home",
+   "size": [
+    108,
+    70
+   ],
+   "tags": [
+    "kitchen",
+    "food"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cup",
+   "name": "Cup",
+   "set": "home",
+   "size": [
+    88,
+    66
+   ],
+   "tags": [
+    "kitchen",
+    "dish",
+    "cup",
+    "drink"
+   ],
+   "parts": {
+    "drink": true,
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "tea",
+    "milky",
+    "cocoa"
+   ]
+  },
+  {
+   "id": "dough",
+   "name": "Dough",
+   "set": "home",
+   "size": [
+    100,
+    60
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "baking",
+    "soft"
+   ],
+   "parts": {
+    "food": {
+     "bites": 1
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "egg",
+   "name": "Egg",
+   "set": "home",
+   "size": [
+    56,
+    56
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "round"
+   ],
+   "parts": {
+    "food": {
+     "bites": 1
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "firefly_jar",
+   "name": "Firefly jar",
+   "set": "home",
+   "size": [
+    76,
+    100
+   ],
+   "tags": [
+    "kitchen",
+    "light",
+    "toy"
+   ],
+   "parts": {
+    "emits": "glowing",
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "floor_lamp",
+   "name": "Floor lamp",
+   "set": "home",
+   "size": [
+    190,
+    612
+   ],
+   "tags": [
+    "kitchen",
+    "furniture",
+    "light"
+   ],
+   "parts": {
+    "fixed": true,
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -490,
+      460,
+      "#ffd27a"
+     ]
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "flour",
+   "name": "Flour",
+   "set": "home",
+   "size": [
+    84,
+    90
+   ],
+   "tags": [
+    "kitchen",
+    "baking",
+    "soft"
+   ],
+   "parts": {
+    "source": {
+     "gives": "dough",
+     "max": 4
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "flower_pot",
+   "name": "Flower pot",
+   "set": "home",
+   "size": [
+    104,
+    80
+   ],
+   "tags": [
+    "kitchen",
+    "plant",
+    "garden"
+   ],
+   "parts": {},
+   "states": [
+    "base",
+    "sprout",
+    "leaves",
+    "bloom"
+   ]
+  },
+  {
+   "id": "fridge",
+   "name": "Fridge",
+   "set": "home",
+   "size": [
+    250,
+    554
+   ],
+   "tags": [
+    "kitchen",
+    "furniture",
+    "container"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -50,
+       -369
+      ],
+      [
+       50,
+       -369
+      ],
+      [
+       -50,
+       -199
+      ],
+      [
+       50,
+       -199
+      ],
+      [
+       -50,
+       -22
+      ],
+      [
+       50,
+       -22
+      ]
+     ],
+     "accepts": [
+      "food",
+      "drink"
+     ],
+     "opens": true
+    },
+    "emits": "cold",
+    "tap": {
+     "sound": "door"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "fried_egg",
+   "name": "Fried egg",
+   "set": "home",
+   "size": [
+    104,
+    36
+   ],
+   "tags": [
+    "kitchen",
+    "food"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "frying_pan",
+   "name": "Frying pan",
+   "set": "home",
+   "size": [
+    180,
+    40
+   ],
+   "tags": [
+    "kitchen",
+    "tool",
+    "cooking"
+   ],
+   "parts": {
+    "cook": "fry",
+    "surface": [
+     [
+      -44,
+      44,
+      -24
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_alarm_clock",
+   "name": "Alarm clock",
+   "set": "home",
+   "size": [
+    106,
+    114
+   ],
+   "tags": [
+    "bedroom",
+    "toy"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "bell",
+     "effect": "notes"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_banana",
+   "name": "Banana",
+   "set": "home",
+   "size": [
+    124,
+    66
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "fruit"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "bitten"
+   ]
+  },
+  {
+   "id": "home_bath_frog",
+   "name": "Squeaky frog",
+   "set": "home",
+   "size": [
+    112,
+    96
+   ],
+   "tags": [
+    "bathroom",
+    "toy"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "boing"
+    },
+    "bounce": true,
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_bath_mat",
+   "name": "Bath mat",
+   "set": "home",
+   "size": [
+    262,
+    62
+   ],
+   "tags": [
+    "bathroom",
+    "fabric",
+    "soft"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_bathtub",
+   "name": "Bathtub",
+   "set": "home",
+   "size": [
+    524,
+    262
+   ],
+   "tags": [
+    "bathroom",
+    "furniture",
+    "water",
+    "wash"
+   ],
+   "parts": {
+    "fixed": true,
+    "toggle": {
+     "on": "on"
+    },
+    "seat": [
+     {
+      "x": -95,
+      "y": -110,
+      "pose": "sit"
+     },
+     {
+      "x": 95,
+      "y": -110,
+      "pose": "sit"
+     }
+    ],
+    "surface": [
+     [
+      -225,
+      225,
+      -172
+     ]
+    ],
+    "tap": {
+     "sound": "water",
+     "effect": "bubbles"
+    }
+   },
+   "states": [
+    "base",
+    "on",
+    "bubbles"
+   ]
+  },
+  {
+   "id": "home_bed",
+   "name": "Bed",
+   "set": "home",
+   "size": [
+    520,
+    298
+   ],
+   "tags": [
+    "bedroom",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": -15,
+      "y": -106,
+      "pose": "lie"
+     }
+    ],
+    "surface": [
+     [
+      -215,
+      -110,
+      -166
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_bedside_table",
+   "name": "Bedside table",
+   "set": "home",
+   "size": [
+    154,
+    154
+   ],
+   "tags": [
+    "bedroom",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -68,
+      68,
+      -150
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_block",
+   "name": "Building block",
+   "set": "home",
+   "size": [
+    92,
+    92
+   ],
+   "tags": [
+    "bedroom",
+    "toy"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -30,
+      30,
+      -88
+     ]
+    ],
+    "tap": {
+     "sound": "wood"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_bookcase",
+   "name": "Bookcase",
+   "set": "home",
+   "size": [
+    284,
+    356
+   ],
+   "tags": [
+    "bedroom",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -130,
+      130,
+      -342
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_bubble_pot",
+   "name": "Bubble wand",
+   "set": "home",
+   "size": [
+    92,
+    164
+   ],
+   "tags": [
+    "bathroom",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "bubble",
+     "effect": "bubbles"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_bucket",
+   "name": "Bucket",
+   "set": "home",
+   "size": [
+    112,
+    118
+   ],
+   "tags": [
+    "bathroom",
+    "tool",
+    "water"
+   ],
+   "parts": {
+    "source": {
+     "gives": "wet"
+    },
+    "wear": "hand",
+    "tap": {
+     "sound": "splash"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_bunk_bed",
+   "name": "Bunk bed",
+   "set": "home",
+   "size": [
+    520,
+    506
+   ],
+   "tags": [
+    "bedroom",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": -20,
+      "y": -102,
+      "pose": "lie"
+     },
+     {
+      "x": -20,
+      "y": -336,
+      "pose": "lie"
+     }
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_bunny",
+   "name": "Toy bunny",
+   "set": "home",
+   "size": [
+    88,
+    150
+   ],
+   "tags": [
+    "bedroom",
+    "toy",
+    "soft"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "squeak",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_cake",
+   "name": "Cake",
+   "set": "home",
+   "size": [
+    144,
+    102
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "baking",
+    "sweet"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "bitten"
+   ]
+  },
+  {
+   "id": "home_cake_batter",
+   "name": "Bowl of batter",
+   "set": "home",
+   "size": [
+    128,
+    100
+   ],
+   "tags": [
+    "kitchen",
+    "baking",
+    "dish"
+   ],
+   "parts": {},
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_cocoa_tin",
+   "name": "Cocoa tin",
+   "set": "home",
+   "size": [
+    78,
+    136
+   ],
+   "tags": [
+    "kitchen",
+    "sweet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "clink"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_comb",
+   "name": "Comb",
+   "set": "home",
+   "size": [
+    122,
+    62
+   ],
+   "tags": [
+    "bathroom",
+    "tool"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "ting"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_cookie",
+   "name": "Cookie",
+   "set": "home",
+   "size": [
+    76,
+    70
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "sweet",
+    "baking",
+    "round"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "bitten"
+   ]
+  },
+  {
+   "id": "home_cookie_jar",
+   "name": "Cookie jar",
+   "set": "home",
+   "size": [
+    110,
+    136
+   ],
+   "tags": [
+    "kitchen",
+    "container"
+   ],
+   "parts": {
+    "source": {
+     "gives": "home_cookie",
+     "max": 5
+    },
+    "tap": {
+     "sound": "china"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_crayons",
+   "name": "Crayons",
+   "set": "home",
+   "size": [
+    96,
+    104
+   ],
+   "tags": [
+    "bedroom",
+    "tool",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "rustle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_drawing",
+   "name": "Drawing paper",
+   "set": "home",
+   "size": [
+    134,
+    98
+   ],
+   "tags": [
+    "bedroom",
+    "paper"
+   ],
+   "parts": {
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "drawn"
+   ]
+  },
+  {
+   "id": "home_drum",
+   "name": "Drum",
+   "set": "home",
+   "size": [
+    124,
+    126
+   ],
+   "tags": [
+    "bedroom",
+    "toy",
+    "music"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "drum",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_frog_stool",
+   "name": "Frog step",
+   "set": "home",
+   "size": [
+    162,
+    118
+   ],
+   "tags": [
+    "bathroom",
+    "furniture"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -60,
+      60,
+      -96
+     ]
+    ],
+    "tap": {
+     "sound": "boing"
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_fruit_bowl",
+   "name": "Fruit bowl",
+   "set": "home",
+   "size": [
+    174,
+    70
+   ],
+   "tags": [
+    "kitchen",
+    "dish",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -44,
+       -30
+      ],
+      [
+       2,
+       -36
+      ],
+      [
+       46,
+       -30
+      ]
+     ],
+     "accepts": [
+      "fruit",
+      "vegetable",
+      "food"
+     ]
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_hair_brush",
+   "name": "Hair brush",
+   "set": "home",
+   "size": [
+    142,
+    68
+   ],
+   "tags": [
+    "bathroom",
+    "tool"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "rustle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_ice_lolly",
+   "name": "Ice lolly",
+   "set": "home",
+   "size": [
+    66,
+    128
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "sweet",
+    "frozen"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "bitten"
+   ]
+  },
+  {
+   "id": "home_juice",
+   "name": "Juice",
+   "set": "home",
+   "size": [
+    86,
+    134
+   ],
+   "tags": [
+    "kitchen",
+    "drink",
+    "dish",
+    "sweet"
+   ],
+   "parts": {
+    "drink": true,
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_kettle",
+   "name": "Kettle",
+   "set": "home",
+   "size": [
+    144,
+    116
+   ],
+   "tags": [
+    "kitchen",
+    "dish",
+    "pourable"
+   ],
+   "parts": {
+    "cook": "boil",
+    "tap": {
+     "sound": "whistle",
+     "effect": "steam"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_laundry_basket",
+   "name": "Laundry basket",
+   "set": "home",
+   "size": [
+    204,
+    188
+   ],
+   "tags": [
+    "bathroom",
+    "furniture",
+    "container"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -44,
+       -60
+      ],
+      [
+       0,
+       -70
+      ],
+      [
+       44,
+       -60
+      ]
+     ],
+     "accepts": [
+      "fabric",
+      "clothing",
+      "soft",
+      "towel",
+      "toy"
+     ],
+     "hidden": true
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_mirror_cupboard",
+   "name": "Mirror cupboard",
+   "set": "home",
+   "size": [
+    202,
+    200
+   ],
+   "tags": [
+    "bathroom",
+    "furniture",
+    "wall",
+    "container"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -44,
+       -106
+      ],
+      [
+       36,
+       -106
+      ],
+      [
+       -44,
+       -22
+      ],
+      [
+       36,
+       -22
+      ]
+     ],
+     "accepts": [
+      "wash",
+      "soap",
+      "bathroom",
+      "tool"
+     ],
+     "opens": true
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "home_mobile",
+   "name": "Star mobile",
+   "set": "home",
+   "size": [
+    196,
+    204
+   ],
+   "tags": [
+    "bedroom",
+    "hanging",
+    "decoration"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_music_box",
+   "name": "Music box",
+   "set": "home",
+   "size": [
+    134,
+    132
+   ],
+   "tags": [
+    "bedroom",
+    "music",
+    "toy"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "open"
+    },
+    "tap": {
+     "sound": "lullaby",
+     "effect": "notes"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "home_night_light",
+   "name": "Moon night light",
+   "set": "home",
+   "size": [
+    108,
+    138
+   ],
+   "tags": [
+    "bedroom",
+    "light"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -70,
+      260,
+      "#ffe08a"
+     ]
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "home_nightcap",
+   "name": "Nightcap",
+   "set": "home",
+   "size": [
+    162,
+    92
+   ],
+   "tags": [
+    "bedroom",
+    "clothing",
+    "wearable",
+    "fabric"
+   ],
+   "parts": {
+    "wear": "hat",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_oven_mitt",
+   "name": "Oven glove",
+   "set": "home",
+   "size": [
+    106,
+    108
+   ],
+   "tags": [
+    "kitchen",
+    "fabric",
+    "wearable"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_pancakes",
+   "name": "Pancakes",
+   "set": "home",
+   "size": [
+    120,
+    66
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "sweet"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "bitten"
+   ]
+  },
+  {
+   "id": "home_pear",
+   "name": "Pear",
+   "set": "home",
+   "size": [
+    82,
+    108
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "fruit"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_picture",
+   "name": "Duck picture",
+   "set": "home",
+   "size": [
+    146,
+    156
+   ],
+   "tags": [
+    "bedroom",
+    "wall",
+    "decoration"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "paper"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_pillow",
+   "name": "Pillow",
+   "set": "home",
+   "size": [
+    140,
+    72
+   ],
+   "tags": [
+    "bedroom",
+    "soft",
+    "fabric"
+   ],
+   "parts": {
+    "bounce": true,
+    "tap": {
+     "sound": "cloth"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_ring_stack",
+   "name": "Ring stacker",
+   "set": "home",
+   "size": [
+    120,
+    148
+   ],
+   "tags": [
+    "bedroom",
+    "toy",
+    "round"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "xylophone"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_robot",
+   "name": "Toy robot",
+   "set": "home",
+   "size": [
+    118,
+    168
+   ],
+   "tags": [
+    "bedroom",
+    "toy"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "click",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_rocking_horse",
+   "name": "Rocking horse",
+   "set": "home",
+   "size": [
+    250,
+    260
+   ],
+   "tags": [
+    "bedroom",
+    "toy"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": -12,
+      "y": -150,
+      "pose": "sit"
+     }
+    ],
+    "tap": {
+     "sound": "wood"
+    },
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_rubber_duck",
+   "name": "Rubber duck",
+   "set": "home",
+   "size": [
+    112,
+    100
+   ],
+   "tags": [
+    "bathroom",
+    "toy"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "squeak"
+    },
+    "bounce": true,
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_sandwich",
+   "name": "Sandwich",
+   "set": "home",
+   "size": [
+    120,
+    72
+   ],
+   "tags": [
+    "kitchen",
+    "food"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "bitten"
+   ]
+  },
+  {
+   "id": "home_scales",
+   "name": "Bathroom scales",
+   "set": "home",
+   "size": [
+    160,
+    52
+   ],
+   "tags": [
+    "bathroom",
+    "machine"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -60,
+      60,
+      -46
+     ]
+    ],
+    "tap": {
+     "sound": "bell"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_shampoo",
+   "name": "Shampoo",
+   "set": "home",
+   "size": [
+    68,
+    142
+   ],
+   "tags": [
+    "bathroom",
+    "wash",
+    "soap"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "bubble",
+     "effect": "bubbles"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_shower_cap",
+   "name": "Shower cap",
+   "set": "home",
+   "size": [
+    158,
+    90
+   ],
+   "tags": [
+    "bathroom",
+    "clothing",
+    "wearable"
+   ],
+   "parts": {
+    "wear": "hat",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_slippers",
+   "name": "Bunny slippers",
+   "set": "home",
+   "size": [
+    140,
+    68
+   ],
+   "tags": [
+    "bedroom",
+    "clothing",
+    "soft"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "squeak"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_sock",
+   "name": "Stripy sock",
+   "set": "home",
+   "size": [
+    80,
+    104
+   ],
+   "tags": [
+    "bedroom",
+    "clothing",
+    "fabric",
+    "soft"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_sock_puppet",
+   "name": "Sock puppet",
+   "set": "home",
+   "size": [
+    80,
+    144
+   ],
+   "tags": [
+    "bedroom",
+    "toy",
+    "fabric",
+    "soft"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "giggle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_soup",
+   "name": "Bowl of soup",
+   "set": "home",
+   "size": [
+    124,
+    100
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "dish"
+   ],
+   "parts": {
+    "food": {
+     "bites": 1
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_soup_pot",
+   "name": "Soup pot",
+   "set": "home",
+   "size": [
+    164,
+    96
+   ],
+   "tags": [
+    "kitchen",
+    "dish",
+    "cooking",
+    "tool"
+   ],
+   "parts": {
+    "cook": "boil",
+    "surface": [
+     [
+      -40,
+      40,
+      -90
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_spinning_top",
+   "name": "Spinning top",
+   "set": "home",
+   "size": [
+    96,
+    114
+   ],
+   "tags": [
+    "bedroom",
+    "toy",
+    "round"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "whoosh",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_sponge",
+   "name": "Sponge",
+   "set": "home",
+   "size": [
+    98,
+    62
+   ],
+   "tags": [
+    "bathroom",
+    "wash",
+    "soft"
+   ],
+   "parts": {
+    "wear": "hand",
+    "emits": "soapy",
+    "tap": {
+     "sound": "squeak",
+     "effect": "bubbles"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_star_glasses",
+   "name": "Star glasses",
+   "set": "home",
+   "size": [
+    144,
+    68
+   ],
+   "tags": [
+    "bedroom",
+    "clothing",
+    "wearable",
+    "toy"
+   ],
+   "parts": {
+    "wear": "face",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_star_lamp",
+   "name": "Star lamp",
+   "set": "home",
+   "size": [
+    100,
+    108
+   ],
+   "tags": [
+    "bedroom",
+    "light",
+    "toy"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -70,
+      300,
+      "#b9a8ff"
+     ]
+    },
+    "tap": {
+     "sound": "magic",
+     "effect": "sparkle"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "home_strawberry",
+   "name": "Strawberry",
+   "set": "home",
+   "size": [
+    76,
+    78
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "fruit",
+    "sweet",
+    "round"
+   ],
+   "parts": {
+    "food": {
+     "bites": 1
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_toast",
+   "name": "Toast",
+   "set": "home",
+   "size": [
+    104,
+    62
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "bitten"
+   ]
+  },
+  {
+   "id": "home_toaster",
+   "name": "Toaster",
+   "set": "home",
+   "size": [
+    150,
+    102
+   ],
+   "tags": [
+    "kitchen",
+    "machine",
+    "cooking"
+   ],
+   "parts": {
+    "cook": "bake",
+    "container": {
+     "slots": [
+      [
+       -27,
+       -70
+      ],
+      [
+       27,
+       -70
+      ]
+     ],
+     "accepts": [
+      "food",
+      "baking"
+     ]
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_tooth_mug",
+   "name": "Toothbrush mug",
+   "set": "home",
+   "size": [
+    76,
+    140
+   ],
+   "tags": [
+    "bathroom",
+    "dish"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "china"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_toothbrush",
+   "name": "Toothbrush",
+   "set": "home",
+   "size": [
+    144,
+    66
+   ],
+   "tags": [
+    "bathroom",
+    "tool",
+    "wash"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "paste"
+   ]
+  },
+  {
+   "id": "home_toothpaste",
+   "name": "Toothpaste",
+   "set": "home",
+   "size": [
+    72,
+    124
+   ],
+   "tags": [
+    "bathroom",
+    "wash"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "pop"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_towel_rail",
+   "name": "Towel rail",
+   "set": "home",
+   "size": [
+    260,
+    30
+   ],
+   "tags": [
+    "bathroom",
+    "furniture",
+    "wall"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -108,
+      108,
+      -18
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_towel_stack",
+   "name": "Towels",
+   "set": "home",
+   "size": [
+    142,
+    100
+   ],
+   "tags": [
+    "bathroom",
+    "fabric",
+    "towel",
+    "soft"
+   ],
+   "parts": {
+    "wear": "back",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_toy_boat",
+   "name": "Toy boat",
+   "set": "home",
+   "size": [
+    150,
+    142
+   ],
+   "tags": [
+    "bathroom",
+    "toy",
+    "vehicle"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "horn",
+     "effect": "drips"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_toy_chest",
+   "name": "Toy chest",
+   "set": "home",
+   "size": [
+    220,
+    160
+   ],
+   "tags": [
+    "bedroom",
+    "furniture",
+    "container"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -55,
+       -70
+      ],
+      [
+       0,
+       -80
+      ],
+      [
+       55,
+       -70
+      ],
+      [
+       -28,
+       -60
+      ],
+      [
+       30,
+       -60
+      ]
+     ],
+     "accepts": [
+      "toy",
+      "soft"
+     ],
+     "opens": true
+    },
+    "tap": {
+     "sound": "open"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "home_toy_crown",
+   "name": "Toy crown",
+   "set": "home",
+   "size": [
+    134,
+    106
+   ],
+   "tags": [
+    "bedroom",
+    "clothing",
+    "wearable",
+    "toy"
+   ],
+   "parts": {
+    "wear": "hat",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_toy_train",
+   "name": "Toy train",
+   "set": "home",
+   "size": [
+    224,
+    138
+   ],
+   "tags": [
+    "bedroom",
+    "toy",
+    "vehicle"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "toot",
+     "effect": "steam"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "home_wardrobe",
+   "name": "Wardrobe",
+   "set": "home",
+   "size": [
+    286,
+    490
+   ],
+   "tags": [
+    "bedroom",
+    "furniture",
+    "container"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -70,
+       -280
+      ],
+      [
+       0,
+       -280
+      ],
+      [
+       70,
+       -280
+      ],
+      [
+       -65,
+       -48
+      ],
+      [
+       0,
+       -48
+      ],
+      [
+       65,
+       -48
+      ]
+     ],
+     "accepts": null,
+     "opens": true
+    },
+    "tap": {
+     "sound": "door"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "home_washbasin",
+   "name": "Washbasin",
+   "set": "home",
+   "size": [
+    228,
+    250
+   ],
+   "tags": [
+    "bathroom",
+    "furniture",
+    "water",
+    "wash"
+   ],
+   "parts": {
+    "fixed": true,
+    "toggle": {
+     "on": "on"
+    },
+    "source": {
+     "gives": "wet"
+    },
+    "surface": [
+     [
+      -100,
+      -60,
+      -176
+     ],
+     [
+      60,
+      104,
+      -176
+     ]
+    ],
+    "tap": {
+     "sound": "water",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "home_washing_machine",
+   "name": "Washing machine",
+   "set": "home",
+   "size": [
+    240,
+    272
+   ],
+   "tags": [
+    "bathroom",
+    "furniture",
+    "machine",
+    "container"
+   ],
+   "parts": {
+    "fixed": true,
+    "cook": "mix",
+    "container": {
+     "slots": [
+      [
+       -24,
+       -82
+      ],
+      [
+       24,
+       -82
+      ],
+      [
+       0,
+       -60
+      ]
+     ],
+     "accepts": [
+      "fabric",
+      "clothing",
+      "toy",
+      "soft",
+      "towel"
+     ],
+     "opens": true
+    },
+    "surface": [
+     [
+      -108,
+      108,
+      -268
+     ]
+    ]
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "home_xylophone",
+   "name": "Xylophone",
+   "set": "home",
+   "size": [
+    180,
+    106
+   ],
+   "tags": [
+    "bedroom",
+    "toy",
+    "music"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "xylophone",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "jam_jar",
+   "name": "Jam",
+   "set": "home",
+   "size": [
+    72,
+    84
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "sweet"
+   ],
+   "parts": {
+    "emits": "messy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "jam_toast",
+   "name": "Jam toast",
+   "set": "home",
+   "size": [
+    104,
+    62
+   ],
+   "tags": [
+    "kitchen",
+    "food",
+    "sweet",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "kitchen_chair",
+   "name": "Chair",
+   "set": "home",
+   "size": [
+    148,
+    364
+   ],
+   "tags": [
+    "kitchen",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": 0,
+      "y": -168,
+      "pose": "sit"
+     }
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "kitchen_table",
+   "name": "Kitchen table",
+   "set": "home",
+   "size": [
+    354,
+    254
+   ],
+   "tags": [
+    "kitchen",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -171,
+      171,
+      -252
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "milk",
+   "name": "Milk",
+   "set": "home",
+   "size": [
+    68,
+    110
+   ],
+   "tags": [
+    "kitchen",
+    "drink",
+    "pourable"
+   ],
+   "parts": {
+    "drink": true
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "mixing_bowl",
+   "name": "Mixing bowl",
+   "set": "home",
+   "size": [
+    128,
+    62
+   ],
+   "tags": [
+    "kitchen",
+    "dish",
+    "container",
+    "cooking"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -30,
+       -34
+      ],
+      [
+       4,
+       -40
+      ],
+      [
+       30,
+       -32
+      ]
+     ],
+     "accepts": [
+      "food",
+      "baking",
+      "drink"
+     ]
+    },
+    "cook": "mix",
+    "wear": "hat"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "plate",
+   "name": "Plate",
+   "set": "home",
+   "size": [
+    136,
+    24
+   ],
+   "tags": [
+    "kitchen",
+    "dish"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -44,
+      44,
+      -12
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sewing_table",
+   "name": "Sewing table",
+   "set": "home",
+   "size": [
+    300,
+    424
+   ],
+   "tags": [
+    "kitchen",
+    "furniture",
+    "sewing"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "chime"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sink",
+   "name": "Sink",
+   "set": "home",
+   "size": [
+    532,
+    450
+   ],
+   "tags": [
+    "kitchen",
+    "furniture",
+    "water",
+    "wash"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -262,
+      -184,
+      -288
+     ],
+     [
+      20,
+      262,
+      -288
+     ]
+    ],
+    "toggle": {
+     "on": "on"
+    },
+    "source": {
+     "gives": "wet"
+    },
+    "tap": {
+     "sound": "water",
+     "effect": "drips"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "soap",
+   "name": "Soap",
+   "set": "home",
+   "size": [
+    80,
+    48
+   ],
+   "tags": [
+    "kitchen",
+    "wash",
+    "soap"
+   ],
+   "parts": {
+    "emits": "soapy",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "spoon",
+   "name": "Spoon",
+   "set": "home",
+   "size": [
+    104,
+    30
+   ],
+   "tags": [
+    "kitchen",
+    "tool",
+    "spoon"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "ting"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "stool",
+   "name": "Stool",
+   "set": "home",
+   "size": [
+    132,
+    158
+   ],
+   "tags": [
+    "kitchen",
+    "furniture"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -60,
+      60,
+      -156
+     ]
+    ],
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "story_book",
+   "name": "Story book",
+   "set": "home",
+   "size": [
+    124,
+    74
+   ],
+   "tags": [
+    "kitchen",
+    "book",
+    "paper"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "open"
+    }
+   },
+   "states": [
+    "base",
+    "open",
+    "boat",
+    "bear"
+   ]
+  },
+  {
+   "id": "stove",
+   "name": "Stove",
+   "set": "home",
+   "size": [
+    278,
+    294
+   ],
+   "tags": [
+    "kitchen",
+    "furniture",
+    "cooking",
+    "hot"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -130,
+      130,
+      -288
+     ]
+    ],
+    "cook": "bake",
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -120,
+      240,
+      "#ff9a3d"
+     ]
+    },
+    "emits": "warm"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "teapot",
+   "name": "Teapot",
+   "set": "home",
+   "size": [
+    168,
+    112
+   ],
+   "tags": [
+    "kitchen",
+    "dish",
+    "pourable"
+   ],
+   "parts": {
+    "cook": "boil",
+    "tap": {
+     "sound": "clink",
+     "effect": "steam"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "teddy",
+   "name": "Teddy bear",
+   "set": "home",
+   "size": [
+    104,
+    118
+   ],
+   "tags": [
+    "kitchen",
+    "toy",
+    "soft"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "squeak"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "thread_spool",
+   "name": "Thread",
+   "set": "home",
+   "size": [
+    68,
+    66
+   ],
+   "tags": [
+    "kitchen",
+    "fabric",
+    "round"
+   ],
+   "parts": {
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "towel",
+   "name": "Towel",
+   "set": "home",
+   "size": [
+    108,
+    48
+   ],
+   "tags": [
+    "kitchen",
+    "fabric",
+    "towel",
+    "soft"
+   ],
+   "parts": {},
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "umbrella",
+   "name": "Umbrella",
+   "set": "home",
+   "size": [
+    80,
+    204
+   ],
+   "tags": [
+    "kitchen",
+    "toy",
+    "outdoor"
+   ],
+   "parts": {
+    "wear": "hand"
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "wall_shelf",
+   "name": "Shelf",
+   "set": "home",
+   "size": [
+    540,
+    80
+   ],
+   "tags": [
+    "kitchen",
+    "furniture",
+    "wall"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -266,
+      266,
+      -52
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "watering_can",
+   "name": "Watering can",
+   "set": "home",
+   "size": [
+    170,
+    100
+   ],
+   "tags": [
+    "kitchen",
+    "tool",
+    "garden",
+    "water",
+    "pourable"
+   ],
+   "parts": {
+    "source": {
+     "gives": "wet"
+    },
+    "wear": "hand"
+   },
+   "states": [
+    "base"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "priority": 0,
+   "id": "home_bake_bread",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "dough"
+    },
+    "on": {
+     "tag": "hot"
+    }
+   },
+   "then": [
+    {
+     "make": "bread"
+    },
+    {
+     "consume": "item"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_bake_cake",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "home_cake_batter"
+    },
+    "on": {
+     "tag": "hot"
+    }
+   },
+   "then": [
+    {
+     "make": "home_cake"
+    },
+    {
+     "consume": "item"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_berry_on_cake",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_strawberry"
+    },
+    "on": {
+     "id": "home_cake"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "react": "wow"
+    },
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "confetti"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_blanket_yawn",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "blanket"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "yawn"
+    },
+    {
+     "react": "sleepy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_brush_hair",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_hair_brush"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "rustle"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wink"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_brush_teeth",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_toothbrush"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "base"
+    },
+    {
+     "sound": "whisk"
+    },
+    {
+     "effect": "bubbles"
+    },
+    {
+     "react": "silly"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_brush_to_paste",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_toothbrush"
+    },
+    "on": {
+     "id": "home_toothpaste"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "paste"
+    },
+    {
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_bubble_bath",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "soap"
+    },
+    "on": {
+     "id": "home_bathtub"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "bubbles"
+    },
+    {
+     "sound": "bubble"
+    },
+    {
+     "effect": "bubbles"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_cheese_sandwich",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "cheese"
+    },
+    "on": {
+     "id": "bread"
+    }
+   },
+   "then": [
+    {
+     "make": "home_sandwich"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "pop"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_comb_hair",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_comb"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "rustle"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_drain_bath",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "towel"
+    },
+    "on": {
+     "id": "home_bathtub"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "base"
+    },
+    {
+     "sound": "whoosh"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_draw",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_crayons"
+    },
+    "on": {
+     "id": "home_drawing"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "drawn"
+    },
+    {
+     "sound": "rustle"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_feed_bunny",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "id": "home_bunny"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "munch"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_feed_teddy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "id": "teddy"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "munch"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_fill_cocoa",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "cup"
+    },
+    "on": {
+     "id": "home_cocoa_tin"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "cocoa"
+    },
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_fill_kettle",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "cup"
+    },
+    "on": {
+     "id": "home_kettle"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "tea"
+    },
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_fill_milk",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "cup"
+    },
+    "on": {
+     "id": "milk"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "milky"
+    },
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_fill_tea",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "cup"
+    },
+    "on": {
+     "id": "teapot"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "tea"
+    },
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_fry_egg",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "egg"
+    },
+    "on": {
+     "id": "frying_pan"
+    }
+   },
+   "then": [
+    {
+     "make": "fried_egg"
+    },
+    {
+     "consume": "item"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_fry_egg_hob",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "egg"
+    },
+    "on": {
+     "tag": "hot"
+    }
+   },
+   "then": [
+    {
+     "make": "fried_egg"
+    },
+    {
+     "consume": "item"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_fry_pancakes",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "home_cake_batter"
+    },
+    "on": {
+     "id": "frying_pan"
+    }
+   },
+   "then": [
+    {
+     "make": "home_pancakes"
+    },
+    {
+     "consume": "item"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_hug_bunny",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_bunny"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "squeak"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_hug_teddy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "teddy"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "squeak"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_jam_on_bread",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "jam_jar"
+    },
+    "on": {
+     "id": "bread"
+    }
+   },
+   "then": [
+    {
+     "make": "jam_toast"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "pop"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_jam_on_toast",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "jam_jar"
+    },
+    "on": {
+     "id": "home_toast"
+    }
+   },
+   "then": [
+    {
+     "make": "jam_toast"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "pop"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_juice_freezes",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_juice"
+    },
+    "on": {
+     "id": "fridge"
+    }
+   },
+   "then": [
+    {
+     "make": "home_ice_lolly"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "snow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_make_soup",
+   "when": {
+    "do": "cook",
+    "item": {
+     "tag": "vegetable"
+    },
+    "on": {
+     "id": "home_soup_pot"
+    }
+   },
+   "then": [
+    {
+     "make": "home_soup"
+    },
+    {
+     "consume": "item"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_mix_batter",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "egg"
+    },
+    "on": {
+     "id": "mixing_bowl"
+    }
+   },
+   "then": [
+    {
+     "make": "home_cake_batter"
+    },
+    {
+     "consume": "item"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_mix_juice",
+   "when": {
+    "do": "cook",
+    "item": {
+     "tag": "fruit"
+    },
+    "on": {
+     "id": "mixing_bowl"
+    }
+   },
+   "then": [
+    {
+     "make": "home_juice"
+    },
+    {
+     "consume": "item"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_paper_under",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_drawing"
+    },
+    "on": {
+     "id": "home_crayons"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "drawn"
+    },
+    {
+     "sound": "rustle"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_paste_on_brush",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_toothpaste"
+    },
+    "on": {
+     "id": "home_toothbrush"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "paste"
+    },
+    {
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_pillow_yawn",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_pillow"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "yawn"
+    },
+    {
+     "react": "sleepy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_pour_cocoa",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_cocoa_tin"
+    },
+    "on": {
+     "tag": "cup"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "cocoa"
+    },
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_pour_kettle",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_kettle"
+    },
+    "on": {
+     "tag": "cup"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "tea"
+    },
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_pour_milk",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "milk"
+    },
+    "on": {
+     "tag": "cup"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "milky"
+    },
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_pour_tea",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "teapot"
+    },
+    "on": {
+     "tag": "cup"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "tea"
+    },
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "drips"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_royal_horse",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_toy_crown"
+    },
+    "on": {
+     "id": "home_rocking_horse"
+    }
+   },
+   "then": [
+    {
+     "sound": "jingle"
+    },
+    {
+     "effect": "confetti"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_soap_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "soap"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "set": "on",
+     "quality": "soapy"
+    },
+    {
+     "sound": "bubble"
+    },
+    {
+     "effect": "bubbles"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_sponge_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_sponge"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "set": "on",
+     "quality": "soapy"
+    },
+    {
+     "sound": "squeak"
+    },
+    {
+     "effect": "bubbles"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_spoon_dish",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "spoon"
+    },
+    "on": {
+     "tag": "dish"
+    }
+   },
+   "then": [
+    {
+     "sound": "china"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_spoon_drum",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "spoon"
+    },
+    "on": {
+     "id": "home_drum"
+    }
+   },
+   "then": [
+    {
+     "sound": "drum"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_spoon_pot",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "spoon"
+    },
+    "on": {
+     "tag": "cooking"
+    }
+   },
+   "then": [
+    {
+     "sound": "whisk"
+    },
+    {
+     "effect": "steam"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_story_time",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "book"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "paper"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_toast_bread",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "bread"
+    },
+    "on": {
+     "id": "home_toaster"
+    }
+   },
+   "then": [
+    {
+     "make": "home_toast"
+    },
+    {
+     "consume": "item"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_toast_in_jam",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_toast"
+    },
+    "on": {
+     "id": "jam_jar"
+    }
+   },
+   "then": [
+    {
+     "make": "jam_toast"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "pop"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_towel_dry",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "towel"
+    },
+    "on": {
+     "quality": "wet"
+    }
+   },
+   "then": [
+    {
+     "set": "on",
+     "quality": "wet",
+     "to": 0
+    },
+    {
+     "sound": "cloth"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_toy_splash",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "toy"
+    },
+    "on": {
+     "id": "home_bathtub"
+    }
+   },
+   "then": [
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_tune",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "music"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "music"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_wake_up",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "home_alarm_clock"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "bell"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_wash_cloth",
+   "when": {
+    "do": "cook",
+    "item": {
+     "tag": "fabric"
+    },
+    "on": {
+     "id": "home_washing_machine"
+    }
+   },
+   "then": [
+    {
+     "set": "item",
+     "quality": "messy",
+     "to": 0
+    },
+    {
+     "set": "item",
+     "quality": "soapy"
+    },
+    {
+     "effect": "bubbles"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_wash_dish",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "dish"
+    },
+    "on": {
+     "tag": "water"
+    }
+   },
+   "then": [
+    {
+     "set": "item",
+     "quality": "soapy"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "bubbles"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_wash_messy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "quality": "messy"
+    },
+    "on": {
+     "tag": "water"
+    }
+   },
+   "then": [
+    {
+     "set": "item",
+     "quality": "messy",
+     "to": 0
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_wash_sock",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "home_sock"
+    },
+    "on": {
+     "id": "home_washing_machine"
+    }
+   },
+   "then": [
+    {
+     "make": "home_sock_puppet"
+    },
+    {
+     "consume": "item"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "home_wash_toy",
+   "when": {
+    "do": "cook",
+    "item": {
+     "tag": "toy"
+    },
+    "on": {
+     "id": "home_washing_machine"
+    }
+   },
+   "then": [
+    {
+     "set": "item",
+     "quality": "soapy"
+    },
+    {
+     "effect": "bubbles"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  }
+ ],
+ "pieces": [],
+ "cast": [
+  {
+   "id": "tumble",
+   "name": "Tumble",
+   "size": "child",
+   "head": "otter",
+   "skin": "#c28d68",
+   "face": "giggle",
+   "outfit": "tee_shorts",
+   "outfitColor": "#8fb066",
+   "shoes": "slippers"
+  }
+ ],
+ "ui": [],
+ "frames": {
+  "item/apple/base": {
+   "x": -46.667,
+   "y": -93.333,
+   "w": 93.333,
+   "h": 94.667,
+   "sheet": "home-3"
+  },
+  "item/ball/base": {
+   "x": -43.333,
+   "y": -85.333,
+   "w": 86.667,
+   "h": 86.667,
+   "sheet": "home-3"
+  },
+  "item/blanket/base": {
+   "x": -67.667,
+   "y": -61.667,
+   "w": 135.333,
+   "h": 63.333,
+   "sheet": "home-2"
+  },
+  "item/bread/base": {
+   "x": -65.333,
+   "y": -70.667,
+   "w": 130.667,
+   "h": 74,
+   "sheet": "home-2"
+  },
+  "item/cardboard_box/base": {
+   "x": -83.333,
+   "y": -91.333,
+   "w": 166.667,
+   "h": 92.667,
+   "sheet": "home-2"
+  },
+  "item/cardboard_box/base/front": {
+   "x": -61.333,
+   "y": -69.333,
+   "w": 122.667,
+   "h": 70.667,
+   "sheet": "home-3"
+  },
+  "item/carrot/base": {
+   "x": -64.667,
+   "y": -69.333,
+   "w": 138.667,
+   "h": 68.667,
+   "sheet": "home-2"
+  },
+  "item/cheese/base": {
+   "x": -53.333,
+   "y": -71.333,
+   "w": 106.667,
+   "h": 72.667,
+   "sheet": "home-3"
+  },
+  "item/cup/base": {
+   "x": -35.333,
+   "y": -70.667,
+   "w": 93.333,
+   "h": 72,
+   "sheet": "home-3"
+  },
+  "item/cup/cocoa": {
+   "x": -35.333,
+   "y": -70.667,
+   "w": 93.333,
+   "h": 72,
+   "sheet": "home-3"
+  },
+  "item/cup/milky": {
+   "x": -35.333,
+   "y": -70.667,
+   "w": 93.333,
+   "h": 72,
+   "sheet": "home-3"
+  },
+  "item/cup/tea": {
+   "x": -35.333,
+   "y": -70.667,
+   "w": 93.333,
+   "h": 72,
+   "sheet": "home-3"
+  },
+  "item/dough/base": {
+   "x": -52.667,
+   "y": -58.667,
+   "w": 106.667,
+   "h": 62,
+   "sheet": "home-3"
+  },
+  "item/egg/base": {
+   "x": -29.333,
+   "y": -57.333,
+   "w": 58.667,
+   "h": 58.667,
+   "sheet": "home-0"
+  },
+  "item/firefly_jar/base": {
+   "x": -37.333,
+   "y": -97.333,
+   "w": 74.667,
+   "h": 98.667,
+   "sheet": "home-3"
+  },
+  "item/floor_lamp/base": {
+   "x": -94.333,
+   "y": -617.333,
+   "w": 188.667,
+   "h": 627.333,
+   "sheet": "home-0"
+  },
+  "item/floor_lamp/on": {
+   "x": -94.333,
+   "y": -617.333,
+   "w": 188.667,
+   "h": 627.333,
+   "sheet": "home-0"
+  },
+  "item/flour/base": {
+   "x": -44,
+   "y": -87.333,
+   "w": 88,
+   "h": 88.667,
+   "sheet": "home-3"
+  },
+  "item/flower_pot/base": {
+   "x": -49.333,
+   "y": -73.333,
+   "w": 98.667,
+   "h": 74.667,
+   "sheet": "home-3"
+  },
+  "item/flower_pot/bloom": {
+   "x": -64.667,
+   "y": -260.667,
+   "w": 129.333,
+   "h": 262,
+   "sheet": "home-2"
+  },
+  "item/flower_pot/leaves": {
+   "x": -49.333,
+   "y": -157.333,
+   "w": 98.667,
+   "h": 158.667,
+   "sheet": "home-2"
+  },
+  "item/flower_pot/sprout": {
+   "x": -49.333,
+   "y": -104.667,
+   "w": 98.667,
+   "h": 106,
+   "sheet": "home-3"
+  },
+  "item/fridge/base": {
+   "x": -161.667,
+   "y": -555.333,
+   "w": 323.333,
+   "h": 584,
+   "sheet": "home-0"
+  },
+  "item/fridge/open": {
+   "x": -218.333,
+   "y": -555.333,
+   "w": 380,
+   "h": 584,
+   "sheet": "home-0"
+  },
+  "item/fried_egg/base": {
+   "x": -52.667,
+   "y": -43.333,
+   "w": 103.333,
+   "h": 44.667,
+   "sheet": "home-0"
+  },
+  "item/frying_pan/base": {
+   "x": -59.333,
+   "y": -44.667,
+   "w": 170,
+   "h": 46,
+   "sheet": "home-0"
+  },
+  "item/home_alarm_clock/base": {
+   "x": -53.667,
+   "y": -117.333,
+   "w": 107.333,
+   "h": 122,
+   "sheet": "home-3"
+  },
+  "item/home_banana/base": {
+   "x": -60,
+   "y": -64.667,
+   "w": 119.333,
+   "h": 72.667,
+   "sheet": "home-1"
+  },
+  "item/home_banana/bitten": {
+   "x": -55.333,
+   "y": -59.333,
+   "w": 119.333,
+   "h": 64.667,
+   "sheet": "home-3"
+  },
+  "item/home_bath_frog/base": {
+   "x": -57.333,
+   "y": -95.333,
+   "w": 114.667,
+   "h": 100,
+   "sheet": "home-3"
+  },
+  "item/home_bath_mat/base": {
+   "x": -131.333,
+   "y": -61.667,
+   "w": 262.667,
+   "h": 63.333,
+   "sheet": "home-0"
+  },
+  "item/home_bathtub/base": {
+   "x": -251.667,
+   "y": -268.333,
+   "w": 503.333,
+   "h": 284.667,
+   "sheet": "home-1"
+  },
+  "item/home_bathtub/base/front": {
+   "x": -263.667,
+   "y": -189.667,
+   "w": 527.333,
+   "h": 151.333,
+   "sheet": "home-0"
+  },
+  "item/home_bathtub/bubbles": {
+   "x": -251.667,
+   "y": -268.333,
+   "w": 503.333,
+   "h": 284.667,
+   "sheet": "home-1"
+  },
+  "item/home_bathtub/bubbles/front": {
+   "x": -263.667,
+   "y": -205,
+   "w": 527.333,
+   "h": 166.667,
+   "sheet": "home-0"
+  },
+  "item/home_bathtub/on": {
+   "x": -251.667,
+   "y": -268.333,
+   "w": 503.333,
+   "h": 284.667,
+   "sheet": "home-1"
+  },
+  "item/home_bathtub/on/front": {
+   "x": -263.667,
+   "y": -189.667,
+   "w": 527.333,
+   "h": 151.333,
+   "sheet": "home-0"
+  },
+  "item/home_bed/base": {
+   "x": -264.667,
+   "y": -299.333,
+   "w": 529.333,
+   "h": 304,
+   "sheet": "home-1"
+  },
+  "item/home_bed/base/front": {
+   "x": -241.333,
+   "y": -199.333,
+   "w": 502,
+   "h": 198.667,
+   "sheet": "home-1"
+  },
+  "item/home_bedside_table/base": {
+   "x": -78.333,
+   "y": -153.333,
+   "w": 156.667,
+   "h": 160.667,
+   "sheet": "home-2"
+  },
+  "item/home_block/base": {
+   "x": -49.333,
+   "y": -91.333,
+   "w": 98.667,
+   "h": 96,
+   "sheet": "home-3"
+  },
+  "item/home_bookcase/base": {
+   "x": -141.667,
+   "y": -345.667,
+   "w": 283.333,
+   "h": 356,
+   "sheet": "home-2"
+  },
+  "item/home_bubble_pot/base": {
+   "x": -47,
+   "y": -164.333,
+   "w": 103.333,
+   "h": 168,
+   "sheet": "home-1"
+  },
+  "item/home_bucket/base": {
+   "x": -58,
+   "y": -122.667,
+   "w": 116,
+   "h": 128,
+   "sheet": "home-3"
+  },
+  "item/home_bunk_bed/base": {
+   "x": -266.667,
+   "y": -507.333,
+   "w": 533.333,
+   "h": 512,
+   "sheet": "home-1"
+  },
+  "item/home_bunk_bed/base/front": {
+   "x": -233.333,
+   "y": -397.333,
+   "w": 474.667,
+   "h": 396.667,
+   "sheet": "home-2"
+  },
+  "item/home_bunny/base": {
+   "x": -43.667,
+   "y": -151.667,
+   "w": 87.333,
+   "h": 156,
+   "sheet": "home-2"
+  },
+  "item/home_cake/base": {
+   "x": -71.667,
+   "y": -102.333,
+   "w": 143.333,
+   "h": 108.667,
+   "sheet": "home-2"
+  },
+  "item/home_cake/bitten": {
+   "x": -71.667,
+   "y": -94.333,
+   "w": 143.333,
+   "h": 110,
+   "sheet": "home-2"
+  },
+  "item/home_cake_batter/base": {
+   "x": -61.333,
+   "y": -99.333,
+   "w": 122.667,
+   "h": 104.667,
+   "sheet": "home-3"
+  },
+  "item/home_cocoa_tin/base": {
+   "x": -39.333,
+   "y": -105.667,
+   "w": 78.667,
+   "h": 109.333,
+   "sheet": "home-2"
+  },
+  "item/home_comb/base": {
+   "x": -61.667,
+   "y": -63.333,
+   "w": 123.333,
+   "h": 66,
+   "sheet": "home-3"
+  },
+  "item/home_cookie/base": {
+   "x": -37.333,
+   "y": -69.333,
+   "w": 74.667,
+   "h": 66.667,
+   "sheet": "home-3"
+  },
+  "item/home_cookie/bitten": {
+   "x": -35.333,
+   "y": -69.333,
+   "w": 77.333,
+   "h": 67.333,
+   "sheet": "home-3"
+  },
+  "item/home_cookie_jar/base": {
+   "x": -55.333,
+   "y": -137.667,
+   "w": 110.667,
+   "h": 143.333,
+   "sheet": "home-2"
+  },
+  "item/home_crayons/base": {
+   "x": -47.333,
+   "y": -102.667,
+   "w": 94.667,
+   "h": 107.333,
+   "sheet": "home-3"
+  },
+  "item/home_drawing/base": {
+   "x": -67.667,
+   "y": -97.333,
+   "w": 135.333,
+   "h": 102,
+   "sheet": "home-3"
+  },
+  "item/home_drawing/drawn": {
+   "x": -67.667,
+   "y": -97.333,
+   "w": 135.333,
+   "h": 102,
+   "sheet": "home-3"
+  },
+  "item/home_drum/base": {
+   "x": -62.667,
+   "y": -126.667,
+   "w": 125.333,
+   "h": 133.333,
+   "sheet": "home-3"
+  },
+  "item/home_frog_stool/base": {
+   "x": -82,
+   "y": -117.667,
+   "w": 164,
+   "h": 124,
+   "sheet": "home-2"
+  },
+  "item/home_fruit_bowl/base": {
+   "x": -85.667,
+   "y": -80.667,
+   "w": 171.333,
+   "h": 88,
+   "sheet": "home-1"
+  },
+  "item/home_fruit_bowl/base/front": {
+   "x": -87.667,
+   "y": -67.333,
+   "w": 175.333,
+   "h": 66.667,
+   "sheet": "home-0"
+  },
+  "item/home_hair_brush/base": {
+   "x": -71.333,
+   "y": -69,
+   "w": 146.667,
+   "h": 72.667,
+   "sheet": "home-2"
+  },
+  "item/home_ice_lolly/base": {
+   "x": -33.667,
+   "y": -129.333,
+   "w": 67.333,
+   "h": 133.333,
+   "sheet": "home-0"
+  },
+  "item/home_ice_lolly/bitten": {
+   "x": -33.667,
+   "y": -127.333,
+   "w": 67.333,
+   "h": 131.333,
+   "sheet": "home-0"
+  },
+  "item/home_juice/base": {
+   "x": -44.333,
+   "y": -140,
+   "w": 80.667,
+   "h": 142.667,
+   "sheet": "home-2"
+  },
+  "item/home_kettle/base": {
+   "x": -59,
+   "y": -120.333,
+   "w": 144.667,
+   "h": 126.667,
+   "sheet": "home-2"
+  },
+  "item/home_laundry_basket/base": {
+   "x": -95,
+   "y": -181,
+   "w": 190,
+   "h": 190.667,
+   "sheet": "home-2"
+  },
+  "item/home_laundry_basket/base/front": {
+   "x": -101.667,
+   "y": -153.667,
+   "w": 203.333,
+   "h": 153.333,
+   "sheet": "home-2"
+  },
+  "item/home_mirror_cupboard/base": {
+   "x": -101.333,
+   "y": -201.667,
+   "w": 202.667,
+   "h": 199.333,
+   "sheet": "home-2"
+  },
+  "item/home_mirror_cupboard/open": {
+   "x": -101.333,
+   "y": -201.667,
+   "w": 254.667,
+   "h": 199.333,
+   "sheet": "home-1"
+  },
+  "item/home_mobile/base": {
+   "x": -95.667,
+   "y": -202.333,
+   "w": 186.667,
+   "h": 162,
+   "sheet": "home-2"
+  },
+  "item/home_music_box/base": {
+   "x": -63,
+   "y": -93.333,
+   "w": 138.667,
+   "h": 98.667,
+   "sheet": "home-2"
+  },
+  "item/home_music_box/open": {
+   "x": -63,
+   "y": -131.333,
+   "w": 138.667,
+   "h": 136.667,
+   "sheet": "home-3"
+  },
+  "item/home_night_light/base": {
+   "x": -47.333,
+   "y": -134,
+   "w": 96.667,
+   "h": 137.333,
+   "sheet": "home-3"
+  },
+  "item/home_night_light/on": {
+   "x": -124.667,
+   "y": -194.667,
+   "w": 249.333,
+   "h": 249.333,
+   "sheet": "home-2"
+  },
+  "item/home_nightcap/base": {
+   "x": -67.333,
+   "y": -91.667,
+   "w": 164,
+   "h": 93.333,
+   "sheet": "home-2"
+  },
+  "item/home_oven_mitt/base": {
+   "x": -51,
+   "y": -107.333,
+   "w": 116,
+   "h": 110,
+   "sheet": "home-3"
+  },
+  "item/home_pancakes/base": {
+   "x": -59.333,
+   "y": -65.333,
+   "w": 118.667,
+   "h": 70,
+   "sheet": "home-3"
+  },
+  "item/home_pancakes/bitten": {
+   "x": -59.333,
+   "y": -43.333,
+   "w": 118.667,
+   "h": 48,
+   "sheet": "home-1"
+  },
+  "item/home_pear/base": {
+   "x": -44.333,
+   "y": -108.667,
+   "w": 88.667,
+   "h": 110,
+   "sheet": "home-3"
+  },
+  "item/home_picture/base": {
+   "x": -73.333,
+   "y": -156.333,
+   "w": 157.333,
+   "h": 160.667,
+   "sheet": "home-2"
+  },
+  "item/home_pillow/base": {
+   "x": -70,
+   "y": -73.333,
+   "w": 140,
+   "h": 78,
+   "sheet": "home-2"
+  },
+  "item/home_ring_stack/base": {
+   "x": -59.333,
+   "y": -147.333,
+   "w": 118.667,
+   "h": 152.667,
+   "sheet": "home-2"
+  },
+  "item/home_robot/base": {
+   "x": -62.333,
+   "y": -168.667,
+   "w": 128,
+   "h": 173.333,
+   "sheet": "home-2"
+  },
+  "item/home_rocking_horse/base": {
+   "x": -121.667,
+   "y": -259.333,
+   "w": 243.333,
+   "h": 268,
+   "sheet": "home-1"
+  },
+  "item/home_rubber_duck/base": {
+   "x": -47.333,
+   "y": -102,
+   "w": 110.667,
+   "h": 105.333,
+   "sheet": "home-3"
+  },
+  "item/home_sandwich/base": {
+   "x": -59.333,
+   "y": -71.333,
+   "w": 118.667,
+   "h": 76,
+   "sheet": "home-3"
+  },
+  "item/home_sandwich/bitten": {
+   "x": -59.333,
+   "y": -72,
+   "w": 118.667,
+   "h": 76.667,
+   "sheet": "home-3"
+  },
+  "item/home_scales/base": {
+   "x": -80,
+   "y": -51.333,
+   "w": 160,
+   "h": 56.667,
+   "sheet": "home-0"
+  },
+  "item/home_shampoo/base": {
+   "x": -38.333,
+   "y": -137.667,
+   "w": 76.667,
+   "h": 141.333,
+   "sheet": "home-3"
+  },
+  "item/home_shower_cap/base": {
+   "x": -79.333,
+   "y": -89.667,
+   "w": 158.667,
+   "h": 94.667,
+   "sheet": "home-2"
+  },
+  "item/home_slippers/base": {
+   "x": -74.667,
+   "y": -64,
+   "w": 141.333,
+   "h": 68.667,
+   "sheet": "home-2"
+  },
+  "item/home_sock/base": {
+   "x": -38,
+   "y": -103.333,
+   "w": 82.667,
+   "h": 106.667,
+   "sheet": "home-3"
+  },
+  "item/home_sock_puppet/base": {
+   "x": -38.333,
+   "y": -145,
+   "w": 80,
+   "h": 148.667,
+   "sheet": "home-0"
+  },
+  "item/home_soup/base": {
+   "x": -62.667,
+   "y": -114.667,
+   "w": 129.333,
+   "h": 120,
+   "sheet": "home-3"
+  },
+  "item/home_soup_pot/base": {
+   "x": -87,
+   "y": -93.667,
+   "w": 174,
+   "h": 101.333,
+   "sheet": "home-2"
+  },
+  "item/home_spinning_top/base": {
+   "x": -47.333,
+   "y": -114.667,
+   "w": 94.667,
+   "h": 117.333,
+   "sheet": "home-3"
+  },
+  "item/home_sponge/base": {
+   "x": -49,
+   "y": -61.333,
+   "w": 98,
+   "h": 64.667,
+   "sheet": "home-3"
+  },
+  "item/home_star_glasses/base": {
+   "x": -69.667,
+   "y": -69.667,
+   "w": 139.333,
+   "h": 64.667,
+   "sheet": "home-2"
+  },
+  "item/home_star_lamp/base": {
+   "x": -47.333,
+   "y": -107.333,
+   "w": 94.667,
+   "h": 112,
+   "sheet": "home-3"
+  },
+  "item/home_star_lamp/on": {
+   "x": -124.667,
+   "y": -200.667,
+   "w": 249.333,
+   "h": 249.333,
+   "sheet": "home-2"
+  },
+  "item/home_strawberry/base": {
+   "x": -38,
+   "y": -80.667,
+   "w": 76,
+   "h": 78,
+   "sheet": "home-3"
+  },
+  "item/home_toast/base": {
+   "x": -52.667,
+   "y": -68,
+   "w": 105.333,
+   "h": 69.333,
+   "sheet": "home-3"
+  },
+  "item/home_toast/bitten": {
+   "x": -52.667,
+   "y": -68,
+   "w": 90,
+   "h": 69.333,
+   "sheet": "home-2"
+  },
+  "item/home_toaster/base": {
+   "x": -72,
+   "y": -95.667,
+   "w": 169.333,
+   "h": 102,
+   "sheet": "home-2"
+  },
+  "item/home_toaster/base/front": {
+   "x": -71.333,
+   "y": -95.667,
+   "w": 142.667,
+   "h": 87.333,
+   "sheet": "home-2"
+  },
+  "item/home_tooth_mug/base": {
+   "x": -39.333,
+   "y": -139.333,
+   "w": 76.667,
+   "h": 142,
+   "sheet": "home-3"
+  },
+  "item/home_toothbrush/base": {
+   "x": -73,
+   "y": -57.667,
+   "w": 148.667,
+   "h": 60.667,
+   "sheet": "home-1"
+  },
+  "item/home_toothbrush/paste": {
+   "x": -73,
+   "y": -75.667,
+   "w": 152.667,
+   "h": 78.667,
+   "sheet": "home-1"
+  },
+  "item/home_toothpaste/base": {
+   "x": -35.333,
+   "y": -123.333,
+   "w": 70.667,
+   "h": 126,
+   "sheet": "home-0"
+  },
+  "item/home_towel_rail/base": {
+   "x": -131.333,
+   "y": -29.333,
+   "w": 262.667,
+   "h": 30.667,
+   "sheet": "home-0"
+  },
+  "item/home_towel_stack/base": {
+   "x": -71.333,
+   "y": -101.667,
+   "w": 142.667,
+   "h": 107.333,
+   "sheet": "home-2"
+  },
+  "item/home_toy_boat/base": {
+   "x": -75.333,
+   "y": -141,
+   "w": 150.667,
+   "h": 145.333,
+   "sheet": "home-2"
+  },
+  "item/home_toy_chest/base": {
+   "x": -112.667,
+   "y": -157.333,
+   "w": 225.333,
+   "h": 167.333,
+   "sheet": "home-2"
+  },
+  "item/home_toy_chest/open": {
+   "x": -112.667,
+   "y": -199.333,
+   "w": 225.333,
+   "h": 209.333,
+   "sheet": "home-2"
+  },
+  "item/home_toy_chest/open/front": {
+   "x": -101.333,
+   "y": -109.333,
+   "w": 202.667,
+   "h": 106.667,
+   "sheet": "home-0"
+  },
+  "item/home_toy_crown/base": {
+   "x": -67.667,
+   "y": -105.333,
+   "w": 135.333,
+   "h": 108.667,
+   "sheet": "home-3"
+  },
+  "item/home_toy_train/base": {
+   "x": -99,
+   "y": -141.667,
+   "w": 228.667,
+   "h": 147.333,
+   "sheet": "home-2"
+  },
+  "item/home_wardrobe/base": {
+   "x": -148.333,
+   "y": -488.667,
+   "w": 296.667,
+   "h": 502.667,
+   "sheet": "home-2"
+  },
+  "item/home_wardrobe/open": {
+   "x": -165.667,
+   "y": -488.667,
+   "w": 331.333,
+   "h": 502.667,
+   "sheet": "home-1"
+  },
+  "item/home_washbasin/base": {
+   "x": -113.667,
+   "y": -249,
+   "w": 227.333,
+   "h": 258.667,
+   "sheet": "home-2"
+  },
+  "item/home_washbasin/on": {
+   "x": -113.667,
+   "y": -249,
+   "w": 227.333,
+   "h": 258.667,
+   "sheet": "home-2"
+  },
+  "item/home_washing_machine/base": {
+   "x": -124,
+   "y": -271.333,
+   "w": 248,
+   "h": 283.333,
+   "sheet": "home-1"
+  },
+  "item/home_washing_machine/open": {
+   "x": -149.333,
+   "y": -271.333,
+   "w": 273.333,
+   "h": 283.333,
+   "sheet": "home-0"
+  },
+  "item/home_xylophone/base": {
+   "x": -91.333,
+   "y": -119.333,
+   "w": 182.667,
+   "h": 124.667,
+   "sheet": "home-0"
+  },
+  "item/jam_jar/base": {
+   "x": -39.333,
+   "y": -80.667,
+   "w": 78.667,
+   "h": 82,
+   "sheet": "home-2"
+  },
+  "item/jam_toast/base": {
+   "x": -52.667,
+   "y": -68,
+   "w": 105.333,
+   "h": 69.333,
+   "sheet": "home-3"
+  },
+  "item/kitchen_chair/base": {
+   "x": -87.667,
+   "y": -365.667,
+   "w": 175.333,
+   "h": 376,
+   "sheet": "home-0"
+  },
+  "item/kitchen_table/base": {
+   "x": -193,
+   "y": -255.333,
+   "w": 384,
+   "h": 262,
+   "sheet": "home-1"
+  },
+  "item/milk/base": {
+   "x": -31.333,
+   "y": -101.333,
+   "w": 62.667,
+   "h": 102.667,
+   "sheet": "home-0"
+  },
+  "item/mixing_bowl/base": {
+   "x": -63.333,
+   "y": -60.667,
+   "w": 126.667,
+   "h": 62,
+   "sheet": "home-2"
+  },
+  "item/mixing_bowl/base/front": {
+   "x": -63.333,
+   "y": -49.333,
+   "w": 126.667,
+   "h": 50.667,
+   "sheet": "home-0"
+  },
+  "item/plate/base": {
+   "x": -67.667,
+   "y": -24.333,
+   "w": 135.333,
+   "h": 28.667,
+   "sheet": "home-0"
+  },
+  "item/sewing_table/base": {
+   "x": -171.667,
+   "y": -429.667,
+   "w": 343.333,
+   "h": 444.667,
+   "sheet": "home-0"
+  },
+  "item/sink/base": {
+   "x": -271.333,
+   "y": -447.333,
+   "w": 570.667,
+   "h": 480,
+   "sheet": "home-1"
+  },
+  "item/sink/on": {
+   "x": -271.333,
+   "y": -447.333,
+   "w": 570.667,
+   "h": 480,
+   "sheet": "home-0"
+  },
+  "item/soap/base": {
+   "x": -39.333,
+   "y": -51.333,
+   "w": 78.667,
+   "h": 52.667,
+   "sheet": "home-0"
+  },
+  "item/spoon/base": {
+   "x": -56.667,
+   "y": -28.667,
+   "w": 112,
+   "h": 31.333,
+   "sheet": "home-0"
+  },
+  "item/stool/base": {
+   "x": -72.333,
+   "y": -159.667,
+   "w": 144.667,
+   "h": 168,
+   "sheet": "home-2"
+  },
+  "item/story_book/base": {
+   "x": -49.333,
+   "y": -71.333,
+   "w": 98.667,
+   "h": 72.667,
+   "sheet": "home-3"
+  },
+  "item/story_book/bear": {
+   "x": -65.333,
+   "y": -72.667,
+   "w": 130.667,
+   "h": 70,
+   "sheet": "home-3"
+  },
+  "item/story_book/boat": {
+   "x": -65.333,
+   "y": -72.667,
+   "w": 130.667,
+   "h": 70,
+   "sheet": "home-3"
+  },
+  "item/story_book/open": {
+   "x": -65.333,
+   "y": -72.667,
+   "w": 130.667,
+   "h": 70,
+   "sheet": "home-3"
+  },
+  "item/stove/base": {
+   "x": -151,
+   "y": -295.333,
+   "w": 324,
+   "h": 326,
+   "sheet": "home-2"
+  },
+  "item/stove/on": {
+   "x": -151,
+   "y": -295.333,
+   "w": 324,
+   "h": 326,
+   "sheet": "home-2"
+  },
+  "item/teapot/base": {
+   "x": -97.333,
+   "y": -104.667,
+   "w": 186.667,
+   "h": 107.333,
+   "sheet": "home-0"
+  },
+  "item/teddy/base": {
+   "x": -51.333,
+   "y": -117.333,
+   "w": 102.667,
+   "h": 122,
+   "sheet": "home-3"
+  },
+  "item/thread_spool/base": {
+   "x": -28.667,
+   "y": -61.333,
+   "w": 57.333,
+   "h": 64,
+   "sheet": "home-0"
+  },
+  "item/towel/base": {
+   "x": -53.333,
+   "y": -47.333,
+   "w": 106.667,
+   "h": 48.667,
+   "sheet": "home-1"
+  },
+  "item/umbrella/base": {
+   "x": -26.667,
+   "y": -206,
+   "w": 53.333,
+   "h": 220.667,
+   "sheet": "home-0"
+  },
+  "item/umbrella/open": {
+   "x": -151.333,
+   "y": -396.667,
+   "w": 302.667,
+   "h": 421.333,
+   "sheet": "home-0"
+  },
+  "item/wall_shelf/base": {
+   "x": -271.333,
+   "y": -55.333,
+   "w": 555.333,
+   "h": 82.667,
+   "sheet": "home-0"
+  },
+  "item/watering_can/base": {
+   "x": -86.667,
+   "y": -98.333,
+   "w": 126,
+   "h": 100,
+   "sheet": "home-3"
+  }
+ },
+ "sheets": {
+  "home": [
+   {
+    "name": "home-0",
+    "image": "home-0.webp",
+    "data": "home-0.json",
+    "w": 2042,
+    "h": 2045
+   },
+   {
+    "name": "home-1",
+    "image": "home-1.webp",
+    "data": "home-1.json",
+    "w": 2036,
+    "h": 2045
+   },
+   {
+    "name": "home-2",
+    "image": "home-2.webp",
+    "data": "home-2.json",
+    "w": 2043,
+    "h": 2048
+   },
+   {
+    "name": "home-3",
+    "image": "home-3.webp",
+    "data": "home-3.json",
+    "w": 1992,
+    "h": 695
+   }
+  ]
+ }
+}

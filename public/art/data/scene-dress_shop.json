@@ -1,0 +1,285 @@
+{
+ "format": 1,
+ "set": "shop",
+ "scenes": [
+  {
+   "id": "dress_shop",
+   "name": "Dress shop",
+   "width": 2800,
+   "sets": [
+    "shop"
+   ],
+   "theme": "day",
+   "place": [
+    {
+     "item": "shop_booth",
+     "x": 180,
+     "y": 936
+    },
+    {
+     "item": "shop_mirror",
+     "x": 660,
+     "y": 944
+    },
+    {
+     "item": "shop_rail",
+     "x": 990,
+     "y": 962,
+     "has": [
+      "shop_frock",
+      "shop_dungarees",
+      "shop_jumper",
+      "shop_coat"
+     ]
+    },
+    {
+     "item": "shop_form",
+     "x": 1360,
+     "y": 968
+    },
+    {
+     "item": "shop_hat_stand",
+     "x": 1610,
+     "y": 956,
+     "has": [
+      "shop_beret",
+      "shop_boater"
+     ]
+    },
+    {
+     "item": "shop_counter",
+     "x": 1960,
+     "y": 1000
+    },
+    {
+     "item": "shop_roll_rack",
+     "x": 2010,
+     "y": 600
+    },
+    {
+     "item": "shop_sewing_desk",
+     "x": 2375,
+     "y": 1010
+    },
+    {
+     "item": "shop_shoe_shelf",
+     "x": 2660,
+     "y": 990
+    },
+    {
+     "item": "shop_till",
+     "x": 1850,
+     "y": 738
+    },
+    {
+     "item": "shop_bell",
+     "x": 1996,
+     "y": 738
+    },
+    {
+     "item": "shop_purse",
+     "x": 2110,
+     "y": 738
+    },
+    {
+     "item": "shop_roll_berry",
+     "x": 1940,
+     "y": 298
+    },
+    {
+     "item": "shop_roll_blue",
+     "x": 1930,
+     "y": 434
+    },
+    {
+     "item": "shop_roll_gold",
+     "x": 2070,
+     "y": 570
+    },
+    {
+     "item": "shop_lamp",
+     "x": 2095,
+     "y": 434,
+     "state": "on"
+    },
+    {
+     "item": "shop_scissors",
+     "x": 2475,
+     "y": 788
+    },
+    {
+     "item": "shop_frog_boots",
+     "x": 2660,
+     "y": 606
+    },
+    {
+     "item": "shop_red_boots",
+     "x": 2660,
+     "y": 738
+    },
+    {
+     "item": "shop_ballet_shoes",
+     "x": 2660,
+     "y": 850
+    },
+    {
+     "item": "shop_trunk",
+     "x": 870,
+     "y": 1112,
+     "has": [
+      "shop_mask",
+      "shop_crown",
+      "shop_wings",
+      "shop_boa",
+      "shop_shades"
+     ]
+    },
+    {
+     "item": "shop_handbag",
+     "x": 1500,
+     "y": 1120
+    },
+    {
+     "item": "shop_wand",
+     "x": 1100,
+     "y": 1126
+    },
+    {
+     "item": "shop_hat_box",
+     "x": 1290,
+     "y": 1110
+    },
+    {
+     "item": "shop_button_jar",
+     "x": 2150,
+     "y": 1108
+    },
+    {
+     "item": "shop_stool",
+     "x": 2420,
+     "y": 1136
+    },
+    {
+     "item": "shop_pins",
+     "x": 2420,
+     "y": 1014
+    },
+    {
+     "item": "shop_plant",
+     "x": 2735,
+     "y": 1140
+    }
+   ],
+   "dolls": [
+    "posy"
+   ],
+   "lights": [
+    [
+     430,
+     250,
+     430,
+     "#ffd998"
+    ],
+    [
+     1800,
+     250,
+     430,
+     "#ffd998"
+    ],
+    [
+     2300,
+     560,
+     280,
+     "#ffd998"
+    ]
+   ],
+   "ambient": "indoor",
+   "order": 5,
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "dress_shop": {
+   "day": [
+    {
+     "file": "scene-dress_shop-day-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-dress_shop-day-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-dress_shop-day-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-dress_shop-dusk-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-dress_shop-dusk-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-dress_shop-dusk-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-dress_shop-night-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-dress_shop-night-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-dress_shop-night-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/dress_shop": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_shop-0"
+  }
+ },
+ "sheets": {
+  "map_shop": [
+   {
+    "name": "map_shop-0",
+    "image": "map_shop-0.webp",
+    "data": "map_shop-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ]
+ }
+}

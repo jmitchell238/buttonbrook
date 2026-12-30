@@ -1,0 +1,315 @@
+{
+ "format": 1,
+ "set": "bakery",
+ "scenes": [
+  {
+   "id": "bakery",
+   "name": "Bakery",
+   "width": 2800,
+   "sets": [
+    "bakery"
+   ],
+   "theme": "day",
+   "place": [
+    {
+     "item": "bakery_oven",
+     "x": 230,
+     "y": 884,
+     "state": "on"
+    },
+    {
+     "item": "bakery_counter",
+     "x": 772,
+     "y": 940
+    },
+    {
+     "item": "stand_mixer",
+     "x": 592,
+     "y": 712
+    },
+    {
+     "item": "dough_ball",
+     "x": 722,
+     "y": 712
+    },
+    {
+     "item": "rolling_pin",
+     "x": 857,
+     "y": 712
+    },
+    {
+     "item": "bakery_till",
+     "x": 992,
+     "y": 712
+    },
+    {
+     "item": "flour_sack",
+     "x": 130,
+     "y": 1060
+    },
+    {
+     "item": "cake_batter",
+     "x": 230,
+     "y": 762
+    },
+    {
+     "item": "mouse_house",
+     "x": 1112,
+     "y": 874
+    },
+    {
+     "item": "bread_rack",
+     "x": 1390,
+     "y": 884
+    },
+    {
+     "item": "bread_basket",
+     "x": 1290,
+     "y": 594
+    },
+    {
+     "item": "braided_loaf",
+     "x": 1480,
+     "y": 594
+    },
+    {
+     "item": "bread_roll",
+     "x": 1270,
+     "y": 724
+    },
+    {
+     "item": "croissant",
+     "x": 1390,
+     "y": 724
+    },
+    {
+     "item": "bakery_pretzel",
+     "x": 1520,
+     "y": 724
+    },
+    {
+     "item": "cookie_jar",
+     "x": 2105,
+     "y": 606
+    },
+    {
+     "item": "cinnamon_bun",
+     "x": 1290,
+     "y": 850
+    },
+    {
+     "item": "baguette",
+     "x": 1460,
+     "y": 850
+    },
+    {
+     "item": "pretzel_sign",
+     "x": 1390,
+     "y": 370
+    },
+    {
+     "item": "bakery_case",
+     "x": 1920,
+     "y": 960,
+     "has": [
+      "cupcake",
+      "donut",
+      "eclair",
+      "macarons",
+      "star_cookie",
+      "berry_muffin",
+      "bread_roll",
+      "berry_pie"
+     ]
+    },
+    {
+     "item": "cake_stand",
+     "x": 1810,
+     "y": 606
+    },
+    {
+     "item": "sponge_cake",
+     "x": 1810,
+     "y": 544
+    },
+    {
+     "item": "piping_bag",
+     "x": 1940,
+     "y": 606
+    },
+    {
+     "item": "sprinkle_shaker",
+     "x": 2015,
+     "y": 606
+    },
+    {
+     "item": "menu_board",
+     "x": 1920,
+     "y": 330
+    },
+    {
+     "item": "cocoa_machine",
+     "x": 2300,
+     "y": 890
+    },
+    {
+     "item": "cafe_chair",
+     "x": 2455,
+     "y": 1066
+    },
+    {
+     "item": "cafe_table",
+     "x": 2595,
+     "y": 1076
+    },
+    {
+     "item": "cafe_chair",
+     "x": 2735,
+     "y": 1066
+    },
+    {
+     "item": "chocolate_pot",
+     "x": 2545,
+     "y": 876
+    },
+    {
+     "item": "strawberry_punnet",
+     "x": 2650,
+     "y": 876
+    },
+    {
+     "item": "party_candle",
+     "x": 1730,
+     "y": 1100
+    },
+    {
+     "item": "play_coin",
+     "x": 1600,
+     "y": 1115
+    },
+    {
+     "item": "chef_hat",
+     "x": 1250,
+     "y": 1120
+    }
+   ],
+   "dolls": [
+    "pip",
+    "wren"
+   ],
+   "lights": [
+    [
+     560,
+     300,
+     420,
+     "#ffd27a"
+    ],
+    [
+     1640,
+     300,
+     420,
+     "#ffd27a"
+    ],
+    [
+     2440,
+     300,
+     420,
+     "#ffd27a"
+    ],
+    [
+     230,
+     760,
+     260,
+     "#ff9a5a"
+    ]
+   ],
+   "ambient": "indoor",
+   "order": 5,
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "bakery": {
+   "day": [
+    {
+     "file": "scene-bakery-day-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-bakery-day-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-bakery-day-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-bakery-dusk-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-bakery-dusk-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-bakery-dusk-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-bakery-night-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-bakery-night-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-bakery-night-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/bakery": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_bakery-0"
+  }
+ },
+ "sheets": {
+  "map_bakery": [
+   {
+    "name": "map_bakery-0",
+    "image": "map_bakery-0.webp",
+    "data": "map_bakery-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ]
+ }
+}

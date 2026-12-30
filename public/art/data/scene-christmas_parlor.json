@@ -1,0 +1,378 @@
+{
+ "format": 1,
+ "set": "christmas",
+ "scenes": [
+  {
+   "id": "christmas_parlor",
+   "name": "Christmas parlour",
+   "width": 2800,
+   "sets": [
+    "christmas"
+   ],
+   "theme": "day",
+   "place": [
+    {
+     "item": "christmas_tree",
+     "x": 250,
+     "y": 975,
+     "state": "on",
+     "has": [
+      "christmas_bauble",
+      "bauble_blue",
+      "bauble_gold",
+      "bell_ornament",
+      "snowflake_ornament",
+      "tinsel_garland",
+      "heart_ornament",
+      "bauble_gold",
+      "christmas_bauble"
+     ]
+    },
+    {
+     "item": "tree_star",
+     "x": 250,
+     "y": 415
+    },
+    {
+     "item": "present_box",
+     "x": 110,
+     "y": 1085,
+     "has": [
+      "christmas_drum"
+     ]
+    },
+    {
+     "item": "present_hatbox",
+     "x": 265,
+     "y": 1150,
+     "has": [
+      "gingerbread_man"
+     ]
+    },
+    {
+     "item": "present_long",
+     "x": 520,
+     "y": 1000,
+     "has": [
+      "carol_book"
+     ]
+    },
+    {
+     "item": "parlor_fireplace",
+     "x": 770,
+     "y": 890,
+     "state": "on",
+     "has": [
+      "christmas_stocking",
+      "stocking_green",
+      "christmas_stocking",
+      "stocking_green"
+     ]
+    },
+    {
+     "item": "advent_wreath",
+     "x": 760,
+     "y": 500,
+     "has": [
+      "advent_candle",
+      "advent_candle",
+      "christ_candle",
+      "advent_candle_rose",
+      "advent_candle"
+     ]
+    },
+    {
+     "item": "nutcracker",
+     "x": 1000,
+     "y": 500
+    },
+    {
+     "item": "parlor_lantern",
+     "x": 540,
+     "y": 500
+    },
+    {
+     "item": "door_wreath",
+     "x": 1190,
+     "y": 440
+    },
+    {
+     "item": "parlor_stove",
+     "x": 1190,
+     "y": 920,
+     "state": "on"
+    },
+    {
+     "item": "cocoa_pot",
+     "x": 1185,
+     "y": 710
+    },
+    {
+     "item": "parlor_piano",
+     "x": 1520,
+     "y": 912
+    },
+    {
+     "item": "cookie_plate",
+     "x": 1448,
+     "y": 568
+    },
+    {
+     "item": "christmas_milk",
+     "x": 1570,
+     "y": 568
+    },
+    {
+     "item": "snow_globe",
+     "x": 1652,
+     "y": 568
+    },
+    {
+     "item": "parlor_table",
+     "x": 1420,
+     "y": 1115
+    },
+    {
+     "item": "xmas_mug",
+     "x": 1304,
+     "y": 913,
+     "state": "cocoa"
+    },
+    {
+     "item": "gingerbread_house",
+     "x": 1462,
+     "y": 913,
+     "has": [
+      "gumdrop",
+      "gumdrop_red",
+      "peppermint"
+     ]
+    },
+    {
+     "item": "gift_bow",
+     "x": 1286,
+     "y": 660
+    },
+    {
+     "item": "parlor_armchair",
+     "x": 1850,
+     "y": 990
+    },
+    {
+     "item": "christmas_rocking_horse",
+     "x": 1870,
+     "y": 1120
+    },
+    {
+     "item": "toy_engine",
+     "x": 920,
+     "y": 1140
+    },
+    {
+     "item": "toy_carriage",
+     "x": 1110,
+     "y": 1140
+    },
+    {
+     "item": "nativity_table",
+     "x": 2390,
+     "y": 1010
+    },
+    {
+     "item": "nativity_stable",
+     "x": 2390,
+     "y": 844
+    },
+    {
+     "item": "nativity_shepherd",
+     "x": 2085,
+     "y": 844
+    },
+    {
+     "item": "nativity_ox",
+     "x": 2205,
+     "y": 844
+    },
+    {
+     "item": "nativity_donkey",
+     "x": 2590,
+     "y": 844
+    },
+    {
+     "item": "nativity_mary",
+     "x": 2302,
+     "y": 844
+    },
+    {
+     "item": "nativity_joseph",
+     "x": 2486,
+     "y": 844
+    },
+    {
+     "item": "nativity_manger",
+     "x": 2394,
+     "y": 844,
+     "has": [
+      "nativity_baby"
+     ]
+    },
+    {
+     "item": "nativity_sheep",
+     "x": 2710,
+     "y": 844
+    },
+    {
+     "item": "nativity_angel",
+     "x": 2390,
+     "y": 554
+    },
+    {
+     "item": "nativity_star",
+     "x": 2390,
+     "y": 366
+    },
+    {
+     "item": "wise_man_gold",
+     "x": 2090,
+     "y": 1125
+    },
+    {
+     "item": "wise_man_incense",
+     "x": 2215,
+     "y": 1110
+    },
+    {
+     "item": "wise_man_myrrh",
+     "x": 2330,
+     "y": 1135
+    },
+    {
+     "item": "nativity_camel",
+     "x": 2640,
+     "y": 1125
+    },
+    {
+     "item": "christmas_story_book",
+     "x": 1650,
+     "y": 1150
+    }
+   ],
+   "dolls": [
+    "wren",
+    "nana_tansy"
+   ],
+   "lights": [
+    [
+     770,
+     760,
+     520,
+     "#ff9a4a"
+    ],
+    [
+     250,
+     620,
+     470,
+     "#ffd27a"
+    ],
+    [
+     1520,
+     420,
+     340,
+     "#ffe0a0"
+    ],
+    [
+     2390,
+     560,
+     470,
+     "#ffdc8a"
+    ]
+   ],
+   "ambient": "indoor",
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "christmas_parlor": {
+   "day": [
+    {
+     "file": "scene-christmas_parlor-day-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-christmas_parlor-day-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-christmas_parlor-day-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-christmas_parlor-dusk-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-christmas_parlor-dusk-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-christmas_parlor-dusk-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-christmas_parlor-night-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-christmas_parlor-night-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-christmas_parlor-night-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/christmas_parlor": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_christmas-0"
+  }
+ },
+ "sheets": {
+  "map_christmas": [
+   {
+    "name": "map_christmas-0",
+    "image": "map_christmas-0.webp",
+    "data": "map_christmas-0.json",
+    "w": 1236,
+    "h": 604
+   }
+  ]
+ }
+}

@@ -1,0 +1,4093 @@
+{
+ "format": 1,
+ "set": "christmas",
+ "items": [
+  {
+   "id": "advent_candle",
+   "name": "Advent candle",
+   "set": "christmas",
+   "size": [
+    44,
+    130
+   ],
+   "tags": [
+    "christmas",
+    "candle",
+    "light"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -106,
+      120,
+      "#ffd27a"
+     ]
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "advent_candle_rose",
+   "name": "Pink candle",
+   "set": "christmas",
+   "size": [
+    44,
+    130
+   ],
+   "tags": [
+    "christmas",
+    "candle",
+    "light"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -106,
+      120,
+      "#ffd27a"
+     ]
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "advent_wreath",
+   "name": "Advent wreath",
+   "set": "christmas",
+   "size": [
+    252,
+    66
+   ],
+   "tags": [
+    "christmas",
+    "decoration",
+    "plant",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -78,
+       -34
+      ],
+      [
+       -38,
+       -42
+      ],
+      [
+       0,
+       -46
+      ],
+      [
+       38,
+       -42
+      ],
+      [
+       78,
+       -34
+      ]
+     ],
+     "accepts": [
+      "candle"
+     ]
+    },
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "bauble_blue",
+   "name": "Blue bauble",
+   "set": "christmas",
+   "size": [
+    66,
+    80
+   ],
+   "tags": [
+    "christmas",
+    "ornament",
+    "decoration",
+    "round"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "glass"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "bauble_gold",
+   "name": "Gold bauble",
+   "set": "christmas",
+   "size": [
+    66,
+    80
+   ],
+   "tags": [
+    "christmas",
+    "ornament",
+    "decoration",
+    "round"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "glass"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "bell_ornament",
+   "name": "Little bell",
+   "set": "christmas",
+   "size": [
+    66,
+    82
+   ],
+   "tags": [
+    "christmas",
+    "ornament",
+    "decoration",
+    "music"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "jingle",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "candy_cane",
+   "name": "Candy cane",
+   "set": "christmas",
+   "size": [
+    56,
+    98
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "topping"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light",
+    "wear": "hand"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "carol_book",
+   "name": "Carol book",
+   "set": "christmas",
+   "size": [
+    176,
+    94
+   ],
+   "tags": [
+    "christmas",
+    "book",
+    "paper",
+    "music"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "open"
+    },
+    "tap": {
+     "sound": "carol",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "christ_candle",
+   "name": "White candle",
+   "set": "christmas",
+   "size": [
+    44,
+    156
+   ],
+   "tags": [
+    "christmas",
+    "candle",
+    "light"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -132,
+      150,
+      "#ffd27a"
+     ]
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "christmas_bauble",
+   "name": "Bauble",
+   "set": "christmas",
+   "size": [
+    66,
+    80
+   ],
+   "tags": [
+    "christmas",
+    "ornament",
+    "decoration",
+    "round"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "glass"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "christmas_cushion",
+   "name": "Star cushion",
+   "set": "christmas",
+   "size": [
+    152,
+    100
+   ],
+   "tags": [
+    "christmas",
+    "fabric",
+    "soft"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": 0,
+      "y": -50,
+      "pose": "sit"
+     }
+    ],
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "christmas_drum",
+   "name": "Toy drum",
+   "set": "christmas",
+   "size": [
+    116,
+    116
+   ],
+   "tags": [
+    "christmas",
+    "toy",
+    "music",
+    "round"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "drum",
+     "effect": "notes"
+    },
+    "wear": "hand"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "christmas_marshmallow",
+   "name": "Marshmallow",
+   "set": "christmas",
+   "size": [
+    50,
+    42
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "soft",
+    "marshmallow"
+   ],
+   "parts": {
+    "food": {
+     "bites": 1
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "christmas_milk",
+   "name": "Glass of milk",
+   "set": "christmas",
+   "size": [
+    56,
+    90
+   ],
+   "tags": [
+    "christmas",
+    "drink",
+    "dish"
+   ],
+   "parts": {
+    "drink": true,
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "christmas_music_box",
+   "name": "Music box",
+   "set": "christmas",
+   "size": [
+    150,
+    108
+   ],
+   "tags": [
+    "christmas",
+    "toy",
+    "music",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       0,
+       -60
+      ]
+     ],
+     "accepts": [
+      "ornament"
+     ],
+     "opens": true
+    },
+    "tap": {
+     "sound": "music",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "christmas_quilt",
+   "name": "Patchwork quilt",
+   "set": "christmas",
+   "size": [
+    188,
+    90
+   ],
+   "tags": [
+    "christmas",
+    "fabric",
+    "blanket",
+    "soft"
+   ],
+   "parts": {
+    "wear": "back",
+    "emits": "warm"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "christmas_rocking_horse",
+   "name": "Rocking horse",
+   "set": "christmas",
+   "size": [
+    216,
+    188
+   ],
+   "tags": [
+    "christmas",
+    "toy"
+   ],
+   "parts": {
+    "seat": [
+     {
+      "x": -6,
+      "y": -112,
+      "pose": "sit"
+     }
+    ],
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "christmas_stocking",
+   "name": "Red stocking",
+   "set": "christmas",
+   "size": [
+    84,
+    154
+   ],
+   "tags": [
+    "christmas",
+    "stocking",
+    "hanging",
+    "fabric",
+    "soft",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -2,
+       -112
+      ]
+     ],
+     "accepts": [
+      "toy",
+      "food",
+      "sweet",
+      "gift",
+      "ornament",
+      "cookie",
+      "marshmallow"
+     ]
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "mouse"
+   ]
+  },
+  {
+   "id": "christmas_story_book",
+   "name": "Christmas story",
+   "set": "christmas",
+   "size": [
+    176,
+    94
+   ],
+   "tags": [
+    "christmas",
+    "book",
+    "paper"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "open"
+    },
+    "tap": {
+     "sound": "paper"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "christmas_tree",
+   "name": "Christmas tree",
+   "set": "christmas",
+   "size": [
+    400,
+    600
+   ],
+   "tags": [
+    "christmas",
+    "furniture",
+    "plant",
+    "decoration",
+    "tree",
+    "light"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -112,
+       -130
+      ],
+      [
+       44,
+       -116
+      ],
+      [
+       128,
+       -142
+      ],
+      [
+       -44,
+       -184
+      ],
+      [
+       70,
+       -228
+      ],
+      [
+       -100,
+       -252
+      ],
+      [
+       4,
+       -286
+      ],
+      [
+       92,
+       -318
+      ],
+      [
+       -54,
+       -354
+      ],
+      [
+       40,
+       -390
+      ],
+      [
+       -24,
+       -446
+      ],
+      [
+       30,
+       -486
+      ]
+     ],
+     "accepts": [
+      "ornament"
+     ]
+    },
+    "surface": [
+     [
+      -45,
+      45,
+      -560
+     ]
+    ],
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -320,
+      420,
+      "#ffd27a"
+     ]
+    },
+    "tap": {
+     "sound": "sparkle",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "cocoa_pot",
+   "name": "Cocoa pot",
+   "set": "christmas",
+   "size": [
+    140,
+    130
+   ],
+   "tags": [
+    "christmas",
+    "cocoa",
+    "pourable",
+    "dish",
+    "hot"
+   ],
+   "parts": {
+    "emits": "warm",
+    "tap": {
+     "sound": "pour",
+     "effect": "steam"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cookie_plate",
+   "name": "Cookie plate",
+   "set": "christmas",
+   "size": [
+    176,
+    76
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "dish"
+   ],
+   "parts": {
+    "source": {
+     "gives": "xmas_star_cookie",
+     "max": 6
+    },
+    "tap": {
+     "sound": "clink"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "door_wreath",
+   "name": "Wreath",
+   "set": "christmas",
+   "size": [
+    180,
+    176
+   ],
+   "tags": [
+    "christmas",
+    "decoration",
+    "wall",
+    "plant"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base",
+    "robin"
+   ]
+  },
+  {
+   "id": "gift_bow",
+   "name": "Gift bow",
+   "set": "christmas",
+   "size": [
+    96,
+    76
+   ],
+   "tags": [
+    "christmas",
+    "bow",
+    "wrapping",
+    "decoration",
+    "wearable"
+   ],
+   "parts": {
+    "wear": "hat",
+    "weight": "light",
+    "tap": {
+     "sound": "rustle",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "gift_sack",
+   "name": "Gift sack",
+   "set": "christmas",
+   "size": [
+    150,
+    108
+   ],
+   "tags": [
+    "christmas",
+    "gift",
+    "container",
+    "fabric",
+    "soft"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -24,
+       -62
+      ],
+      [
+       24,
+       -62
+      ],
+      [
+       0,
+       -74
+      ]
+     ],
+     "accepts": [
+      "toy",
+      "food",
+      "sweet",
+      "gift",
+      "ornament",
+      "book",
+      "clothing",
+      "fabric"
+     ]
+    },
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "gingerbread_dough",
+   "name": "Gingerbread dough",
+   "set": "christmas",
+   "size": [
+    100,
+    56
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "baking",
+    "soft"
+   ],
+   "parts": {
+    "food": {
+     "bites": 1
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "gingerbread_house",
+   "name": "Gingerbread house",
+   "set": "christmas",
+   "size": [
+    252,
+    214
+   ],
+   "tags": [
+    "christmas",
+    "decoration",
+    "baking",
+    "sweet",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -48,
+       -132
+      ],
+      [
+       48,
+       -132
+      ],
+      [
+       -86,
+       -108
+      ],
+      [
+       86,
+       -108
+      ],
+      [
+       0,
+       -184
+      ],
+      [
+       -60,
+       -6
+      ],
+      [
+       60,
+       -6
+      ]
+     ],
+     "accepts": [
+      "topping"
+     ]
+    },
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -80,
+      200,
+      "#ffd27a"
+     ]
+    },
+    "tap": {
+     "sound": "chime"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "gingerbread_man",
+   "name": "Gingerbread person",
+   "set": "christmas",
+   "size": [
+    78,
+    96
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "baking",
+    "cookie"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "bitten"
+   ]
+  },
+  {
+   "id": "gumdrop",
+   "name": "Gumdrop",
+   "set": "christmas",
+   "size": [
+    50,
+    46
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "topping"
+   ],
+   "parts": {
+    "food": {
+     "bites": 1
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "gumdrop_red",
+   "name": "Red gumdrop",
+   "set": "christmas",
+   "size": [
+    50,
+    46
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "topping"
+   ],
+   "parts": {
+    "food": {
+     "bites": 1
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "heart_ornament",
+   "name": "Felt heart",
+   "set": "christmas",
+   "size": [
+    72,
+    76
+   ],
+   "tags": [
+    "christmas",
+    "ornament",
+    "decoration",
+    "soft"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "pop",
+     "effect": "hearts"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "marshmallow_jar",
+   "name": "Marshmallow jar",
+   "set": "christmas",
+   "size": [
+    92,
+    100
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "container"
+   ],
+   "parts": {
+    "source": {
+     "gives": "christmas_marshmallow",
+     "max": 8
+    },
+    "tap": {
+     "sound": "clink"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_angel",
+   "name": "Angel",
+   "set": "christmas",
+   "size": [
+    176,
+    176
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_baby",
+   "name": "Baby Jesus",
+   "set": "christmas",
+   "size": [
+    86,
+    52
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "nativity_baby",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "lullaby",
+     "effect": "hearts"
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_camel",
+   "name": "Camel",
+   "set": "christmas",
+   "size": [
+    200,
+    176
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_donkey",
+   "name": "Donkey",
+   "set": "christmas",
+   "size": [
+    150,
+    152
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_joseph",
+   "name": "Joseph",
+   "set": "christmas",
+   "size": [
+    100,
+    168
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_manger",
+   "name": "Manger",
+   "set": "christmas",
+   "size": [
+    132,
+    82
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "rustle"
+    },
+    "container": {
+     "slots": [
+      [
+       2,
+       -38
+      ]
+     ],
+     "accepts": [
+      "nativity_baby"
+     ]
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_mary",
+   "name": "Mary",
+   "set": "christmas",
+   "size": [
+    104,
+    128
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_ox",
+   "name": "Ox",
+   "set": "christmas",
+   "size": [
+    164,
+    118
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "cloth"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_sheep",
+   "name": "Sheep",
+   "set": "christmas",
+   "size": [
+    112,
+    84
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "baa"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_shepherd",
+   "name": "Shepherd",
+   "set": "christmas",
+   "size": [
+    96,
+    168
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_shepherd_child",
+   "name": "Shepherd child",
+   "set": "christmas",
+   "size": [
+    76,
+    130
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_stable",
+   "name": "Stable",
+   "set": "christmas",
+   "size": [
+    456,
+    302
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "wood"
+    },
+    "surface": [
+     [
+      -70,
+      70,
+      -290
+     ]
+    ],
+    "weight": "heavy"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_star",
+   "name": "Bethlehem star",
+   "set": "christmas",
+   "size": [
+    126,
+    154
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet",
+    "hanging",
+    "light"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nativity_table",
+   "name": "Nativity table",
+   "set": "christmas",
+   "size": [
+    768,
+    168
+   ],
+   "tags": [
+    "christmas",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -376,
+      376,
+      -166
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "nutcracker",
+   "name": "Nutcracker",
+   "set": "christmas",
+   "size": [
+    104,
+    204
+   ],
+   "tags": [
+    "christmas",
+    "toy",
+    "decoration"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "open"
+    },
+    "tap": {
+     "sound": "crunch"
+    },
+    "wear": "hand"
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "parlor_armchair",
+   "name": "Armchair",
+   "set": "christmas",
+   "size": [
+    272,
+    304
+   ],
+   "tags": [
+    "christmas",
+    "furniture",
+    "soft"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": 0,
+      "y": -126,
+      "pose": "sit"
+     }
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "parlor_fireplace",
+   "name": "Fireplace",
+   "set": "christmas",
+   "size": [
+    624,
+    392
+   ],
+   "tags": [
+    "christmas",
+    "furniture",
+    "hot",
+    "light"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -295,
+      295,
+      -390
+     ]
+    ],
+    "container": {
+     "slots": [
+      [
+       -255,
+       -176
+      ],
+      [
+       -175,
+       -176
+      ],
+      [
+       175,
+       -176
+      ],
+      [
+       255,
+       -176
+      ]
+     ],
+     "accepts": [
+      "stocking"
+     ]
+    },
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -100,
+      480,
+      "#ff9a3d"
+     ]
+    },
+    "emits": "warm",
+    "tap": {
+     "sound": "crackle"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "parlor_lantern",
+   "name": "Lantern",
+   "set": "christmas",
+   "size": [
+    96,
+    156
+   ],
+   "tags": [
+    "christmas",
+    "light",
+    "decoration"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -70,
+      220,
+      "#ffd27a"
+     ]
+    },
+    "wear": "hand"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "parlor_piano",
+   "name": "Piano",
+   "set": "christmas",
+   "size": [
+    352,
+    348
+   ],
+   "tags": [
+    "christmas",
+    "furniture",
+    "music"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -166,
+      166,
+      -344
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "parlor_stove",
+   "name": "Little stove",
+   "set": "christmas",
+   "size": [
+    200,
+    292
+   ],
+   "tags": [
+    "christmas",
+    "furniture",
+    "cooking",
+    "hot"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -80,
+      80,
+      -210
+     ]
+    ],
+    "cook": "bake",
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -100,
+      220,
+      "#ffb04d"
+     ]
+    },
+    "emits": "warm",
+    "tap": {
+     "sound": "click"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "parlor_table",
+   "name": "Round table",
+   "set": "christmas",
+   "size": [
+    352,
+    204
+   ],
+   "tags": [
+    "christmas",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -168,
+      168,
+      -202
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "peppermint",
+   "name": "Peppermint",
+   "set": "christmas",
+   "size": [
+    58,
+    58
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "topping",
+    "round"
+   ],
+   "parts": {
+    "food": {
+     "bites": 1
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "present_box",
+   "name": "Present",
+   "set": "christmas",
+   "size": [
+    134,
+    134
+   ],
+   "tags": [
+    "christmas",
+    "gift",
+    "container",
+    "decoration"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       0,
+       -44
+      ]
+     ],
+     "accepts": [
+      "toy",
+      "food",
+      "sweet",
+      "gift",
+      "ornament",
+      "book",
+      "clothing",
+      "fabric"
+     ],
+     "opens": true
+    },
+    "tap": {
+     "sound": "unwrap",
+     "effect": "confetti"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "present_hatbox",
+   "name": "Round present",
+   "set": "christmas",
+   "size": [
+    128,
+    126
+   ],
+   "tags": [
+    "christmas",
+    "gift",
+    "container",
+    "decoration",
+    "round"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       0,
+       -40
+      ]
+     ],
+     "accepts": [
+      "toy",
+      "food",
+      "sweet",
+      "gift",
+      "ornament",
+      "book",
+      "clothing",
+      "fabric"
+     ],
+     "opens": true
+    },
+    "tap": {
+     "sound": "unwrap",
+     "effect": "confetti"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "present_long",
+   "name": "Long present",
+   "set": "christmas",
+   "size": [
+    224,
+    98
+   ],
+   "tags": [
+    "christmas",
+    "gift",
+    "container",
+    "decoration"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       0,
+       -30
+      ]
+     ],
+     "accepts": [
+      "toy",
+      "food",
+      "sweet",
+      "gift",
+      "ornament",
+      "book"
+     ],
+     "opens": true
+    },
+    "tap": {
+     "sound": "unwrap",
+     "effect": "confetti"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "snow_globe",
+   "name": "Snow globe",
+   "set": "christmas",
+   "size": [
+    126,
+    146
+   ],
+   "tags": [
+    "christmas",
+    "toy",
+    "decoration",
+    "round"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "on"
+    },
+    "wear": "hand",
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base",
+    "on",
+    "reindeer"
+   ]
+  },
+  {
+   "id": "snowflake_ornament",
+   "name": "Snowflake",
+   "set": "christmas",
+   "size": [
+    78,
+    90
+   ],
+   "tags": [
+    "christmas",
+    "ornament",
+    "decoration",
+    "frozen"
+   ],
+   "parts": {
+    "weight": "light",
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "stocking_green",
+   "name": "Green stocking",
+   "set": "christmas",
+   "size": [
+    84,
+    154
+   ],
+   "tags": [
+    "christmas",
+    "stocking",
+    "hanging",
+    "fabric",
+    "soft",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -2,
+       -112
+      ]
+     ],
+     "accepts": [
+      "toy",
+      "food",
+      "sweet",
+      "gift",
+      "ornament",
+      "cookie",
+      "marshmallow"
+     ]
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "mouse"
+   ]
+  },
+  {
+   "id": "tinsel_garland",
+   "name": "Tinsel",
+   "set": "christmas",
+   "size": [
+    172,
+    68
+   ],
+   "tags": [
+    "christmas",
+    "ornament",
+    "decoration",
+    "soft"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "neck",
+    "tap": {
+     "sound": "rustle",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "toy_caboose",
+   "name": "Toy caboose",
+   "set": "christmas",
+   "size": [
+    160,
+    140
+   ],
+   "tags": [
+    "christmas",
+    "toy",
+    "vehicle"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "whistle",
+     "effect": "notes"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "toy_carriage",
+   "name": "Toy wagon",
+   "set": "christmas",
+   "size": [
+    176,
+    100
+   ],
+   "tags": [
+    "christmas",
+    "toy",
+    "vehicle",
+    "container"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -36,
+       -66
+      ],
+      [
+       34,
+       -66
+      ]
+     ],
+     "accepts": [
+      "toy",
+      "food",
+      "sweet",
+      "gift",
+      "ornament"
+     ]
+    },
+    "surface": [
+     [
+      -60,
+      60,
+      -90
+     ]
+    ],
+    "tap": {
+     "sound": "click"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "toy_engine",
+   "name": "Toy engine",
+   "set": "christmas",
+   "size": [
+    190,
+    148
+   ],
+   "tags": [
+    "christmas",
+    "toy",
+    "vehicle"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "toot",
+     "effect": "steam"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "tree_cookie",
+   "name": "Tree cookie",
+   "set": "christmas",
+   "size": [
+    84,
+    82
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "baking",
+    "cookie"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "bitten"
+   ]
+  },
+  {
+   "id": "tree_star",
+   "name": "Tree star",
+   "set": "christmas",
+   "size": [
+    96,
+    108
+   ],
+   "tags": [
+    "christmas",
+    "topper",
+    "decoration",
+    "light"
+   ],
+   "parts": {
+    "weight": "light",
+    "wear": "hand",
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "wise_man_gold",
+   "name": "Wise man with gold",
+   "set": "christmas",
+   "size": [
+    128,
+    150
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "wise_man_incense",
+   "name": "Wise man with incense",
+   "set": "christmas",
+   "size": [
+    120,
+    180
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "wise_man_myrrh",
+   "name": "Wise man with myrrh",
+   "set": "christmas",
+   "size": [
+    96,
+    162
+   ],
+   "tags": [
+    "christmas",
+    "nativity",
+    "decoration",
+    "quiet"
+   ],
+   "parts": {
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "wrapping_paper",
+   "name": "Wrapping paper",
+   "set": "christmas",
+   "size": [
+    176,
+    96
+   ],
+   "tags": [
+    "christmas",
+    "wrapping",
+    "paper"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "paper"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "xmas_mug",
+   "name": "Christmas mug",
+   "set": "christmas",
+   "size": [
+    96,
+    74
+   ],
+   "tags": [
+    "christmas",
+    "cup",
+    "dish",
+    "drink"
+   ],
+   "parts": {
+    "drink": true,
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "cocoa",
+    "marsh"
+   ]
+  },
+  {
+   "id": "xmas_star_cookie",
+   "name": "Star cookie",
+   "set": "christmas",
+   "size": [
+    76,
+    72
+   ],
+   "tags": [
+    "christmas",
+    "food",
+    "sweet",
+    "baking",
+    "cookie"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "bitten"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "priority": 0,
+   "id": "xmas_all_aboard",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "vehicle"
+    },
+    "on": {
+     "id": "toy_engine"
+    }
+   },
+   "then": [
+    {
+     "sound": "toot"
+    },
+    {
+     "effect": "steam"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_angel_sings",
+   "when": {
+    "do": "near",
+    "item": {
+     "id": "nativity_angel"
+    },
+    "on": {
+     "tag": "nativity"
+    }
+   },
+   "then": [
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "calm"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_baby_in_manger",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "nativity_baby"
+    },
+    "on": {
+     "id": "nativity_manger"
+    }
+   },
+   "then": [
+    {
+     "sound": "lullaby"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_bake_gingerbread",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "gingerbread_dough"
+    },
+    "on": {
+     "tag": "hot"
+    }
+   },
+   "then": [
+    {
+     "make": "gingerbread_man"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "react": "wow"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_bow_on_toy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "bow"
+    },
+    "on": {
+     "tag": "toy"
+    }
+   },
+   "then": [
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_decorate",
+   "when": {
+    "do": "near",
+    "item": {
+     "tag": "topping"
+    },
+    "on": {
+     "id": "gingerbread_house"
+    }
+   },
+   "then": [
+    {
+     "sound": "pop"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_dunk_cookie",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "cookie"
+    },
+    "on": {
+     "tag": "cup"
+    }
+   },
+   "then": [
+    {
+     "sound": "drip"
+    },
+    {
+     "effect": "drips"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_hold_the_baby",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "nativity_baby"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "love"
+    },
+    {
+     "sound": "lullaby"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_hug_toy",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "toy"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "love"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_marshmallow_in_cup",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "marshmallow"
+    },
+    "on": {
+     "tag": "cup"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "set": "on",
+     "quality": "warm"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "steam"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_marshmallow_in_mug",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "marshmallow"
+    },
+    "on": {
+     "id": "xmas_mug"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "state": "on",
+     "to": "marsh"
+    },
+    {
+     "sound": "splash"
+    },
+    {
+     "effect": "steam"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_mouse_in_green_stocking",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "cookie"
+    },
+    "on": {
+     "id": "stocking_green"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "state": "on",
+     "to": "mouse"
+    },
+    {
+     "sound": "crunch"
+    },
+    {
+     "effect": "crumbs"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_mouse_in_red_stocking",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "cookie"
+    },
+    "on": {
+     "id": "christmas_stocking"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "state": "on",
+     "to": "mouse"
+    },
+    {
+     "sound": "crunch"
+    },
+    {
+     "effect": "crumbs"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_music_to_doll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "music"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "sound": "music"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_play_piano",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "parlor_piano"
+    }
+   },
+   "then": [
+    {
+     "sound": "carol"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_pour_cocoa",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "cocoa"
+    },
+    "on": {
+     "tag": "cup"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "cocoa"
+    },
+    {
+     "set": "on",
+     "quality": "warm"
+    },
+    {
+     "sound": "pour"
+    },
+    {
+     "effect": "steam"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_present_for_you",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "gift"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "wow"
+    },
+    {
+     "sound": "cheer"
+    },
+    {
+     "effect": "confetti"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_reindeer_in_globe",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "bow"
+    },
+    "on": {
+     "id": "snow_globe"
+    }
+   },
+   "then": [
+    {
+     "consume": "item"
+    },
+    {
+     "state": "on",
+     "to": "reindeer"
+    },
+    {
+     "sound": "sleigh_bells"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_robin_in_wreath",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "door_wreath"
+    }
+   },
+   "then": [
+    {
+     "state": "item",
+     "to": "robin"
+    },
+    {
+     "sound": "tweet"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_snowy_thaws",
+   "when": {
+    "do": "drop",
+    "item": {
+     "quality": "cold"
+    },
+    "on": {
+     "tag": "blanket"
+    }
+   },
+   "then": [
+    {
+     "set": "item",
+     "quality": "warm"
+    },
+    {
+     "sound": "cloth"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_song_on_piano",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "book"
+    },
+    "on": {
+     "id": "parlor_piano"
+    }
+   },
+   "then": [
+    {
+     "sound": "carol"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_star_on_top",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "topper"
+    },
+    "on": {
+     "tag": "tree"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "magic"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_star_shines",
+   "when": {
+    "do": "near",
+    "item": {
+     "id": "nativity_star"
+    },
+    "on": {
+     "tag": "nativity"
+    }
+   },
+   "then": [
+    {
+     "sound": "chime"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_stir_with_cane",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "candy_cane"
+    },
+    "on": {
+     "tag": "cup"
+    }
+   },
+   "then": [
+    {
+     "set": "on",
+     "quality": "warm"
+    },
+    {
+     "sound": "china"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_toast_marshmallow",
+   "when": {
+    "do": "cook",
+    "item": {
+     "tag": "marshmallow"
+    },
+    "on": {
+     "tag": "hot"
+    }
+   },
+   "then": [
+    {
+     "set": "item",
+     "quality": "warm"
+    },
+    {
+     "effect": "steam"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_tuck_in",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "blanket"
+    },
+    "on": {
+     "doll": true
+    }
+   },
+   "then": [
+    {
+     "react": "sleepy"
+    },
+    {
+     "sound": "lullaby"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_water_on_fire",
+   "when": {
+    "do": "drop",
+    "item": {
+     "quality": "wet"
+    },
+    "on": {
+     "id": "parlor_fireplace"
+    }
+   },
+   "then": [
+    {
+     "set": "item",
+     "quality": "wet",
+     "to": 0
+    },
+    {
+     "sound": "sizzle"
+    },
+    {
+     "effect": "steam"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "xmas_wrap_it",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "wrapping"
+    },
+    "on": {
+     "tag": "gift"
+    }
+   },
+   "then": [
+    {
+     "sound": "paper"
+    },
+    {
+     "effect": "confetti"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "type": "extra",
+   "id": "angel_wings",
+   "name": "Angel wings",
+   "wear": "back",
+   "set": "christmas",
+   "layers": [
+    "back",
+    "front"
+   ]
+  },
+  {
+   "type": "extra",
+   "id": "jingle_collar",
+   "name": "Jingle collar",
+   "wear": "neck",
+   "set": "christmas",
+   "layers": [
+    "front"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "elf_hat",
+   "name": "Elf hat",
+   "set": "christmas",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "holly_crown",
+   "name": "Holly crown",
+   "set": "christmas",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "play_halo",
+   "name": "Halo",
+   "set": "christmas",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "pom_hat",
+   "name": "Red pom hat",
+   "set": "christmas",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "reindeer_antlers",
+   "name": "Reindeer antlers",
+   "set": "christmas",
+   "layers": [
+    "main"
+   ]
+  },
+  {
+   "type": "hat",
+   "id": "shepherd_headcloth",
+   "name": "Headcloth",
+   "set": "christmas",
+   "layers": [
+    "main",
+    "back"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "angel_robe",
+   "name": "Angel robe",
+   "color": "#fff6e2",
+   "set": "christmas",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "christmas_pajamas",
+   "name": "Christmas pajamas",
+   "color": "#c4453f",
+   "set": "christmas",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg",
+    "legDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "reindeer_jumper",
+   "name": "Reindeer jumper",
+   "color": "#4f8f74",
+   "set": "christmas",
+   "layers": [
+    "under",
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail",
+    "leg"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "shepherd_robe",
+   "name": "Shepherd robe",
+   "color": "#c9a46a",
+   "set": "christmas",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail"
+   ]
+  },
+  {
+   "type": "outfit",
+   "id": "velvet_party_dress",
+   "name": "Party dress",
+   "color": "#8a3f6a",
+   "set": "christmas",
+   "layers": [
+    "torso",
+    "detail",
+    "sleeve",
+    "sleeveDetail"
+   ]
+  },
+  {
+   "type": "shoes",
+   "id": "elf_slippers",
+   "name": "Curly slippers",
+   "set": "christmas",
+   "layers": [
+    "shoe"
+   ]
+  }
+ ],
+ "cast": [],
+ "ui": [],
+ "frames": {
+  "doll/extra/angel_wings/back": {
+   "x": -163.333,
+   "y": -280.667,
+   "w": 326.667,
+   "h": 139.333,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/extra/angel_wings/front": {
+   "x": -39.333,
+   "y": -233.333,
+   "w": 78.667,
+   "h": 54.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/extra/jingle_collar/front": {
+   "x": -54,
+   "y": -240,
+   "w": 108,
+   "h": 52.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/hat/elf_hat/main": {
+   "x": -81.333,
+   "y": -464.667,
+   "w": 162.667,
+   "h": 138,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/hat/holly_crown/main": {
+   "x": -80.667,
+   "y": -380,
+   "w": 164.667,
+   "h": 50.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/hat/play_halo/main": {
+   "x": -62.667,
+   "y": -480.667,
+   "w": 125.333,
+   "h": 125.333,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/hat/pom_hat/main": {
+   "x": -81.333,
+   "y": -419.333,
+   "w": 218.667,
+   "h": 112.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/hat/reindeer_antlers/main": {
+   "x": -104.667,
+   "y": -436.667,
+   "w": 209.333,
+   "h": 115.333,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/hat/shepherd_headcloth/back": {
+   "x": -105.333,
+   "y": -351.333,
+   "w": 210.667,
+   "h": 158.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/hat/shepherd_headcloth/main": {
+   "x": -84,
+   "y": -409.333,
+   "w": 168,
+   "h": 90.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/angel_robe/detail": {
+   "x": -76,
+   "y": -232,
+   "w": 152,
+   "h": 201.333,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/angel_robe/sleeve": {
+   "x": -115.333,
+   "y": -229.333,
+   "w": 92,
+   "h": 127.333,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/angel_robe/sleeveDetail": {
+   "x": -116,
+   "y": -120,
+   "w": 60,
+   "h": 18,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/angel_robe/torso": {
+   "x": -92.667,
+   "y": -239.333,
+   "w": 185.333,
+   "h": 228.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/christmas_pajamas/detail": {
+   "x": -56,
+   "y": -235.333,
+   "w": 112,
+   "h": 122.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/christmas_pajamas/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/christmas_pajamas/legDetail": {
+   "x": -44.667,
+   "y": -56,
+   "w": 35.333,
+   "h": 24,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/christmas_pajamas/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/christmas_pajamas/sleeveDetail": {
+   "x": -110,
+   "y": -188,
+   "w": 70,
+   "h": 84,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/christmas_pajamas/torso": {
+   "x": -67.333,
+   "y": -239.333,
+   "w": 134.667,
+   "h": 166,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/reindeer_jumper/detail": {
+   "x": -66.667,
+   "y": -235.333,
+   "w": 133.333,
+   "h": 133.333,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/reindeer_jumper/leg": {
+   "x": -43.333,
+   "y": -69.333,
+   "w": 32.667,
+   "h": 52.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/reindeer_jumper/sleeve": {
+   "x": -103.333,
+   "y": -229.333,
+   "w": 80,
+   "h": 120,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/reindeer_jumper/sleeveDetail": {
+   "x": -110,
+   "y": -128.667,
+   "w": 52,
+   "h": 24.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/reindeer_jumper/torso": {
+   "x": -71.333,
+   "y": -239.333,
+   "w": 142.667,
+   "h": 146,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/reindeer_jumper/under": {
+   "x": -69.333,
+   "y": -119.333,
+   "w": 138.667,
+   "h": 68.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/shepherd_robe/detail": {
+   "x": -67.333,
+   "y": -231.333,
+   "w": 134.667,
+   "h": 196.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/shepherd_robe/sleeve": {
+   "x": -115.333,
+   "y": -229.333,
+   "w": 92,
+   "h": 127.333,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/shepherd_robe/sleeveDetail": {
+   "x": -115.333,
+   "y": -119.333,
+   "w": 58.667,
+   "h": 16,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/shepherd_robe/torso": {
+   "x": -92.667,
+   "y": -239.333,
+   "w": 185.333,
+   "h": 228.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/velvet_party_dress/detail": {
+   "x": -72,
+   "y": -234,
+   "w": 142,
+   "h": 174.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/velvet_party_dress/sleeve": {
+   "x": -75.333,
+   "y": -230,
+   "w": 46,
+   "h": 42,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/velvet_party_dress/sleeveDetail": {
+   "x": -75.333,
+   "y": -207.333,
+   "w": 38.667,
+   "h": 17.333,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/outfit/velvet_party_dress/torso": {
+   "x": -88.667,
+   "y": -239.333,
+   "w": 177.333,
+   "h": 196.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "doll/shoes/elf_slippers/shoe": {
+   "x": -78,
+   "y": -47.333,
+   "w": 77.333,
+   "h": 48.667,
+   "sheet": "dolls_christmas-0"
+  },
+  "item/advent_candle/base": {
+   "x": -14.333,
+   "y": -93,
+   "w": 28.667,
+   "h": 94.667,
+   "sheet": "christmas-0"
+  },
+  "item/advent_candle/on": {
+   "x": -46.333,
+   "y": -152.333,
+   "w": 92.667,
+   "h": 154,
+   "sheet": "christmas-1"
+  },
+  "item/advent_candle_rose/base": {
+   "x": -14.333,
+   "y": -93,
+   "w": 28.667,
+   "h": 94.667,
+   "sheet": "christmas-0"
+  },
+  "item/advent_candle_rose/on": {
+   "x": -46.333,
+   "y": -152.333,
+   "w": 92.667,
+   "h": 154,
+   "sheet": "christmas-1"
+  },
+  "item/advent_wreath/base": {
+   "x": -124,
+   "y": -72.667,
+   "w": 248,
+   "h": 82,
+   "sheet": "christmas-0"
+  },
+  "item/advent_wreath/base/front": {
+   "x": -119.333,
+   "y": -55.333,
+   "w": 244.667,
+   "h": 68.667,
+   "sheet": "christmas-0"
+  },
+  "item/bauble_blue/base": {
+   "x": -33.667,
+   "y": -82,
+   "w": 67.333,
+   "h": 83.333,
+   "sheet": "christmas-1"
+  },
+  "item/bauble_gold/base": {
+   "x": -33.667,
+   "y": -82,
+   "w": 67.333,
+   "h": 83.333,
+   "sheet": "christmas-1"
+  },
+  "item/bell_ornament/base": {
+   "x": -41.667,
+   "y": -84,
+   "w": 83.333,
+   "h": 89.333,
+   "sheet": "christmas-1"
+  },
+  "item/candy_cane/base": {
+   "x": -30,
+   "y": -98,
+   "w": 60,
+   "h": 104,
+   "sheet": "christmas-1"
+  },
+  "item/carol_book/base": {
+   "x": -59,
+   "y": -93.667,
+   "w": 118,
+   "h": 97.333,
+   "sheet": "christmas-1"
+  },
+  "item/carol_book/open": {
+   "x": -87.667,
+   "y": -86.333,
+   "w": 175.333,
+   "h": 90,
+   "sheet": "christmas-1"
+  },
+  "item/christ_candle/base": {
+   "x": -17,
+   "y": -119,
+   "w": 34,
+   "h": 120.667,
+   "sheet": "christmas-1"
+  },
+  "item/christ_candle/on": {
+   "x": -46.333,
+   "y": -178.333,
+   "w": 92.667,
+   "h": 180,
+   "sheet": "christmas-1"
+  },
+  "item/christmas_bauble/base": {
+   "x": -33.667,
+   "y": -82,
+   "w": 67.333,
+   "h": 83.333,
+   "sheet": "christmas-1"
+  },
+  "item/christmas_cushion/base": {
+   "x": -76.667,
+   "y": -98.667,
+   "w": 153.333,
+   "h": 105.333,
+   "sheet": "christmas-1"
+  },
+  "item/christmas_drum/base": {
+   "x": -62.667,
+   "y": -118.667,
+   "w": 125.333,
+   "h": 125.333,
+   "sheet": "christmas-1"
+  },
+  "item/christmas_marshmallow/base": {
+   "x": -25.667,
+   "y": -44.667,
+   "w": 51.333,
+   "h": 46,
+   "sheet": "christmas-0"
+  },
+  "item/christmas_milk/base": {
+   "x": -32,
+   "y": -88,
+   "w": 64,
+   "h": 92,
+   "sheet": "christmas-1"
+  },
+  "item/christmas_music_box/base": {
+   "x": -68.333,
+   "y": -103.333,
+   "w": 148.667,
+   "h": 108.667,
+   "sheet": "christmas-1"
+  },
+  "item/christmas_music_box/open": {
+   "x": -68.333,
+   "y": -158.667,
+   "w": 148.667,
+   "h": 164,
+   "sheet": "christmas-1"
+  },
+  "item/christmas_quilt/base": {
+   "x": -106,
+   "y": -88.667,
+   "w": 206.667,
+   "h": 95.333,
+   "sheet": "christmas-0"
+  },
+  "item/christmas_rocking_horse/base": {
+   "x": -113,
+   "y": -187.667,
+   "w": 226,
+   "h": 194,
+   "sheet": "christmas-1"
+  },
+  "item/christmas_stocking/base": {
+   "x": -43.333,
+   "y": -161.333,
+   "w": 92,
+   "h": 163.333,
+   "sheet": "christmas-1"
+  },
+  "item/christmas_stocking/base/front": {
+   "x": -43.333,
+   "y": -161.333,
+   "w": 92,
+   "h": 163.333,
+   "sheet": "christmas-1"
+  },
+  "item/christmas_stocking/mouse": {
+   "x": -43.333,
+   "y": -203.333,
+   "w": 92,
+   "h": 205.333,
+   "sheet": "christmas-0"
+  },
+  "item/christmas_stocking/mouse/front": {
+   "x": -43.333,
+   "y": -203.333,
+   "w": 92,
+   "h": 205.333,
+   "sheet": "christmas-0"
+  },
+  "item/christmas_story_book/base": {
+   "x": -59,
+   "y": -93.667,
+   "w": 118,
+   "h": 97.333,
+   "sheet": "christmas-1"
+  },
+  "item/christmas_story_book/open": {
+   "x": -87.667,
+   "y": -86.333,
+   "w": 175.333,
+   "h": 90,
+   "sheet": "christmas-1"
+  },
+  "item/christmas_tree/base": {
+   "x": -196.667,
+   "y": -597.333,
+   "w": 393.333,
+   "h": 615.333,
+   "sheet": "christmas-1"
+  },
+  "item/christmas_tree/on": {
+   "x": -302.667,
+   "y": -642.667,
+   "w": 605.333,
+   "h": 660.667,
+   "sheet": "christmas-0"
+  },
+  "item/cocoa_pot/base": {
+   "x": -69.333,
+   "y": -129.333,
+   "w": 146.667,
+   "h": 134.667,
+   "sheet": "christmas-1"
+  },
+  "item/cookie_plate/base": {
+   "x": -87.667,
+   "y": -67,
+   "w": 175.333,
+   "h": 73.333,
+   "sheet": "christmas-1"
+  },
+  "item/door_wreath/base": {
+   "x": -93.333,
+   "y": -175.333,
+   "w": 183.333,
+   "h": 191.333,
+   "sheet": "christmas-1"
+  },
+  "item/door_wreath/robin": {
+   "x": -93.333,
+   "y": -175.333,
+   "w": 183.333,
+   "h": 191.333,
+   "sheet": "christmas-1"
+  },
+  "item/gift_bow/base": {
+   "x": -44,
+   "y": -50.667,
+   "w": 88,
+   "h": 56.667,
+   "sheet": "christmas-0"
+  },
+  "item/gift_sack/base": {
+   "x": -80,
+   "y": -105.667,
+   "w": 160,
+   "h": 113.333,
+   "sheet": "christmas-1"
+  },
+  "item/gift_sack/base/front": {
+   "x": -73.333,
+   "y": -97,
+   "w": 146.667,
+   "h": 100.667,
+   "sheet": "christmas-1"
+  },
+  "item/gingerbread_dough/base": {
+   "x": -52.667,
+   "y": -56.667,
+   "w": 108,
+   "h": 58,
+   "sheet": "christmas-1"
+  },
+  "item/gingerbread_house/base": {
+   "x": -129.333,
+   "y": -219.333,
+   "w": 258.667,
+   "h": 228,
+   "sheet": "christmas-0"
+  },
+  "item/gingerbread_house/on": {
+   "x": -133.333,
+   "y": -219.333,
+   "w": 266.667,
+   "h": 272.667,
+   "sheet": "christmas-0"
+  },
+  "item/gingerbread_man/base": {
+   "x": -37.667,
+   "y": -96.667,
+   "w": 75.333,
+   "h": 100,
+   "sheet": "christmas-1"
+  },
+  "item/gingerbread_man/bitten": {
+   "x": -37.667,
+   "y": -62.667,
+   "w": 75.333,
+   "h": 66,
+   "sheet": "christmas-1"
+  },
+  "item/gumdrop/base": {
+   "x": -25,
+   "y": -45.333,
+   "w": 50,
+   "h": 48,
+   "sheet": "christmas-0"
+  },
+  "item/gumdrop_red/base": {
+   "x": -25,
+   "y": -45.333,
+   "w": 50,
+   "h": 48,
+   "sheet": "christmas-0"
+  },
+  "item/heart_ornament/base": {
+   "x": -34,
+   "y": -78,
+   "w": 68,
+   "h": 79.333,
+   "sheet": "christmas-1"
+  },
+  "item/marshmallow_jar/base": {
+   "x": -45.333,
+   "y": -99.333,
+   "w": 90.667,
+   "h": 104,
+   "sheet": "christmas-1"
+  },
+  "item/nativity_angel/base": {
+   "x": -87.667,
+   "y": -187,
+   "w": 175.333,
+   "h": 188.667,
+   "sheet": "christmas-1"
+  },
+  "item/nativity_baby/base": {
+   "x": -45.667,
+   "y": -68,
+   "w": 87.333,
+   "h": 80,
+   "sheet": "christmas-1"
+  },
+  "item/nativity_camel/base": {
+   "x": -86.667,
+   "y": -168.667,
+   "w": 203.333,
+   "h": 176,
+   "sheet": "christmas-1"
+  },
+  "item/nativity_donkey/base": {
+   "x": -68.333,
+   "y": -153.333,
+   "w": 150.667,
+   "h": 160,
+   "sheet": "christmas-1"
+  },
+  "item/nativity_joseph/base": {
+   "x": -55.333,
+   "y": -170.667,
+   "w": 110.667,
+   "h": 176,
+   "sheet": "christmas-0"
+  },
+  "item/nativity_manger/base": {
+   "x": -64.667,
+   "y": -84,
+   "w": 129.333,
+   "h": 89.333,
+   "sheet": "christmas-1"
+  },
+  "item/nativity_manger/base/front": {
+   "x": -64.667,
+   "y": -60,
+   "w": 126,
+   "h": 43.333,
+   "sheet": "christmas-0"
+  },
+  "item/nativity_mary/base": {
+   "x": -56,
+   "y": -127.333,
+   "w": 111.333,
+   "h": 132.667,
+   "sheet": "christmas-1"
+  },
+  "item/nativity_ox/base": {
+   "x": -84.333,
+   "y": -123,
+   "w": 167.333,
+   "h": 129.333,
+   "sheet": "christmas-1"
+  },
+  "item/nativity_sheep/base": {
+   "x": -47.333,
+   "y": -83.333,
+   "w": 114,
+   "h": 88.667,
+   "sheet": "christmas-1"
+  },
+  "item/nativity_shepherd/base": {
+   "x": -55.333,
+   "y": -170,
+   "w": 110.667,
+   "h": 175.333,
+   "sheet": "christmas-1"
+  },
+  "item/nativity_shepherd_child/base": {
+   "x": -43.667,
+   "y": -129.667,
+   "w": 87.333,
+   "h": 134,
+   "sheet": "christmas-1"
+  },
+  "item/nativity_stable/base": {
+   "x": -231,
+   "y": -299.667,
+   "w": 463.333,
+   "h": 310,
+   "sheet": "christmas-0"
+  },
+  "item/nativity_star/base": {
+   "x": -105.667,
+   "y": -183.333,
+   "w": 211.333,
+   "h": 210.667,
+   "sheet": "christmas-1"
+  },
+  "item/nativity_table/base": {
+   "x": -385.333,
+   "y": -169.333,
+   "w": 770.667,
+   "h": 185.333,
+   "sheet": "christmas-0"
+  },
+  "item/nutcracker/base": {
+   "x": -53.667,
+   "y": -207.667,
+   "w": 107.333,
+   "h": 212,
+   "sheet": "christmas-0"
+  },
+  "item/nutcracker/open": {
+   "x": -53.667,
+   "y": -207.667,
+   "w": 107.333,
+   "h": 212,
+   "sheet": "christmas-0"
+  },
+  "item/parlor_armchair/base": {
+   "x": -143,
+   "y": -319.667,
+   "w": 286,
+   "h": 334,
+   "sheet": "christmas-1"
+  },
+  "item/parlor_fireplace/base": {
+   "x": -314.333,
+   "y": -393.667,
+   "w": 628.667,
+   "h": 413.333,
+   "sheet": "christmas-0"
+  },
+  "item/parlor_fireplace/on": {
+   "x": -314.333,
+   "y": -393.667,
+   "w": 628.667,
+   "h": 486,
+   "sheet": "christmas-0"
+  },
+  "item/parlor_lantern/base": {
+   "x": -49.667,
+   "y": -152.333,
+   "w": 99.333,
+   "h": 158,
+   "sheet": "christmas-1"
+  },
+  "item/parlor_lantern/on": {
+   "x": -105.667,
+   "y": -175.667,
+   "w": 211.333,
+   "h": 211.333,
+   "sheet": "christmas-1"
+  },
+  "item/parlor_piano/base": {
+   "x": -180.667,
+   "y": -347.333,
+   "w": 361.333,
+   "h": 361.333,
+   "sheet": "christmas-1"
+  },
+  "item/parlor_stove/base": {
+   "x": -99.333,
+   "y": -291.333,
+   "w": 198.667,
+   "h": 301.333,
+   "sheet": "christmas-1"
+  },
+  "item/parlor_stove/on": {
+   "x": -99.333,
+   "y": -291.333,
+   "w": 198.667,
+   "h": 301.333,
+   "sheet": "christmas-1"
+  },
+  "item/parlor_table/base": {
+   "x": -177.333,
+   "y": -205.333,
+   "w": 354.667,
+   "h": 217.333,
+   "sheet": "christmas-0"
+  },
+  "item/peppermint/base": {
+   "x": -28.333,
+   "y": -55.333,
+   "w": 56.667,
+   "h": 56.667,
+   "sheet": "christmas-0"
+  },
+  "item/present_box/base": {
+   "x": -72.333,
+   "y": -127.333,
+   "w": 144.667,
+   "h": 134,
+   "sheet": "christmas-1"
+  },
+  "item/present_box/open": {
+   "x": -72.333,
+   "y": -136.667,
+   "w": 178.667,
+   "h": 143.333,
+   "sheet": "christmas-1"
+  },
+  "item/present_box/open/front": {
+   "x": -59.667,
+   "y": -85.333,
+   "w": 119.333,
+   "h": 86.667,
+   "sheet": "christmas-1"
+  },
+  "item/present_hatbox/base": {
+   "x": -66.667,
+   "y": -119.333,
+   "w": 133.333,
+   "h": 126.667,
+   "sheet": "christmas-1"
+  },
+  "item/present_hatbox/open": {
+   "x": -66.667,
+   "y": -130,
+   "w": 164,
+   "h": 137.333,
+   "sheet": "christmas-1"
+  },
+  "item/present_hatbox/open/front": {
+   "x": -60,
+   "y": -80.667,
+   "w": 120,
+   "h": 82,
+   "sheet": "christmas-1"
+  },
+  "item/present_long/base": {
+   "x": -116.333,
+   "y": -91.667,
+   "w": 232.667,
+   "h": 98,
+   "sheet": "christmas-0"
+  },
+  "item/present_long/open": {
+   "x": -116.333,
+   "y": -119,
+   "w": 242,
+   "h": 125.333,
+   "sheet": "christmas-0"
+  },
+  "item/present_long/open/front": {
+   "x": -105.667,
+   "y": -55.667,
+   "w": 211.333,
+   "h": 57.333,
+   "sheet": "christmas-0"
+  },
+  "item/snow_globe/base": {
+   "x": -63.667,
+   "y": -145.333,
+   "w": 127.333,
+   "h": 150.667,
+   "sheet": "christmas-1"
+  },
+  "item/snow_globe/on": {
+   "x": -63.667,
+   "y": -145.333,
+   "w": 127.333,
+   "h": 150.667,
+   "sheet": "christmas-1"
+  },
+  "item/snow_globe/reindeer": {
+   "x": -63.667,
+   "y": -145.333,
+   "w": 127.333,
+   "h": 150.667,
+   "sheet": "christmas-1"
+  },
+  "item/snowflake_ornament/base": {
+   "x": -38.333,
+   "y": -92,
+   "w": 76.667,
+   "h": 92.667,
+   "sheet": "christmas-1"
+  },
+  "item/stocking_green/base": {
+   "x": -43.333,
+   "y": -161.333,
+   "w": 92,
+   "h": 163.333,
+   "sheet": "christmas-1"
+  },
+  "item/stocking_green/base/front": {
+   "x": -43.333,
+   "y": -161.333,
+   "w": 92,
+   "h": 163.333,
+   "sheet": "christmas-1"
+  },
+  "item/stocking_green/mouse": {
+   "x": -43.333,
+   "y": -203.333,
+   "w": 92,
+   "h": 205.333,
+   "sheet": "christmas-0"
+  },
+  "item/stocking_green/mouse/front": {
+   "x": -43.333,
+   "y": -203.333,
+   "w": 92,
+   "h": 205.333,
+   "sheet": "christmas-0"
+  },
+  "item/tinsel_garland/base": {
+   "x": -90.667,
+   "y": -64.667,
+   "w": 181.333,
+   "h": 58,
+   "sheet": "christmas-0"
+  },
+  "item/toy_caboose/base": {
+   "x": -84.667,
+   "y": -141.333,
+   "w": 169.333,
+   "h": 146.667,
+   "sheet": "christmas-1"
+  },
+  "item/toy_carriage/base": {
+   "x": -91,
+   "y": -99.667,
+   "w": 182,
+   "h": 105.333,
+   "sheet": "christmas-0"
+  },
+  "item/toy_carriage/base/front": {
+   "x": -79.667,
+   "y": -93.667,
+   "w": 159.333,
+   "h": 95.333,
+   "sheet": "christmas-1"
+  },
+  "item/toy_engine/base": {
+   "x": -95.333,
+   "y": -147.667,
+   "w": 194.667,
+   "h": 153.333,
+   "sheet": "christmas-1"
+  },
+  "item/tree_cookie/base": {
+   "x": -41.333,
+   "y": -81.333,
+   "w": 82.667,
+   "h": 82.667,
+   "sheet": "christmas-1"
+  },
+  "item/tree_cookie/bitten": {
+   "x": -25.333,
+   "y": -53.333,
+   "w": 68.667,
+   "h": 54.667,
+   "sheet": "christmas-0"
+  },
+  "item/tree_star/base": {
+   "x": -66.667,
+   "y": -120.667,
+   "w": 133.333,
+   "h": 133.333,
+   "sheet": "christmas-1"
+  },
+  "item/wise_man_gold/base": {
+   "x": -63,
+   "y": -157.667,
+   "w": 128.667,
+   "h": 163.333,
+   "sheet": "christmas-1"
+  },
+  "item/wise_man_incense/base": {
+   "x": -63.333,
+   "y": -182.667,
+   "w": 126.667,
+   "h": 188,
+   "sheet": "christmas-0"
+  },
+  "item/wise_man_myrrh/base": {
+   "x": -57,
+   "y": -161.667,
+   "w": 114,
+   "h": 167.333,
+   "sheet": "christmas-1"
+  },
+  "item/wrapping_paper/base": {
+   "x": -81,
+   "y": -101.667,
+   "w": 172.667,
+   "h": 107.333,
+   "sheet": "christmas-1"
+  },
+  "item/xmas_mug/base": {
+   "x": -42,
+   "y": -75.333,
+   "w": 104,
+   "h": 79.333,
+   "sheet": "christmas-1"
+  },
+  "item/xmas_mug/cocoa": {
+   "x": -42,
+   "y": -108,
+   "w": 104,
+   "h": 112,
+   "sheet": "christmas-1"
+  },
+  "item/xmas_mug/marsh": {
+   "x": -42,
+   "y": -108,
+   "w": 104,
+   "h": 112,
+   "sheet": "christmas-1"
+  },
+  "item/xmas_star_cookie/base": {
+   "x": -36,
+   "y": -71.333,
+   "w": 72,
+   "h": 68,
+   "sheet": "christmas-1"
+  },
+  "item/xmas_star_cookie/bitten": {
+   "x": -35.333,
+   "y": -71.333,
+   "w": 72,
+   "h": 80.667,
+   "sheet": "christmas-1"
+  }
+ },
+ "sheets": {
+  "christmas": [
+   {
+    "name": "christmas-0",
+    "image": "christmas-0.webp",
+    "data": "christmas-0.json",
+    "w": 2048,
+    "h": 2047
+   },
+   {
+    "name": "christmas-1",
+    "image": "christmas-1.webp",
+    "data": "christmas-1.json",
+    "w": 2042,
+    "h": 2022
+   },
+   {
+    "name": "dolls_christmas-0",
+    "image": "dolls_christmas-0.webp",
+    "data": "dolls_christmas-0.json",
+    "w": 2048,
+    "h": 660
+   }
+  ]
+ }
+}

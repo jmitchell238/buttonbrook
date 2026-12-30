@@ -1,0 +1,1520 @@
+{
+ "format": 1,
+ "version": 1,
+ "scale": 1.5,
+ "rig": {
+  "space": [
+   260,
+   440
+  ],
+  "joints": {
+   "origin": [
+    0,
+    0
+   ],
+   "body": [
+    0,
+    -120
+   ],
+   "head": [
+    0,
+    -215
+   ],
+   "armL": [
+    -52,
+    -200
+   ],
+   "armR": [
+    52,
+    -200
+   ],
+   "legL": [
+    -30,
+    -60
+   ],
+   "legR": [
+    30,
+    -60
+   ],
+   "handL": [
+    -94,
+    -114
+   ],
+   "handR": [
+    94,
+    -114
+   ],
+   "hat": [
+    0,
+    -370
+   ],
+   "eyes": [
+    0,
+    -300
+   ]
+  },
+  "sizes": {
+   "little": 0.6,
+   "child": 0.78,
+   "grownup": 1
+  },
+  "layers": {
+   "skin": {
+    "leg": {
+     "joint": "legL",
+     "z": 30,
+     "pair": true,
+     "tint": true
+    },
+    "body": {
+     "joint": "body",
+     "z": 40,
+     "tint": true
+    },
+    "arm": {
+     "joint": "armL",
+     "z": 50,
+     "pair": true,
+     "tint": true
+    }
+   },
+   "head": {
+    "base": {
+     "joint": "head",
+     "z": 70,
+     "tint": true
+    },
+    "detail": {
+     "joint": "head",
+     "z": 72,
+     "tint": false
+    }
+   },
+   "face": {
+    "open": {
+     "joint": "head",
+     "z": 80
+    },
+    "closed": {
+     "joint": "head",
+     "z": 80
+    },
+    "mouth": {
+     "joint": "head",
+     "z": 81
+    }
+   },
+   "hair": {
+    "back": {
+     "joint": "head",
+     "z": 20,
+     "tint": true
+    },
+    "front": {
+     "joint": "head",
+     "z": 85,
+     "tint": true
+    },
+    "detail": {
+     "joint": "head",
+     "z": 86,
+     "tint": false
+    }
+   },
+   "outfit": {
+    "under": {
+     "joint": "body",
+     "z": 41,
+     "tint": false
+    },
+    "torso": {
+     "joint": "body",
+     "z": 42,
+     "tint": true
+    },
+    "detail": {
+     "joint": "body",
+     "z": 44,
+     "tint": false
+    },
+    "sleeve": {
+     "joint": "armL",
+     "z": 52,
+     "pair": true,
+     "tint": true
+    },
+    "sleeveDetail": {
+     "joint": "armL",
+     "z": 54,
+     "pair": true,
+     "tint": false
+    },
+    "leg": {
+     "joint": "legL",
+     "z": 32,
+     "pair": true,
+     "tint": true
+    },
+    "legDetail": {
+     "joint": "legL",
+     "z": 34,
+     "pair": true,
+     "tint": false
+    }
+   },
+   "shoes": {
+    "shoe": {
+     "joint": "legL",
+     "z": 36,
+     "pair": true,
+     "tint": false
+    }
+   },
+   "hat": {
+    "main": {
+     "joint": "head",
+     "z": 95,
+     "tint": false
+    },
+    "back": {
+     "joint": "head",
+     "z": 19,
+     "tint": false
+    }
+   },
+   "extra": {
+    "back": {
+     "joint": "body",
+     "z": 10,
+     "tint": false
+    },
+    "front": {
+     "joint": "body",
+     "z": 66,
+     "tint": false
+    }
+   },
+   "fig": {
+    "tail": {
+     "joint": "origin",
+     "z": 10
+    },
+    "body": {
+     "joint": "origin",
+     "z": 40
+    },
+    "head": {
+     "joint": "origin",
+     "z": 70
+    },
+    "open": {
+     "joint": "origin",
+     "z": 80
+    },
+    "closed": {
+     "joint": "origin",
+     "z": 80
+    },
+    "mouth": {
+     "joint": "origin",
+     "z": 81
+    }
+   }
+  },
+  "skin": [
+   "#fff0dd",
+   "#ffd9b8",
+   "#f8c59a",
+   "#e6ae85",
+   "#d2976e",
+   "#b98059",
+   "#a26c4d",
+   "#8b593c",
+   "#724732",
+   "#5e3b2c"
+  ],
+  "yarn": [
+   "#5c3a34",
+   "#3d343f",
+   "#a26a40",
+   "#f29a4e",
+   "#fed57b",
+   "#ca4c42",
+   "#c4c8d2",
+   "#8f70b5",
+   "#e45d7c",
+   "#5f9aa6"
+  ],
+  "cloth": [
+   "#e25a79",
+   "#8fb066",
+   "#7ebdd0",
+   "#ffc454",
+   "#9b7ebd",
+   "#ff8954",
+   "#479089",
+   "#90607a",
+   "#ffffff"
+  ],
+  "light": {
+   "day": {
+    "things": "#ffffff",
+    "dolls": "#ffffff"
+   },
+   "dusk": {
+    "things": "#ffd6bc",
+    "dolls": "#ffe8da"
+   },
+   "night": {
+    "things": "#989fd8",
+    "dolls": "#c6c7ee"
+   }
+  },
+  "frameOrigin": "origin"
+ },
+ "sets": [
+  {
+   "id": "bakery",
+   "data": "data/bakery.json",
+   "sheets": [
+    {
+     "name": "bakery-0",
+     "image": "bakery-0.webp",
+     "data": "bakery-0.json",
+     "w": 2043,
+     "h": 2045
+    },
+    {
+     "name": "bakery-1",
+     "image": "bakery-1.webp",
+     "data": "bakery-1.json",
+     "w": 2046,
+     "h": 748
+    }
+   ],
+   "files": [
+    "data/bakery.json",
+    "bakery-0.webp",
+    "bakery-0.json",
+    "bakery-1.webp",
+    "bakery-1.json"
+   ],
+   "bytes": 612407
+  },
+  {
+   "id": "christmas",
+   "data": "data/christmas.json",
+   "sheets": [
+    {
+     "name": "christmas-0",
+     "image": "christmas-0.webp",
+     "data": "christmas-0.json",
+     "w": 2048,
+     "h": 2047
+    },
+    {
+     "name": "christmas-1",
+     "image": "christmas-1.webp",
+     "data": "christmas-1.json",
+     "w": 2042,
+     "h": 2022
+    },
+    {
+     "name": "dolls_christmas-0",
+     "image": "dolls_christmas-0.webp",
+     "data": "dolls_christmas-0.json",
+     "w": 2048,
+     "h": 660
+    }
+   ],
+   "files": [
+    "data/christmas.json",
+    "christmas-0.webp",
+    "christmas-0.json",
+    "christmas-1.webp",
+    "christmas-1.json",
+    "dolls_christmas-0.webp",
+    "dolls_christmas-0.json"
+   ],
+   "bytes": 1207863
+  },
+  {
+   "id": "christmas_village",
+   "data": "data/christmas_village.json",
+   "sheets": [
+    {
+     "name": "christmas_village-0",
+     "image": "christmas_village-0.webp",
+     "data": "christmas_village-0.json",
+     "w": 2030,
+     "h": 2045
+    },
+    {
+     "name": "christmas_village-1",
+     "image": "christmas_village-1.webp",
+     "data": "christmas_village-1.json",
+     "w": 2035,
+     "h": 2048
+    },
+    {
+     "name": "christmas_village-2",
+     "image": "christmas_village-2.webp",
+     "data": "christmas_village-2.json",
+     "w": 1905,
+     "h": 180
+    },
+    {
+     "name": "dolls_christmas_village-0",
+     "image": "dolls_christmas_village-0.webp",
+     "data": "dolls_christmas_village-0.json",
+     "w": 2026,
+     "h": 493
+    }
+   ],
+   "files": [
+    "data/christmas_village.json",
+    "christmas_village-0.webp",
+    "christmas_village-0.json",
+    "christmas_village-1.webp",
+    "christmas_village-1.json",
+    "christmas_village-2.webp",
+    "christmas_village-2.json",
+    "dolls_christmas_village-0.webp",
+    "dolls_christmas_village-0.json"
+   ],
+   "bytes": 1111155
+  },
+  {
+   "id": "clinic",
+   "data": "data/clinic.json",
+   "sheets": [
+    {
+     "name": "clinic-0",
+     "image": "clinic-0.webp",
+     "data": "clinic-0.json",
+     "w": 2041,
+     "h": 2045
+    },
+    {
+     "name": "clinic-1",
+     "image": "clinic-1.webp",
+     "data": "clinic-1.json",
+     "w": 2045,
+     "h": 1343
+    },
+    {
+     "name": "dolls_clinic-0",
+     "image": "dolls_clinic-0.webp",
+     "data": "dolls_clinic-0.json",
+     "w": 2043,
+     "h": 312
+    }
+   ],
+   "files": [
+    "data/clinic.json",
+    "clinic-0.webp",
+    "clinic-0.json",
+    "clinic-1.webp",
+    "clinic-1.json",
+    "dolls_clinic-0.webp",
+    "dolls_clinic-0.json"
+   ],
+   "bytes": 898546
+  },
+  {
+   "id": "dolls",
+   "data": "data/dolls.json",
+   "always": true,
+   "sheets": [
+    {
+     "name": "dolls-0",
+     "image": "dolls-0.webp",
+     "data": "dolls-0.json",
+     "w": 2048,
+     "h": 2048
+    },
+    {
+     "name": "dolls-1",
+     "image": "dolls-1.webp",
+     "data": "dolls-1.json",
+     "w": 1736,
+     "h": 182
+    }
+   ],
+   "files": [
+    "data/dolls.json",
+    "dolls-0.webp",
+    "dolls-0.json",
+    "dolls-1.webp",
+    "dolls-1.json"
+   ],
+   "bytes": 392756
+  },
+  {
+   "id": "home",
+   "data": "data/home.json",
+   "sheets": [
+    {
+     "name": "home-0",
+     "image": "home-0.webp",
+     "data": "home-0.json",
+     "w": 2042,
+     "h": 2045
+    },
+    {
+     "name": "home-1",
+     "image": "home-1.webp",
+     "data": "home-1.json",
+     "w": 2036,
+     "h": 2045
+    },
+    {
+     "name": "home-2",
+     "image": "home-2.webp",
+     "data": "home-2.json",
+     "w": 2043,
+     "h": 2048
+    },
+    {
+     "name": "home-3",
+     "image": "home-3.webp",
+     "data": "home-3.json",
+     "w": 1992,
+     "h": 695
+    }
+   ],
+   "files": [
+    "data/home.json",
+    "home-0.webp",
+    "home-0.json",
+    "home-1.webp",
+    "home-1.json",
+    "home-2.webp",
+    "home-2.json",
+    "home-3.webp",
+    "home-3.json"
+   ],
+   "bytes": 1156335
+  },
+  {
+   "id": "market",
+   "data": "data/market.json",
+   "sheets": [
+    {
+     "name": "market-0",
+     "image": "market-0.webp",
+     "data": "market-0.json",
+     "w": 2045,
+     "h": 2046
+    },
+    {
+     "name": "market-1",
+     "image": "market-1.webp",
+     "data": "market-1.json",
+     "w": 2045,
+     "h": 1163
+    }
+   ],
+   "files": [
+    "data/market.json",
+    "market-0.webp",
+    "market-0.json",
+    "market-1.webp",
+    "market-1.json"
+   ],
+   "bytes": 622972
+  },
+  {
+   "id": "new_year",
+   "data": "data/new_year.json",
+   "sheets": [
+    {
+     "name": "new_year-0",
+     "image": "new_year-0.webp",
+     "data": "new_year-0.json",
+     "w": 2044,
+     "h": 2044
+    },
+    {
+     "name": "new_year-1",
+     "image": "new_year-1.webp",
+     "data": "new_year-1.json",
+     "w": 2047,
+     "h": 1319
+    },
+    {
+     "name": "dolls_new_year-0",
+     "image": "dolls_new_year-0.webp",
+     "data": "dolls_new_year-0.json",
+     "w": 2045,
+     "h": 391
+    }
+   ],
+   "files": [
+    "data/new_year.json",
+    "new_year-0.webp",
+    "new_year-0.json",
+    "new_year-1.webp",
+    "new_year-1.json",
+    "dolls_new_year-0.webp",
+    "dolls_new_year-0.json"
+   ],
+   "bytes": 1017403
+  },
+  {
+   "id": "new_year_sky",
+   "data": "data/new_year_sky.json",
+   "sheets": [
+    {
+     "name": "new_year_sky-0",
+     "image": "new_year_sky-0.webp",
+     "data": "new_year_sky-0.json",
+     "w": 2044,
+     "h": 2048
+    },
+    {
+     "name": "new_year_sky-1",
+     "image": "new_year_sky-1.webp",
+     "data": "new_year_sky-1.json",
+     "w": 2045,
+     "h": 2046
+    },
+    {
+     "name": "new_year_sky-2",
+     "image": "new_year_sky-2.webp",
+     "data": "new_year_sky-2.json",
+     "w": 2035,
+     "h": 807
+    },
+    {
+     "name": "dolls_new_year_sky-0",
+     "image": "dolls_new_year_sky-0.webp",
+     "data": "dolls_new_year_sky-0.json",
+     "w": 2027,
+     "h": 442
+    }
+   ],
+   "files": [
+    "data/new_year_sky.json",
+    "new_year_sky-0.webp",
+    "new_year_sky-0.json",
+    "new_year_sky-1.webp",
+    "new_year_sky-1.json",
+    "new_year_sky-2.webp",
+    "new_year_sky-2.json",
+    "dolls_new_year_sky-0.webp",
+    "dolls_new_year_sky-0.json"
+   ],
+   "bytes": 1582340
+  },
+  {
+   "id": "outdoors",
+   "data": "data/outdoors.json",
+   "sheets": [
+    {
+     "name": "outdoors-0",
+     "image": "outdoors-0.webp",
+     "data": "outdoors-0.json",
+     "w": 2039,
+     "h": 2044
+    },
+    {
+     "name": "outdoors-1",
+     "image": "outdoors-1.webp",
+     "data": "outdoors-1.json",
+     "w": 2045,
+     "h": 2045
+    },
+    {
+     "name": "outdoors-2",
+     "image": "outdoors-2.webp",
+     "data": "outdoors-2.json",
+     "w": 2039,
+     "h": 937
+    }
+   ],
+   "files": [
+    "data/outdoors.json",
+    "outdoors-0.webp",
+    "outdoors-0.json",
+    "outdoors-1.webp",
+    "outdoors-1.json",
+    "outdoors-2.webp",
+    "outdoors-2.json"
+   ],
+   "bytes": 1029642
+  },
+  {
+   "id": "school",
+   "data": "data/school.json",
+   "sheets": [
+    {
+     "name": "school-0",
+     "image": "school-0.webp",
+     "data": "school-0.json",
+     "w": 2047,
+     "h": 2038
+    },
+    {
+     "name": "school-1",
+     "image": "school-1.webp",
+     "data": "school-1.json",
+     "w": 2044,
+     "h": 895
+    }
+   ],
+   "files": [
+    "data/school.json",
+    "school-0.webp",
+    "school-0.json",
+    "school-1.webp",
+    "school-1.json"
+   ],
+   "bytes": 660629
+  },
+  {
+   "id": "shop",
+   "data": "data/shop.json",
+   "sheets": [
+    {
+     "name": "shop-0",
+     "image": "shop-0.webp",
+     "data": "shop-0.json",
+     "w": 2046,
+     "h": 2048
+    },
+    {
+     "name": "shop-1",
+     "image": "shop-1.webp",
+     "data": "shop-1.json",
+     "w": 2046,
+     "h": 1657
+    },
+    {
+     "name": "dolls_shop-0",
+     "image": "dolls_shop-0.webp",
+     "data": "dolls_shop-0.json",
+     "w": 2044,
+     "h": 633
+    }
+   ],
+   "files": [
+    "data/shop.json",
+    "shop-0.webp",
+    "shop-0.json",
+    "shop-1.webp",
+    "shop-1.json",
+    "dolls_shop-0.webp",
+    "dolls_shop-0.json"
+   ],
+   "bytes": 706197
+  },
+  {
+   "id": "ui",
+   "data": "data/ui.json",
+   "always": true,
+   "sheets": [
+    {
+     "name": "ui-0",
+     "image": "ui-0.webp",
+     "data": "ui-0.json",
+     "w": 2044,
+     "h": 2047
+    },
+    {
+     "name": "ui-1",
+     "image": "ui-1.webp",
+     "data": "ui-1.json",
+     "w": 2035,
+     "h": 1339
+    }
+   ],
+   "files": [
+    "data/ui.json",
+    "ui-0.webp",
+    "ui-0.json",
+    "ui-1.webp",
+    "ui-1.json"
+   ],
+   "bytes": 576915
+  }
+ ],
+ "scenes": [
+  {
+   "id": "kitchen",
+   "name": "Cottage kitchen",
+   "width": 2600,
+   "theme": "day",
+   "ambient": "indoor",
+   "sets": [
+    "home"
+   ],
+   "order": 1,
+   "set": "home",
+   "data": "data/scene-kitchen.json",
+   "files": [
+    "data/scene-kitchen.json",
+    "scene-kitchen-day-0.webp",
+    "scene-kitchen-day-1.webp",
+    "scene-kitchen-day-2.webp",
+    "scene-kitchen-dusk-0.webp",
+    "scene-kitchen-dusk-1.webp",
+    "scene-kitchen-dusk-2.webp",
+    "scene-kitchen-night-0.webp",
+    "scene-kitchen-night-1.webp",
+    "scene-kitchen-night-2.webp"
+   ],
+   "bytes": 408677
+  },
+  {
+   "id": "bedroom",
+   "name": "Bedroom",
+   "width": 2400,
+   "theme": "day",
+   "ambient": "indoor",
+   "sets": [
+    "home"
+   ],
+   "order": 2,
+   "set": "home",
+   "data": "data/scene-bedroom.json",
+   "files": [
+    "data/scene-bedroom.json",
+    "scene-bedroom-day-0.webp",
+    "scene-bedroom-day-1.webp",
+    "scene-bedroom-day-2.webp",
+    "scene-bedroom-dusk-0.webp",
+    "scene-bedroom-dusk-1.webp",
+    "scene-bedroom-dusk-2.webp",
+    "scene-bedroom-night-0.webp",
+    "scene-bedroom-night-1.webp",
+    "scene-bedroom-night-2.webp"
+   ],
+   "bytes": 212306
+  },
+  {
+   "id": "bathroom",
+   "name": "Bathroom",
+   "width": 2200,
+   "theme": "day",
+   "ambient": "indoor",
+   "sets": [
+    "home"
+   ],
+   "order": 3,
+   "set": "home",
+   "data": "data/scene-bathroom.json",
+   "files": [
+    "data/scene-bathroom.json",
+    "scene-bathroom-day-0.webp",
+    "scene-bathroom-day-1.webp",
+    "scene-bathroom-day-2.webp",
+    "scene-bathroom-dusk-0.webp",
+    "scene-bathroom-dusk-1.webp",
+    "scene-bathroom-dusk-2.webp",
+    "scene-bathroom-night-0.webp",
+    "scene-bathroom-night-1.webp",
+    "scene-bathroom-night-2.webp"
+   ],
+   "bytes": 172021
+  },
+  {
+   "id": "garden",
+   "name": "Back garden",
+   "width": 2600,
+   "theme": "day",
+   "ambient": "garden",
+   "sets": [
+    "outdoors"
+   ],
+   "order": 4,
+   "set": "outdoors",
+   "data": "data/scene-garden.json",
+   "files": [
+    "data/scene-garden.json",
+    "scene-garden-day-0.webp",
+    "scene-garden-day-1.webp",
+    "scene-garden-day-2.webp",
+    "scene-garden-dusk-0.webp",
+    "scene-garden-dusk-1.webp",
+    "scene-garden-dusk-2.webp",
+    "scene-garden-night-0.webp",
+    "scene-garden-night-1.webp",
+    "scene-garden-night-2.webp"
+   ],
+   "bytes": 366862
+  },
+  {
+   "id": "bakery",
+   "name": "Bakery",
+   "width": 2800,
+   "theme": "day",
+   "ambient": "indoor",
+   "sets": [
+    "bakery"
+   ],
+   "order": 5,
+   "set": "bakery",
+   "data": "data/scene-bakery.json",
+   "files": [
+    "data/scene-bakery.json",
+    "scene-bakery-day-0.webp",
+    "scene-bakery-day-1.webp",
+    "scene-bakery-day-2.webp",
+    "scene-bakery-dusk-0.webp",
+    "scene-bakery-dusk-1.webp",
+    "scene-bakery-dusk-2.webp",
+    "scene-bakery-night-0.webp",
+    "scene-bakery-night-1.webp",
+    "scene-bakery-night-2.webp"
+   ],
+   "bytes": 331711
+  },
+  {
+   "id": "dress_shop",
+   "name": "Dress shop",
+   "width": 2800,
+   "theme": "day",
+   "ambient": "indoor",
+   "sets": [
+    "shop"
+   ],
+   "order": 5,
+   "set": "shop",
+   "data": "data/scene-dress_shop.json",
+   "files": [
+    "data/scene-dress_shop.json",
+    "scene-dress_shop-day-0.webp",
+    "scene-dress_shop-day-1.webp",
+    "scene-dress_shop-day-2.webp",
+    "scene-dress_shop-dusk-0.webp",
+    "scene-dress_shop-dusk-1.webp",
+    "scene-dress_shop-dusk-2.webp",
+    "scene-dress_shop-night-0.webp",
+    "scene-dress_shop-night-1.webp",
+    "scene-dress_shop-night-2.webp"
+   ],
+   "bytes": 332516
+  },
+  {
+   "id": "school",
+   "name": "Schoolroom",
+   "width": 2800,
+   "theme": "day",
+   "ambient": "indoor",
+   "sets": [
+    "school"
+   ],
+   "order": 6,
+   "set": "school",
+   "data": "data/scene-school.json",
+   "files": [
+    "data/scene-school.json",
+    "scene-school-day-0.webp",
+    "scene-school-day-1.webp",
+    "scene-school-day-2.webp",
+    "scene-school-dusk-0.webp",
+    "scene-school-dusk-1.webp",
+    "scene-school-dusk-2.webp",
+    "scene-school-night-0.webp",
+    "scene-school-night-1.webp",
+    "scene-school-night-2.webp"
+   ],
+   "bytes": 353790
+  },
+  {
+   "id": "clinic",
+   "name": "Mending clinic",
+   "width": 2600,
+   "theme": "day",
+   "ambient": "indoor",
+   "sets": [
+    "clinic"
+   ],
+   "order": 8,
+   "set": "clinic",
+   "data": "data/scene-clinic.json",
+   "files": [
+    "data/scene-clinic.json",
+    "scene-clinic-day-0.webp",
+    "scene-clinic-day-1.webp",
+    "scene-clinic-day-2.webp",
+    "scene-clinic-dusk-0.webp",
+    "scene-clinic-dusk-1.webp",
+    "scene-clinic-dusk-2.webp",
+    "scene-clinic-night-0.webp",
+    "scene-clinic-night-1.webp",
+    "scene-clinic-night-2.webp"
+   ],
+   "bytes": 271431
+  },
+  {
+   "id": "brook_park",
+   "name": "Brook park",
+   "width": 2800,
+   "theme": "day",
+   "ambient": "garden",
+   "sets": [
+    "outdoors"
+   ],
+   "order": 9,
+   "set": "outdoors",
+   "data": "data/scene-brook_park.json",
+   "files": [
+    "data/scene-brook_park.json",
+    "scene-brook_park-day-0.webp",
+    "scene-brook_park-day-1.webp",
+    "scene-brook_park-day-2.webp",
+    "scene-brook_park-dusk-0.webp",
+    "scene-brook_park-dusk-1.webp",
+    "scene-brook_park-dusk-2.webp",
+    "scene-brook_park-night-0.webp",
+    "scene-brook_park-night-1.webp",
+    "scene-brook_park-night-2.webp"
+   ],
+   "bytes": 379610
+  },
+  {
+   "id": "market",
+   "name": "Market square",
+   "width": 2800,
+   "theme": "day",
+   "ambient": "garden",
+   "sets": [
+    "market"
+   ],
+   "order": 10,
+   "set": "market",
+   "data": "data/scene-market.json",
+   "files": [
+    "data/scene-market.json",
+    "scene-market-day-0.webp",
+    "scene-market-day-1.webp",
+    "scene-market-day-2.webp",
+    "scene-market-dusk-0.webp",
+    "scene-market-dusk-1.webp",
+    "scene-market-dusk-2.webp",
+    "scene-market-night-0.webp",
+    "scene-market-night-1.webp",
+    "scene-market-night-2.webp"
+   ],
+   "bytes": 501220
+  },
+  {
+   "id": "snowy_square",
+   "name": "Snowy square",
+   "width": 2800,
+   "theme": "day",
+   "ambient": "snow",
+   "sets": [
+    "christmas_village"
+   ],
+   "order": 12,
+   "set": "christmas_village",
+   "data": "data/scene-snowy_square.json",
+   "files": [
+    "data/scene-snowy_square.json",
+    "scene-snowy_square-day-0.webp",
+    "scene-snowy_square-day-1.webp",
+    "scene-snowy_square-day-2.webp",
+    "scene-snowy_square-dusk-0.webp",
+    "scene-snowy_square-dusk-1.webp",
+    "scene-snowy_square-dusk-2.webp",
+    "scene-snowy_square-night-0.webp",
+    "scene-snowy_square-night-1.webp",
+    "scene-snowy_square-night-2.webp"
+   ],
+   "bytes": 364472
+  },
+  {
+   "id": "christmas_parlor",
+   "name": "Christmas parlour",
+   "width": 2800,
+   "theme": "day",
+   "ambient": "indoor",
+   "sets": [
+    "christmas"
+   ],
+   "set": "christmas",
+   "data": "data/scene-christmas_parlor.json",
+   "files": [
+    "data/scene-christmas_parlor.json",
+    "scene-christmas_parlor-day-0.webp",
+    "scene-christmas_parlor-day-1.webp",
+    "scene-christmas_parlor-day-2.webp",
+    "scene-christmas_parlor-dusk-0.webp",
+    "scene-christmas_parlor-dusk-1.webp",
+    "scene-christmas_parlor-dusk-2.webp",
+    "scene-christmas_parlor-night-0.webp",
+    "scene-christmas_parlor-night-1.webp",
+    "scene-christmas_parlor-night-2.webp"
+   ],
+   "bytes": 420638
+  },
+  {
+   "id": "party_hall",
+   "name": "Party hall",
+   "width": 2600,
+   "theme": "night",
+   "ambient": "party",
+   "sets": [
+    "new_year"
+   ],
+   "set": "new_year",
+   "data": "data/scene-party_hall.json",
+   "files": [
+    "data/scene-party_hall.json",
+    "scene-party_hall-day-0.webp",
+    "scene-party_hall-day-1.webp",
+    "scene-party_hall-day-2.webp",
+    "scene-party_hall-dusk-0.webp",
+    "scene-party_hall-dusk-1.webp",
+    "scene-party_hall-dusk-2.webp",
+    "scene-party_hall-night-0.webp",
+    "scene-party_hall-night-1.webp",
+    "scene-party_hall-night-2.webp"
+   ],
+   "bytes": 369144
+  },
+  {
+   "id": "rooftop",
+   "name": "Rooftop",
+   "width": 2600,
+   "theme": "night",
+   "ambient": "garden",
+   "sets": [
+    "new_year_sky"
+   ],
+   "set": "new_year_sky",
+   "data": "data/scene-rooftop.json",
+   "files": [
+    "data/scene-rooftop.json",
+    "scene-rooftop-day-0.webp",
+    "scene-rooftop-day-1.webp",
+    "scene-rooftop-day-2.webp",
+    "scene-rooftop-dusk-0.webp",
+    "scene-rooftop-dusk-1.webp",
+    "scene-rooftop-dusk-2.webp",
+    "scene-rooftop-night-0.webp",
+    "scene-rooftop-night-1.webp",
+    "scene-rooftop-night-2.webp"
+   ],
+   "bytes": 263782
+  }
+ ],
+ "packs": [
+  {
+   "id": "christmas",
+   "name": "Christmas",
+   "season": "winter",
+   "sets": [
+    "christmas",
+    "christmas_village"
+   ],
+   "scenes": [
+    "christmas_parlor",
+    "snowy_square"
+   ],
+   "dolls": {
+    "outfits": [
+     "christmas_pajamas",
+     "reindeer_jumper",
+     "velvet_party_dress",
+     "angel_robe",
+     "shepherd_robe",
+     "xv_snowsuit",
+     "xv_duffle_coat",
+     "xv_skating_dress",
+     "xv_snow_jumper"
+    ],
+    "hats": [
+     "reindeer_antlers",
+     "play_halo",
+     "pom_hat",
+     "holly_crown",
+     "elf_hat",
+     "shepherd_headcloth",
+     "xv_earmuffs",
+     "xv_flap_hat",
+     "xv_fur_hood"
+    ],
+    "extras": [
+     "angel_wings",
+     "jingle_collar",
+     "xv_knit_scarf",
+     "xv_wool_mittens"
+    ],
+    "shoes": [
+     "elf_slippers",
+     "xv_snow_boots",
+     "xv_ice_skates"
+    ]
+   },
+   "set": "christmas",
+   "data": "data/pack-christmas.json",
+   "files": [
+    "data/pack-christmas.json",
+    "map_christmas-0.webp",
+    "map_christmas-0.json",
+    "data/christmas.json",
+    "christmas-0.webp",
+    "christmas-0.json",
+    "christmas-1.webp",
+    "christmas-1.json",
+    "dolls_christmas-0.webp",
+    "dolls_christmas-0.json",
+    "data/christmas_village.json",
+    "christmas_village-0.webp",
+    "christmas_village-0.json",
+    "christmas_village-1.webp",
+    "christmas_village-1.json",
+    "christmas_village-2.webp",
+    "christmas_village-2.json",
+    "dolls_christmas_village-0.webp",
+    "dolls_christmas_village-0.json",
+    "data/scene-christmas_parlor.json",
+    "scene-christmas_parlor-day-0.webp",
+    "scene-christmas_parlor-day-1.webp",
+    "scene-christmas_parlor-day-2.webp",
+    "scene-christmas_parlor-dusk-0.webp",
+    "scene-christmas_parlor-dusk-1.webp",
+    "scene-christmas_parlor-dusk-2.webp",
+    "scene-christmas_parlor-night-0.webp",
+    "scene-christmas_parlor-night-1.webp",
+    "scene-christmas_parlor-night-2.webp",
+    "data/scene-snowy_square.json",
+    "scene-snowy_square-day-0.webp",
+    "scene-snowy_square-day-1.webp",
+    "scene-snowy_square-day-2.webp",
+    "scene-snowy_square-dusk-0.webp",
+    "scene-snowy_square-dusk-1.webp",
+    "scene-snowy_square-dusk-2.webp",
+    "scene-snowy_square-night-0.webp",
+    "scene-snowy_square-night-1.webp",
+    "scene-snowy_square-night-2.webp"
+   ],
+   "bytes": 3146186
+  },
+  {
+   "id": "new_year",
+   "name": "New Year's",
+   "season": "winter",
+   "sets": [
+    "new_year",
+    "new_year_sky"
+   ],
+   "scenes": [
+    "party_hall",
+    "rooftop"
+   ],
+   "dolls": {
+    "hats": [
+     "ny_top_hat",
+     "ny_tiara",
+     "ny_cone_hat",
+     "ny_star_band",
+     "sky_moon_band",
+     "sky_earflap_hat"
+    ],
+    "extras": [
+     "ny_star_glasses",
+     "ny_heart_glasses",
+     "ny_bow_tie",
+     "ny_boa",
+     "sky_glow_bracelets",
+     "sky_glow_necklace",
+     "sky_moon_cape",
+     "sky_patch_cape"
+    ],
+    "outfits": [
+     "ny_sparkle_dress",
+     "ny_party_suit",
+     "ny_disco_jumpsuit",
+     "sky_star_pajamas",
+     "sky_knit_poncho"
+    ],
+    "shoes": [
+     "ny_glitter_shoes",
+     "sky_bunny_slippers",
+     "sky_star_boots"
+    ]
+   },
+   "set": "new_year",
+   "data": "data/pack-new_year.json",
+   "files": [
+    "data/pack-new_year.json",
+    "map_new_year-0.webp",
+    "map_new_year-0.json",
+    "data/new_year.json",
+    "new_year-0.webp",
+    "new_year-0.json",
+    "new_year-1.webp",
+    "new_year-1.json",
+    "dolls_new_year-0.webp",
+    "dolls_new_year-0.json",
+    "data/new_year_sky.json",
+    "new_year_sky-0.webp",
+    "new_year_sky-0.json",
+    "new_year_sky-1.webp",
+    "new_year_sky-1.json",
+    "new_year_sky-2.webp",
+    "new_year_sky-2.json",
+    "dolls_new_year_sky-0.webp",
+    "dolls_new_year_sky-0.json",
+    "data/scene-party_hall.json",
+    "scene-party_hall-day-0.webp",
+    "scene-party_hall-day-1.webp",
+    "scene-party_hall-day-2.webp",
+    "scene-party_hall-dusk-0.webp",
+    "scene-party_hall-dusk-1.webp",
+    "scene-party_hall-dusk-2.webp",
+    "scene-party_hall-night-0.webp",
+    "scene-party_hall-night-1.webp",
+    "scene-party_hall-night-2.webp",
+    "data/scene-rooftop.json",
+    "scene-rooftop-day-0.webp",
+    "scene-rooftop-day-1.webp",
+    "scene-rooftop-day-2.webp",
+    "scene-rooftop-dusk-0.webp",
+    "scene-rooftop-dusk-1.webp",
+    "scene-rooftop-dusk-2.webp",
+    "scene-rooftop-night-0.webp",
+    "scene-rooftop-night-1.webp",
+    "scene-rooftop-night-2.webp"
+   ],
+   "bytes": 3297918
+  }
+ ],
+ "order": [
+  "kitchen",
+  "bedroom",
+  "bathroom",
+  "garden",
+  "bakery",
+  "dress_shop",
+  "school",
+  "clinic",
+  "brook_park",
+  "market",
+  "snowy_square",
+  "christmas_parlor",
+  "party_hall",
+  "rooftop"
+ ],
+ "frames": {
+  "cover/christmas": {
+   "x": 0,
+   "y": 0,
+   "w": 600,
+   "h": 400,
+   "sheet": "map_christmas-0"
+  },
+  "cover/new_year": {
+   "x": 0,
+   "y": 0,
+   "w": 600,
+   "h": 400,
+   "sheet": "map_new_year-0"
+  },
+  "patch/bakery": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_bakery-0"
+  },
+  "patch/bathroom": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_home-0"
+  },
+  "patch/bedroom": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_home-0"
+  },
+  "patch/brook_park": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_outdoors-0"
+  },
+  "patch/christmas_parlor": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_christmas-0"
+  },
+  "patch/clinic": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_clinic-0"
+  },
+  "patch/dress_shop": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_shop-0"
+  },
+  "patch/garden": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_outdoors-0"
+  },
+  "patch/kitchen": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_home-0"
+  },
+  "patch/market": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_market-0"
+  },
+  "patch/party_hall": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_new_year-0"
+  },
+  "patch/rooftop": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_new_year_sky-0"
+  },
+  "patch/school": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_school-0"
+  },
+  "patch/snowy_square": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_christmas_village-0"
+  }
+ },
+ "sheets": {
+  "map_bakery": [
+   {
+    "name": "map_bakery-0",
+    "image": "map_bakery-0.webp",
+    "data": "map_bakery-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ],
+  "map_home": [
+   {
+    "name": "map_home-0",
+    "image": "map_home-0.webp",
+    "data": "map_home-0.json",
+    "w": 998,
+    "h": 334
+   }
+  ],
+  "map_outdoors": [
+   {
+    "name": "map_outdoors-0",
+    "image": "map_outdoors-0.webp",
+    "data": "map_outdoors-0.json",
+    "w": 666,
+    "h": 334
+   }
+  ],
+  "map_christmas": [
+   {
+    "name": "map_christmas-0",
+    "image": "map_christmas-0.webp",
+    "data": "map_christmas-0.json",
+    "w": 1236,
+    "h": 604
+   }
+  ],
+  "map_clinic": [
+   {
+    "name": "map_clinic-0",
+    "image": "map_clinic-0.webp",
+    "data": "map_clinic-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ],
+  "map_shop": [
+   {
+    "name": "map_shop-0",
+    "image": "map_shop-0.webp",
+    "data": "map_shop-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ],
+  "map_market": [
+   {
+    "name": "map_market-0",
+    "image": "map_market-0.webp",
+    "data": "map_market-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ],
+  "map_new_year": [
+   {
+    "name": "map_new_year-0",
+    "image": "map_new_year-0.webp",
+    "data": "map_new_year-0.json",
+    "w": 1236,
+    "h": 604
+   }
+  ],
+  "map_new_year_sky": [
+   {
+    "name": "map_new_year_sky-0",
+    "image": "map_new_year_sky-0.webp",
+    "data": "map_new_year_sky-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ],
+  "map_school": [
+   {
+    "name": "map_school-0",
+    "image": "map_school-0.webp",
+    "data": "map_school-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ],
+  "map_christmas_village": [
+   {
+    "name": "map_christmas_village-0",
+    "image": "map_christmas_village-0.webp",
+    "data": "map_christmas_village-0.json",
+    "w": 334,
+    "h": 334
+   }
+  ]
+ },
+ "retired": {}
+}

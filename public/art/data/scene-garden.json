@@ -1,0 +1,259 @@
+{
+ "format": 1,
+ "set": "outdoors",
+ "scenes": [
+  {
+   "id": "garden",
+   "name": "Back garden",
+   "width": 2600,
+   "sets": [
+    "outdoors"
+   ],
+   "theme": "day",
+   "place": [
+    {
+     "item": "od_treehouse",
+     "x": 290,
+     "y": 922,
+     "state": "on"
+    },
+    {
+     "item": "od_birdhouse",
+     "x": 672,
+     "y": 906
+    },
+    {
+     "item": "od_bed_soil",
+     "x": 894,
+     "y": 934
+    },
+    {
+     "item": "od_bed_sprouts",
+     "x": 1190,
+     "y": 930
+    },
+    {
+     "item": "od_bed_buds",
+     "x": 1486,
+     "y": 932
+    },
+    {
+     "item": "od_pear_tree",
+     "x": 1785,
+     "y": 906
+    },
+    {
+     "item": "od_tent",
+     "x": 2340,
+     "y": 948
+    },
+    {
+     "item": "od_campfire",
+     "x": 2060,
+     "y": 1012,
+     "state": "on"
+    },
+    {
+     "item": "od_string_lights",
+     "x": 2344,
+     "y": 450,
+     "state": "on"
+    },
+    {
+     "item": "od_butterfly",
+     "x": 1330,
+     "y": 640
+    },
+    {
+     "item": "od_wheelbarrow",
+     "x": 146,
+     "y": 1076
+    },
+    {
+     "item": "od_bucket",
+     "x": 718,
+     "y": 1012
+    },
+    {
+     "item": "od_tulip_seeds",
+     "x": 858,
+     "y": 1016
+    },
+    {
+     "item": "od_sun_seeds",
+     "x": 940,
+     "y": 1024
+    },
+    {
+     "item": "od_trowel",
+     "x": 1052,
+     "y": 1012
+    },
+    {
+     "item": "od_leaf_pile",
+     "x": 610,
+     "y": 1168
+    },
+    {
+     "item": "od_picnic_blanket",
+     "x": 1330,
+     "y": 1160
+    },
+    {
+     "item": "od_picnic_basket",
+     "x": 1196,
+     "y": 1132
+    },
+    {
+     "item": "od_sandwich",
+     "x": 1330,
+     "y": 1132
+    },
+    {
+     "item": "od_lemonade",
+     "x": 1450,
+     "y": 1132
+    },
+    {
+     "item": "od_toadstools",
+     "x": 1620,
+     "y": 1010
+    },
+    {
+     "item": "od_mallow_bag",
+     "x": 1900,
+     "y": 1088
+    },
+    {
+     "item": "od_stick",
+     "x": 1780,
+     "y": 1140
+    },
+    {
+     "item": "od_log_seat",
+     "x": 2110,
+     "y": 1140
+    },
+    {
+     "item": "od_sleeping_bag",
+     "x": 2420,
+     "y": 1120
+    },
+    {
+     "item": "od_snail",
+     "x": 790,
+     "y": 1150
+    },
+    {
+     "item": "od_ladybug",
+     "x": 1000,
+     "y": 1120
+    }
+   ],
+   "dolls": [
+    "nana_tansy"
+   ],
+   "lights": [
+    [
+     2070,
+     950,
+     330,
+     "#ff9a4a"
+    ],
+    [
+     290,
+     480,
+     220,
+     "#ffd27a"
+    ]
+   ],
+   "ambient": "garden",
+   "order": 4,
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "garden": {
+   "day": [
+    {
+     "file": "scene-garden-day-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-garden-day-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-garden-day-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-garden-dusk-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-garden-dusk-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-garden-dusk-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-garden-night-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-garden-night-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-garden-night-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/garden": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_outdoors-0"
+  }
+ },
+ "sheets": {
+  "map_outdoors": [
+   {
+    "name": "map_outdoors-0",
+    "image": "map_outdoors-0.webp",
+    "data": "map_outdoors-0.json",
+    "w": 666,
+    "h": 334
+   }
+  ]
+ }
+}

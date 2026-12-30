@@ -1,0 +1,2613 @@
+{
+ "format": 1,
+ "set": "bakery",
+ "items": [
+  {
+   "id": "baguette",
+   "name": "Long loaf",
+   "set": "bakery",
+   "size": [
+    200,
+    56
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "wear": "hand"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "bakery_case",
+   "name": "Cake case",
+   "set": "bakery",
+   "size": [
+    488,
+    356
+   ],
+   "tags": [
+    "bakery",
+    "furniture",
+    "container"
+   ],
+   "parts": {
+    "fixed": true,
+    "container": {
+     "slots": [
+      [
+       -160,
+       -232
+      ],
+      [
+       -58,
+       -232
+      ],
+      [
+       58,
+       -232
+      ],
+      [
+       160,
+       -232
+      ],
+      [
+       -160,
+       -132
+      ],
+      [
+       -58,
+       -132
+      ],
+      [
+       58,
+       -132
+      ],
+      [
+       160,
+       -132
+      ]
+     ],
+     "accepts": [
+      "food",
+      "drink",
+      "dish"
+     ]
+    },
+    "surface": [
+     [
+      -210,
+      210,
+      -354
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "bakery_counter",
+   "name": "Shop counter",
+   "set": "bakery",
+   "size": [
+    576,
+    232
+   ],
+   "tags": [
+    "bakery",
+    "furniture",
+    "shop"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -270,
+      270,
+      -228
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "bakery_oven",
+   "name": "Brick oven",
+   "set": "bakery",
+   "size": [
+    400,
+    540
+   ],
+   "tags": [
+    "bakery",
+    "furniture",
+    "cooking",
+    "hot"
+   ],
+   "parts": {
+    "fixed": true,
+    "cook": "bake",
+    "surface": [
+     [
+      -90,
+      90,
+      -122
+     ]
+    ],
+    "toggle": {
+     "on": "on",
+     "light": [
+      0,
+      -180,
+      300,
+      "#ff9a3d"
+     ]
+    },
+    "emits": "warm"
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "bakery_pretzel",
+   "name": "Pretzel",
+   "set": "bakery",
+   "size": [
+    116,
+    94
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "bakery_till",
+   "name": "Till",
+   "set": "bakery",
+   "size": [
+    190,
+    194
+   ],
+   "tags": [
+    "bakery",
+    "machine",
+    "shop",
+    "money_till"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "open"
+    },
+    "weight": "heavy",
+    "tap": {
+     "sound": "bell"
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "baking_tray",
+   "name": "Baking tray",
+   "set": "bakery",
+   "size": [
+    228,
+    40
+   ],
+   "tags": [
+    "bakery",
+    "tool",
+    "baking",
+    "dish"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -80,
+      80,
+      -28
+     ]
+    ],
+    "tap": {
+     "sound": "metal"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "berry_muffin",
+   "name": "Muffin",
+   "set": "bakery",
+   "size": [
+    96,
+    96
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "baking",
+    "sweet"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "berry_pie",
+   "name": "Berry pie",
+   "set": "bakery",
+   "size": [
+    164,
+    100
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "baking",
+    "sweet"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "birthday_cake",
+   "name": "Birthday cake",
+   "set": "bakery",
+   "size": [
+    176,
+    172
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "sweet",
+    "party"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "lit",
+     "light": [
+      0,
+      -150,
+      180,
+      "#ffd27a"
+     ]
+    }
+   },
+   "states": [
+    "base",
+    "lit"
+   ]
+  },
+  {
+   "id": "braided_loaf",
+   "name": "Plaited loaf",
+   "set": "bakery",
+   "size": [
+    162,
+    66
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "bread_basket",
+   "name": "Bread basket",
+   "set": "bakery",
+   "size": [
+    172,
+    150
+   ],
+   "tags": [
+    "bakery",
+    "container"
+   ],
+   "parts": {
+    "source": {
+     "gives": "bread_roll",
+     "max": 6
+    },
+    "wear": "hand",
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "bread_rack",
+   "name": "Bread shelves",
+   "set": "bakery",
+   "size": [
+    448,
+    458
+   ],
+   "tags": [
+    "bakery",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -180,
+      180,
+      -290
+     ],
+     [
+      -180,
+      180,
+      -160
+     ],
+     [
+      -180,
+      180,
+      -34
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "bread_roll",
+   "name": "Bread roll",
+   "set": "bakery",
+   "size": [
+    94,
+    56
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cafe_chair",
+   "name": "Cafe chair",
+   "set": "bakery",
+   "size": [
+    120,
+    298
+   ],
+   "tags": [
+    "bakery",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "seat": [
+     {
+      "x": 0,
+      "y": -132,
+      "pose": "sit"
+     }
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cafe_table",
+   "name": "Cafe table",
+   "set": "bakery",
+   "size": [
+    252,
+    214
+   ],
+   "tags": [
+    "bakery",
+    "furniture"
+   ],
+   "parts": {
+    "fixed": true,
+    "surface": [
+     [
+      -106,
+      106,
+      -200
+     ]
+    ]
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cake_batter",
+   "name": "Cake tin",
+   "set": "bakery",
+   "size": [
+    150,
+    78
+   ],
+   "tags": [
+    "bakery",
+    "baking"
+   ],
+   "parts": {
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cake_box",
+   "name": "Cake box",
+   "set": "bakery",
+   "size": [
+    160,
+    150
+   ],
+   "tags": [
+    "bakery",
+    "container",
+    "gift"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       0,
+       -52
+      ]
+     ],
+     "accepts": [
+      "food"
+     ],
+     "opens": true
+    }
+   },
+   "states": [
+    "base",
+    "open"
+   ]
+  },
+  {
+   "id": "cake_stand",
+   "name": "Cake stand",
+   "set": "bakery",
+   "size": [
+    190,
+    72
+   ],
+   "tags": [
+    "bakery",
+    "dish"
+   ],
+   "parts": {
+    "surface": [
+     [
+      -60,
+      60,
+      -62
+     ]
+    ],
+    "tap": {
+     "sound": "china"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "chef_hat",
+   "name": "Baker hat",
+   "set": "bakery",
+   "size": [
+    140,
+    122
+   ],
+   "tags": [
+    "bakery",
+    "clothing",
+    "wearable",
+    "fabric"
+   ],
+   "parts": {
+    "wear": "hat",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "chocolate_pot",
+   "name": "Chocolate pot",
+   "set": "bakery",
+   "size": [
+    144,
+    96
+   ],
+   "tags": [
+    "bakery",
+    "dish",
+    "pourable",
+    "sweet"
+   ],
+   "parts": {
+    "wear": "hand",
+    "tap": {
+     "sound": "pour"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cinnamon_bun",
+   "name": "Cinnamon bun",
+   "set": "bakery",
+   "size": [
+    100,
+    60
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "baking",
+    "sweet"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cocoa_machine",
+   "name": "Cocoa machine",
+   "set": "bakery",
+   "size": [
+    236,
+    288
+   ],
+   "tags": [
+    "bakery",
+    "furniture",
+    "machine",
+    "hot"
+   ],
+   "parts": {
+    "fixed": true,
+    "source": {
+     "gives": "cocoa_mug",
+     "max": 6
+    },
+    "tap": {
+     "sound": "pour",
+     "effect": "steam"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cocoa_mug",
+   "name": "Cocoa",
+   "set": "bakery",
+   "size": [
+    96,
+    76
+   ],
+   "tags": [
+    "bakery",
+    "drink",
+    "cup",
+    "dish",
+    "hot"
+   ],
+   "parts": {
+    "drink": true,
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cookie_cutter",
+   "name": "Star cutter",
+   "set": "bakery",
+   "size": [
+    100,
+    90
+   ],
+   "tags": [
+    "bakery",
+    "tool",
+    "baking"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "ting"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cookie_jar",
+   "name": "Cookie jar",
+   "set": "bakery",
+   "size": [
+    108,
+    164
+   ],
+   "tags": [
+    "bakery",
+    "container",
+    "sweet"
+   ],
+   "parts": {
+    "source": {
+     "gives": "star_cookie",
+     "max": 5
+    },
+    "tap": {
+     "sound": "glass"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cookie_tray",
+   "name": "Cookies to bake",
+   "set": "bakery",
+   "size": [
+    188,
+    66
+   ],
+   "tags": [
+    "bakery",
+    "baking",
+    "dish"
+   ],
+   "parts": {
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "croissant",
+   "name": "Croissant",
+   "set": "bakery",
+   "size": [
+    136,
+    68
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "baking"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "cupcake",
+   "name": "Cupcake",
+   "set": "bakery",
+   "size": [
+    86,
+    104
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "sweet",
+    "baking",
+    "frostable"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "iced",
+    "choc",
+    "sprinkles",
+    "berry"
+   ]
+  },
+  {
+   "id": "donut",
+   "name": "Donut",
+   "set": "bakery",
+   "size": [
+    100,
+    66
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "sweet",
+    "baking",
+    "frostable"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "iced",
+    "choc",
+    "sprinkles",
+    "berry"
+   ]
+  },
+  {
+   "id": "dough_ball",
+   "name": "Dough ball",
+   "set": "bakery",
+   "size": [
+    82,
+    62
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "baking",
+    "soft",
+    "dough_ball"
+   ],
+   "parts": {
+    "food": {
+     "bites": 1
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "dough_sheet",
+   "name": "Rolled dough",
+   "set": "bakery",
+   "size": [
+    172,
+    46
+   ],
+   "tags": [
+    "bakery",
+    "baking",
+    "soft"
+   ],
+   "parts": {
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "eclair",
+   "name": "Eclair",
+   "set": "bakery",
+   "size": [
+    126,
+    50
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "baking",
+    "sweet"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "flour_sack",
+   "name": "Flour sack",
+   "set": "bakery",
+   "size": [
+    180,
+    160
+   ],
+   "tags": [
+    "bakery",
+    "baking",
+    "soft"
+   ],
+   "parts": {
+    "source": {
+     "gives": "dough_ball",
+     "max": 5
+    },
+    "weight": "heavy",
+    "tap": {
+     "sound": "cloth",
+     "effect": "snow"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "macarons",
+   "name": "Macarons",
+   "set": "bakery",
+   "size": [
+    78,
+    110
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "sweet"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "menu_board",
+   "name": "Menu board",
+   "set": "bakery",
+   "size": [
+    244,
+    224
+   ],
+   "tags": [
+    "bakery",
+    "decoration",
+    "wall"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "wood",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "mouse_house",
+   "name": "Mouse door",
+   "set": "bakery",
+   "size": [
+    130,
+    124
+   ],
+   "tags": [
+    "bakery",
+    "decoration",
+    "animal"
+   ],
+   "parts": {
+    "fixed": true,
+    "toggle": {
+     "on": "out"
+    },
+    "tap": {
+     "sound": "squeak"
+    }
+   },
+   "states": [
+    "base",
+    "out"
+   ]
+  },
+  {
+   "id": "muffin_tin",
+   "name": "Muffin tin",
+   "set": "bakery",
+   "size": [
+    186,
+    58
+   ],
+   "tags": [
+    "bakery",
+    "baking"
+   ],
+   "parts": {
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "oven_mitt",
+   "name": "Oven mitt",
+   "set": "bakery",
+   "size": [
+    96,
+    124
+   ],
+   "tags": [
+    "bakery",
+    "tool",
+    "fabric",
+    "soft"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "paper_bag",
+   "name": "Paper bag",
+   "set": "bakery",
+   "size": [
+    104,
+    108
+   ],
+   "tags": [
+    "bakery",
+    "container",
+    "paper",
+    "shop"
+   ],
+   "parts": {
+    "container": {
+     "slots": [
+      [
+       -20,
+       -58
+      ],
+      [
+       20,
+       -58
+      ]
+     ],
+     "accepts": [
+      "food"
+     ]
+    },
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "rustle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "party_candle",
+   "name": "Candle",
+   "set": "bakery",
+   "size": [
+    80,
+    126
+   ],
+   "tags": [
+    "bakery",
+    "light",
+    "party",
+    "candle"
+   ],
+   "parts": {
+    "toggle": {
+     "on": "lit",
+     "light": [
+      0,
+      -100,
+      150,
+      "#ffd27a"
+     ]
+    },
+    "wear": "hand",
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "lit"
+   ]
+  },
+  {
+   "id": "pink_shake",
+   "name": "Strawberry shake",
+   "set": "bakery",
+   "size": [
+    80,
+    144
+   ],
+   "tags": [
+    "bakery",
+    "drink",
+    "sweet",
+    "cup"
+   ],
+   "parts": {
+    "drink": true,
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "piping_bag",
+   "name": "Icing bag",
+   "set": "bakery",
+   "size": [
+    92,
+    126
+   ],
+   "tags": [
+    "bakery",
+    "tool",
+    "baking",
+    "sweet"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "pop"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "play_coin",
+   "name": "Toy coin",
+   "set": "bakery",
+   "size": [
+    62,
+    62
+   ],
+   "tags": [
+    "bakery",
+    "money",
+    "round"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "ting",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "play_note",
+   "name": "Play money",
+   "set": "bakery",
+   "size": [
+    124,
+    66
+   ],
+   "tags": [
+    "bakery",
+    "money",
+    "paper"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "paper"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "pretzel_sign",
+   "name": "Pretzel sign",
+   "set": "bakery",
+   "size": [
+    220,
+    238
+   ],
+   "tags": [
+    "bakery",
+    "decoration",
+    "hanging"
+   ],
+   "parts": {
+    "fixed": true,
+    "tap": {
+     "sound": "chime",
+     "effect": "sparkle"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "raw_pie",
+   "name": "Pie to bake",
+   "set": "bakery",
+   "size": [
+    150,
+    80
+   ],
+   "tags": [
+    "bakery",
+    "baking"
+   ],
+   "parts": {
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "rolling_pin",
+   "name": "Rolling pin",
+   "set": "bakery",
+   "size": [
+    184,
+    44
+   ],
+   "tags": [
+    "bakery",
+    "tool",
+    "baking"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "wood"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "sponge_cake",
+   "name": "Sponge cake",
+   "set": "bakery",
+   "size": [
+    176,
+    132
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "sweet",
+    "baking",
+    "frostable"
+   ],
+   "parts": {
+    "food": {
+     "bites": 3
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "iced",
+    "choc",
+    "sprinkles",
+    "berry"
+   ]
+  },
+  {
+   "id": "sprinkle_shaker",
+   "name": "Sprinkles",
+   "set": "bakery",
+   "size": [
+    72,
+    112
+   ],
+   "tags": [
+    "bakery",
+    "tool",
+    "baking",
+    "sweet"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "rustle",
+     "effect": "confetti"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "stand_mixer",
+   "name": "Mixer",
+   "set": "bakery",
+   "size": [
+    196,
+    244
+   ],
+   "tags": [
+    "bakery",
+    "machine",
+    "cooking"
+   ],
+   "parts": {
+    "cook": "mix",
+    "container": {
+     "slots": [
+      [
+       -62,
+       -92
+      ],
+      [
+       -20,
+       -92
+      ]
+     ],
+     "accepts": [
+      "food",
+      "baking",
+      "drink"
+     ]
+    },
+    "toggle": {
+     "on": "on"
+    },
+    "weight": "heavy",
+    "tap": {
+     "sound": "whisk"
+    }
+   },
+   "states": [
+    "base",
+    "on"
+   ]
+  },
+  {
+   "id": "star_cookie",
+   "name": "Star cookie",
+   "set": "bakery",
+   "size": [
+    90,
+    84
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "sweet",
+    "baking",
+    "frostable"
+   ],
+   "parts": {
+    "food": {
+     "bites": 2
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base",
+    "iced",
+    "choc",
+    "sprinkles",
+    "berry"
+   ]
+  },
+  {
+   "id": "strawberry",
+   "name": "Strawberry",
+   "set": "bakery",
+   "size": [
+    60,
+    66
+   ],
+   "tags": [
+    "bakery",
+    "food",
+    "fruit",
+    "sweet"
+   ],
+   "parts": {
+    "food": {
+     "bites": 1
+    },
+    "weight": "light"
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "strawberry_punnet",
+   "name": "Strawberry box",
+   "set": "bakery",
+   "size": [
+    126,
+    100
+   ],
+   "tags": [
+    "bakery",
+    "container",
+    "fruit"
+   ],
+   "parts": {
+    "source": {
+     "gives": "strawberry",
+     "max": 6
+    }
+   },
+   "states": [
+    "base"
+   ]
+  },
+  {
+   "id": "whisk",
+   "name": "Whisk",
+   "set": "bakery",
+   "size": [
+    164,
+    58
+   ],
+   "tags": [
+    "bakery",
+    "tool",
+    "baking",
+    "spoon"
+   ],
+   "parts": {
+    "wear": "hand",
+    "weight": "light",
+    "tap": {
+     "sound": "whisk"
+    }
+   },
+   "states": [
+    "base"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "priority": 0,
+   "id": "bakery_bake_cake",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "cake_batter"
+    }
+   },
+   "then": [
+    {
+     "make": "sponge_cake"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "effect": "steam"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_bake_cookies",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "cookie_tray"
+    }
+   },
+   "then": [
+    {
+     "make": "star_cookie"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "effect": "steam"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_bake_dough",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "dough_ball"
+    }
+   },
+   "then": [
+    {
+     "make": "braided_loaf"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "effect": "steam"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_bake_home_dough",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "dough"
+    }
+   },
+   "then": [
+    {
+     "make": "bread_roll"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "effect": "steam"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_bake_muffins",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "muffin_tin"
+    }
+   },
+   "then": [
+    {
+     "make": "berry_muffin"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "effect": "steam"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_bake_pie",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "raw_pie"
+    }
+   },
+   "then": [
+    {
+     "make": "berry_pie"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "effect": "steam"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_bake_sheet",
+   "when": {
+    "do": "cook",
+    "item": {
+     "id": "dough_sheet"
+    }
+   },
+   "then": [
+    {
+     "make": "bakery_pretzel"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "effect": "steam"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_berries",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "strawberry"
+    },
+    "on": {
+     "tag": "frostable"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "berry"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "sound": "pop"
+    },
+    {
+     "consume": "item"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_birthday",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "candle"
+    },
+    "on": {
+     "id": "sponge_cake"
+    }
+   },
+   "then": [
+    {
+     "make": "birthday_cake"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "carol"
+    },
+    {
+     "effect": "party"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_cafe_treat",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "drink"
+    },
+    "on": {
+     "id": "cafe_table"
+    }
+   },
+   "then": [
+    {
+     "sound": "china"
+    },
+    {
+     "effect": "hearts"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_chocolate",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "chocolate_pot"
+    },
+    "on": {
+     "tag": "frostable"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "choc"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_cut",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "cookie_cutter"
+    },
+    "on": {
+     "id": "dough_sheet"
+    }
+   },
+   "then": [
+    {
+     "make": "cookie_tray"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "snip"
+    },
+    {
+     "effect": "sparkle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_flour_puff",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "bouncy"
+    },
+    "on": {
+     "id": "flour_sack"
+    }
+   },
+   "then": [
+    {
+     "sound": "snow"
+    },
+    {
+     "effect": "snow"
+    },
+    {
+     "react": "silly"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_icing",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "piping_bag"
+    },
+    "on": {
+     "tag": "frostable"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "iced"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_mouse_snack",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "food"
+    },
+    "on": {
+     "id": "mouse_house"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "out"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "munch"
+    },
+    {
+     "effect": "hearts"
+    },
+    {
+     "react": "love"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_pay",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "money"
+    },
+    "on": {
+     "tag": "money_till"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "on"
+    },
+    {
+     "sound": "bell"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "react": "happy"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_roll",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "rolling_pin"
+    },
+    "on": {
+     "tag": "dough_ball"
+    }
+   },
+   "then": [
+    {
+     "make": "dough_sheet"
+    },
+    {
+     "consume": "on"
+    },
+    {
+     "sound": "wood"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_shake",
+   "when": {
+    "do": "drop",
+    "item": {
+     "tag": "fruit"
+    },
+    "on": {
+     "id": "stand_mixer"
+    }
+   },
+   "then": [
+    {
+     "make": "pink_shake"
+    },
+    {
+     "consume": "item"
+    },
+    {
+     "sound": "whisk"
+    },
+    {
+     "effect": "bubbles"
+    },
+    {
+     "react": "wow"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_sign_song",
+   "when": {
+    "do": "tap",
+    "item": {
+     "id": "pretzel_sign"
+    }
+   },
+   "then": [
+    {
+     "sound": "jingle"
+    },
+    {
+     "effect": "notes"
+    },
+    {
+     "react": "giggle"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_sprinkles",
+   "when": {
+    "do": "drop",
+    "item": {
+     "id": "sprinkle_shaker"
+    },
+    "on": {
+     "tag": "frostable"
+    }
+   },
+   "then": [
+    {
+     "state": "on",
+     "to": "sprinkles"
+    },
+    {
+     "effect": "sparkle"
+    },
+    {
+     "sound": "pop"
+    },
+    {
+     "effect": "confetti"
+    }
+   ]
+  },
+  {
+   "priority": 0,
+   "id": "bakery_wet_oven",
+   "when": {
+    "do": "drop",
+    "item": {
+     "quality": "wet"
+    },
+    "on": {
+     "id": "bakery_oven"
+    }
+   },
+   "then": [
+    {
+     "sound": "sizzle"
+    },
+    {
+     "effect": "steam"
+    }
+   ]
+  }
+ ],
+ "pieces": [],
+ "cast": [],
+ "ui": [],
+ "frames": {
+  "item/baguette/base": {
+   "x": -97.333,
+   "y": -51.333,
+   "w": 194.667,
+   "h": 56,
+   "sheet": "bakery-0"
+  },
+  "item/bakery_case/base": {
+   "x": -241.333,
+   "y": -341.333,
+   "w": 482.667,
+   "h": 356.667,
+   "sheet": "bakery-0"
+  },
+  "item/bakery_case/base/front": {
+   "x": -245.333,
+   "y": -357.333,
+   "w": 490.667,
+   "h": 246.667,
+   "sheet": "bakery-0"
+  },
+  "item/bakery_counter/base": {
+   "x": -287.667,
+   "y": -231.667,
+   "w": 575.333,
+   "h": 246.667,
+   "sheet": "bakery-0"
+  },
+  "item/bakery_oven/base": {
+   "x": -209.333,
+   "y": -539.333,
+   "w": 418.667,
+   "h": 551.333,
+   "sheet": "bakery-0"
+  },
+  "item/bakery_oven/on": {
+   "x": -209.333,
+   "y": -539.333,
+   "w": 418.667,
+   "h": 551.333,
+   "sheet": "bakery-0"
+  },
+  "item/bakery_pretzel/base": {
+   "x": -62,
+   "y": -92.667,
+   "w": 124,
+   "h": 97.333,
+   "sheet": "bakery-1"
+  },
+  "item/bakery_till/base": {
+   "x": -87.667,
+   "y": -159.333,
+   "w": 175.333,
+   "h": 166,
+   "sheet": "bakery-1"
+  },
+  "item/bakery_till/open": {
+   "x": -93.667,
+   "y": -191.333,
+   "w": 187.333,
+   "h": 198,
+   "sheet": "bakery-0"
+  },
+  "item/baking_tray/base": {
+   "x": -113.333,
+   "y": -35.333,
+   "w": 226.667,
+   "h": 40,
+   "sheet": "bakery-0"
+  },
+  "item/berry_muffin/base": {
+   "x": -48.667,
+   "y": -94,
+   "w": 98,
+   "h": 98,
+   "sheet": "bakery-1"
+  },
+  "item/berry_pie/base": {
+   "x": -81.667,
+   "y": -97.667,
+   "w": 163.333,
+   "h": 104,
+   "sheet": "bakery-1"
+  },
+  "item/birthday_cake/base": {
+   "x": -85.333,
+   "y": -150.667,
+   "w": 170.667,
+   "h": 158,
+   "sheet": "bakery-1"
+  },
+  "item/birthday_cake/lit": {
+   "x": -85.333,
+   "y": -177.333,
+   "w": 170.667,
+   "h": 184.667,
+   "sheet": "bakery-1"
+  },
+  "item/braided_loaf/base": {
+   "x": -79.333,
+   "y": -62.333,
+   "w": 158.667,
+   "h": 68.667,
+   "sheet": "bakery-0"
+  },
+  "item/bread_basket/base": {
+   "x": -86.667,
+   "y": -148,
+   "w": 172,
+   "h": 156,
+   "sheet": "bakery-1"
+  },
+  "item/bread_basket/base/front": {
+   "x": -83.333,
+   "y": -63.333,
+   "w": 166.667,
+   "h": 64.667,
+   "sheet": "bakery-0"
+  },
+  "item/bread_rack/base": {
+   "x": -223.667,
+   "y": -457.667,
+   "w": 447.333,
+   "h": 468,
+   "sheet": "bakery-0"
+  },
+  "item/bread_roll/base": {
+   "x": -47,
+   "y": -53.333,
+   "w": 94,
+   "h": 58,
+   "sheet": "bakery-0"
+  },
+  "item/cafe_chair/base": {
+   "x": -66.333,
+   "y": -302.333,
+   "w": 132.667,
+   "h": 308.667,
+   "sheet": "bakery-0"
+  },
+  "item/cafe_table/base": {
+   "x": -125.333,
+   "y": -213.333,
+   "w": 250.667,
+   "h": 222,
+   "sheet": "bakery-0"
+  },
+  "item/cake_batter/base": {
+   "x": -75.333,
+   "y": -75.667,
+   "w": 150.667,
+   "h": 82,
+   "sheet": "bakery-1"
+  },
+  "item/cake_box/base": {
+   "x": -79.333,
+   "y": -114.667,
+   "w": 158.667,
+   "h": 121.333,
+   "sheet": "bakery-1"
+  },
+  "item/cake_box/open": {
+   "x": -76,
+   "y": -141.333,
+   "w": 152,
+   "h": 148,
+   "sheet": "bakery-1"
+  },
+  "item/cake_box/open/front": {
+   "x": -73.333,
+   "y": -75.333,
+   "w": 146.667,
+   "h": 76.667,
+   "sheet": "bakery-1"
+  },
+  "item/cake_stand/base": {
+   "x": -93.333,
+   "y": -70.333,
+   "w": 186.667,
+   "h": 76,
+   "sheet": "bakery-0"
+  },
+  "item/chef_hat/base": {
+   "x": -70,
+   "y": -121.333,
+   "w": 140,
+   "h": 125.333,
+   "sheet": "bakery-1"
+  },
+  "item/chocolate_pot/base": {
+   "x": -70.333,
+   "y": -85.667,
+   "w": 140.667,
+   "h": 90,
+   "sheet": "bakery-1"
+  },
+  "item/cinnamon_bun/base": {
+   "x": -49.333,
+   "y": -57.333,
+   "w": 98.667,
+   "h": 62,
+   "sheet": "bakery-1"
+  },
+  "item/cocoa_machine/base": {
+   "x": -123.333,
+   "y": -285.333,
+   "w": 216.667,
+   "h": 294,
+   "sheet": "bakery-0"
+  },
+  "item/cocoa_mug/base": {
+   "x": -36,
+   "y": -72.667,
+   "w": 86,
+   "h": 76.667,
+   "sheet": "bakery-1"
+  },
+  "item/cookie_cutter/base": {
+   "x": -50.667,
+   "y": -84.667,
+   "w": 101.333,
+   "h": 89.333,
+   "sheet": "bakery-1"
+  },
+  "item/cookie_jar/base": {
+   "x": -55,
+   "y": -162.333,
+   "w": 110,
+   "h": 168,
+   "sheet": "bakery-0"
+  },
+  "item/cookie_tray/base": {
+   "x": -91.333,
+   "y": -66,
+   "w": 182.667,
+   "h": 70.667,
+   "sheet": "bakery-0"
+  },
+  "item/croissant/base": {
+   "x": -67.667,
+   "y": -62.333,
+   "w": 135.333,
+   "h": 68,
+   "sheet": "bakery-0"
+  },
+  "item/cupcake/base": {
+   "x": -41.667,
+   "y": -77.333,
+   "w": 83.333,
+   "h": 81.333,
+   "sheet": "bakery-1"
+  },
+  "item/cupcake/berry": {
+   "x": -41.667,
+   "y": -88,
+   "w": 83.333,
+   "h": 92,
+   "sheet": "bakery-1"
+  },
+  "item/cupcake/choc": {
+   "x": -41.667,
+   "y": -80,
+   "w": 83.333,
+   "h": 84,
+   "sheet": "bakery-1"
+  },
+  "item/cupcake/iced": {
+   "x": -41.667,
+   "y": -80,
+   "w": 83.333,
+   "h": 84,
+   "sheet": "bakery-1"
+  },
+  "item/cupcake/sprinkles": {
+   "x": -41.667,
+   "y": -80,
+   "w": 83.333,
+   "h": 84,
+   "sheet": "bakery-1"
+  },
+  "item/donut/base": {
+   "x": -49.333,
+   "y": -63.333,
+   "w": 98.667,
+   "h": 68,
+   "sheet": "bakery-1"
+  },
+  "item/donut/berry": {
+   "x": -51.333,
+   "y": -76,
+   "w": 100.667,
+   "h": 80.667,
+   "sheet": "bakery-1"
+  },
+  "item/donut/choc": {
+   "x": -51.333,
+   "y": -63.333,
+   "w": 100.667,
+   "h": 68,
+   "sheet": "bakery-1"
+  },
+  "item/donut/iced": {
+   "x": -51.333,
+   "y": -63.333,
+   "w": 100.667,
+   "h": 68,
+   "sheet": "bakery-1"
+  },
+  "item/donut/sprinkles": {
+   "x": -51.333,
+   "y": -63.333,
+   "w": 100.667,
+   "h": 68,
+   "sheet": "bakery-1"
+  },
+  "item/dough_ball/base": {
+   "x": -42.333,
+   "y": -59.333,
+   "w": 84.667,
+   "h": 63.333,
+   "sheet": "bakery-1"
+  },
+  "item/dough_sheet/base": {
+   "x": -85.333,
+   "y": -44,
+   "w": 172,
+   "h": 48,
+   "sheet": "bakery-0"
+  },
+  "item/eclair/base": {
+   "x": -61.667,
+   "y": -47.333,
+   "w": 123.333,
+   "h": 52,
+   "sheet": "bakery-1"
+  },
+  "item/flour_sack/base": {
+   "x": -88.667,
+   "y": -157.333,
+   "w": 177.333,
+   "h": 166.667,
+   "sheet": "bakery-1"
+  },
+  "item/macarons/base": {
+   "x": -41.667,
+   "y": -107.333,
+   "w": 83.333,
+   "h": 111.333,
+   "sheet": "bakery-1"
+  },
+  "item/menu_board/base": {
+   "x": -121.667,
+   "y": -221.667,
+   "w": 243.333,
+   "h": 219.333,
+   "sheet": "bakery-0"
+  },
+  "item/mouse_house/base": {
+   "x": -63.333,
+   "y": -121.667,
+   "w": 126.667,
+   "h": 126,
+   "sheet": "bakery-1"
+  },
+  "item/mouse_house/out": {
+   "x": -63.333,
+   "y": -121.667,
+   "w": 126.667,
+   "h": 126,
+   "sheet": "bakery-1"
+  },
+  "item/muffin_tin/base": {
+   "x": -93.667,
+   "y": -55.333,
+   "w": 187.333,
+   "h": 60,
+   "sheet": "bakery-0"
+  },
+  "item/oven_mitt/base": {
+   "x": -42,
+   "y": -113.333,
+   "w": 98,
+   "h": 120.667,
+   "sheet": "bakery-1"
+  },
+  "item/paper_bag/base": {
+   "x": -49.333,
+   "y": -105.333,
+   "w": 98.667,
+   "h": 110,
+   "sheet": "bakery-1"
+  },
+  "item/paper_bag/base/front": {
+   "x": -51.333,
+   "y": -83.333,
+   "w": 102.667,
+   "h": 84.667,
+   "sheet": "bakery-0"
+  },
+  "item/party_candle/base": {
+   "x": -27.333,
+   "y": -92,
+   "w": 54.667,
+   "h": 94,
+   "sheet": "bakery-1"
+  },
+  "item/party_candle/lit": {
+   "x": -38.667,
+   "y": -140.667,
+   "w": 77.333,
+   "h": 142.667,
+   "sheet": "bakery-0"
+  },
+  "item/pink_shake/base": {
+   "x": -36.333,
+   "y": -146.333,
+   "w": 74,
+   "h": 150,
+   "sheet": "bakery-0"
+  },
+  "item/piping_bag/base": {
+   "x": -44,
+   "y": -124,
+   "w": 82,
+   "h": 126.667,
+   "sheet": "bakery-1"
+  },
+  "item/play_coin/base": {
+   "x": -30.333,
+   "y": -60.667,
+   "w": 60.667,
+   "h": 63.333,
+   "sheet": "bakery-0"
+  },
+  "item/play_note/base": {
+   "x": -61.333,
+   "y": -63.333,
+   "w": 124.667,
+   "h": 66,
+   "sheet": "bakery-1"
+  },
+  "item/pretzel_sign/base": {
+   "x": -107.667,
+   "y": -235,
+   "w": 215.333,
+   "h": 234.667,
+   "sheet": "bakery-0"
+  },
+  "item/raw_pie/base": {
+   "x": -75.333,
+   "y": -75.667,
+   "w": 150.667,
+   "h": 82,
+   "sheet": "bakery-0"
+  },
+  "item/rolling_pin/base": {
+   "x": -95.667,
+   "y": -41.667,
+   "w": 191.333,
+   "h": 45.333,
+   "sheet": "bakery-0"
+  },
+  "item/sponge_cake/base": {
+   "x": -85.333,
+   "y": -91.333,
+   "w": 170.667,
+   "h": 98.667,
+   "sheet": "bakery-0"
+  },
+  "item/sponge_cake/berry": {
+   "x": -85.333,
+   "y": -138,
+   "w": 170.667,
+   "h": 145.333,
+   "sheet": "bakery-1"
+  },
+  "item/sponge_cake/choc": {
+   "x": -85.333,
+   "y": -109.333,
+   "w": 170.667,
+   "h": 116.667,
+   "sheet": "bakery-1"
+  },
+  "item/sponge_cake/iced": {
+   "x": -85.333,
+   "y": -109.333,
+   "w": 170.667,
+   "h": 116.667,
+   "sheet": "bakery-0"
+  },
+  "item/sponge_cake/sprinkles": {
+   "x": -85.333,
+   "y": -109.333,
+   "w": 170.667,
+   "h": 116.667,
+   "sheet": "bakery-0"
+  },
+  "item/sprinkle_shaker/base": {
+   "x": -35.333,
+   "y": -109.333,
+   "w": 70.667,
+   "h": 113.333,
+   "sheet": "bakery-1"
+  },
+  "item/stand_mixer/base": {
+   "x": -101.667,
+   "y": -239.667,
+   "w": 196.667,
+   "h": 248,
+   "sheet": "bakery-0"
+  },
+  "item/stand_mixer/on": {
+   "x": -101.667,
+   "y": -239.667,
+   "w": 196.667,
+   "h": 248,
+   "sheet": "bakery-0"
+  },
+  "item/star_cookie/base": {
+   "x": -44.333,
+   "y": -85.333,
+   "w": 88.667,
+   "h": 89.333,
+   "sheet": "bakery-1"
+  },
+  "item/star_cookie/berry": {
+   "x": -44.333,
+   "y": -85.333,
+   "w": 88.667,
+   "h": 89.333,
+   "sheet": "bakery-1"
+  },
+  "item/star_cookie/choc": {
+   "x": -44.333,
+   "y": -85.333,
+   "w": 88.667,
+   "h": 89.333,
+   "sheet": "bakery-1"
+  },
+  "item/star_cookie/iced": {
+   "x": -44.333,
+   "y": -85.333,
+   "w": 88.667,
+   "h": 89.333,
+   "sheet": "bakery-1"
+  },
+  "item/star_cookie/sprinkles": {
+   "x": -44.333,
+   "y": -85.333,
+   "w": 88.667,
+   "h": 89.333,
+   "sheet": "bakery-1"
+  },
+  "item/strawberry/base": {
+   "x": -31.333,
+   "y": -78.667,
+   "w": 62.667,
+   "h": 81.333,
+   "sheet": "bakery-1"
+  },
+  "item/strawberry_punnet/base": {
+   "x": -61.667,
+   "y": -114,
+   "w": 123.333,
+   "h": 119.333,
+   "sheet": "bakery-1"
+  },
+  "item/whisk/base": {
+   "x": -75,
+   "y": -49.667,
+   "w": 158.667,
+   "h": 54,
+   "sheet": "bakery-0"
+  }
+ },
+ "sheets": {
+  "bakery": [
+   {
+    "name": "bakery-0",
+    "image": "bakery-0.webp",
+    "data": "bakery-0.json",
+    "w": 2043,
+    "h": 2045
+   },
+   {
+    "name": "bakery-1",
+    "image": "bakery-1.webp",
+    "data": "bakery-1.json",
+    "w": 2046,
+    "h": 748
+   }
+  ]
+ }
+}

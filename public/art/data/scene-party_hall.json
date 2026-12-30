@@ -1,0 +1,317 @@
+{
+ "format": 1,
+ "set": "new_year",
+ "scenes": [
+  {
+   "id": "party_hall",
+   "name": "Party hall",
+   "width": 2600,
+   "sets": [
+    "new_year"
+   ],
+   "theme": "night",
+   "place": [
+    {
+     "item": "photo_booth",
+     "x": 300,
+     "y": 934
+    },
+    {
+     "item": "party_camera",
+     "x": 196,
+     "y": 996
+    },
+    {
+     "item": "prop_heart",
+     "x": 60,
+     "y": 1070
+    },
+    {
+     "item": "prop_frame",
+     "x": 262,
+     "y": 1152
+    },
+    {
+     "item": "round_balloon",
+     "x": 46,
+     "y": 960
+    },
+    {
+     "item": "heart_balloon",
+     "x": 500,
+     "y": 966
+    },
+    {
+     "item": "wish_tree",
+     "x": 930,
+     "y": 930
+    },
+    {
+     "item": "ribbon_basket",
+     "x": 900,
+     "y": 1132
+    },
+    {
+     "item": "countdown_clock",
+     "x": 1040,
+     "y": 610
+    },
+    {
+     "item": "mirror_ball",
+     "x": 1420,
+     "y": 330
+    },
+    {
+     "item": "dance_tile",
+     "x": 1180,
+     "y": 1010
+    },
+    {
+     "item": "dance_tile",
+     "x": 1360,
+     "y": 1090
+    },
+    {
+     "item": "dance_tile",
+     "x": 1540,
+     "y": 1010
+    },
+    {
+     "item": "party_side_table",
+     "x": 1330,
+     "y": 894
+    },
+    {
+     "item": "record_player",
+     "x": 1330,
+     "y": 710
+    },
+    {
+     "item": "spot_lamp",
+     "x": 1140,
+     "y": 940,
+     "state": "on"
+    },
+    {
+     "item": "party_side_table",
+     "x": 1640,
+     "y": 950
+    },
+    {
+     "item": "punch_bowl",
+     "x": 1640,
+     "y": 766
+    },
+    {
+     "item": "buffet_table",
+     "x": 2010,
+     "y": 980
+    },
+    {
+     "item": "juice_tower",
+     "x": 1862,
+     "y": 742
+    },
+    {
+     "item": "midnight_cake",
+     "x": 2054,
+     "y": 742
+    },
+    {
+     "item": "cupcake_stand",
+     "x": 2222,
+     "y": 742
+    },
+    {
+     "item": "velvet_sofa",
+     "x": 2390,
+     "y": 1030
+    },
+    {
+     "item": "sleepy_mouse",
+     "x": 2344,
+     "y": 926
+    },
+    {
+     "item": "ny_pretzel_bowl",
+     "x": 2470,
+     "y": 926
+    },
+    {
+     "item": "memory_wall",
+     "x": 2390,
+     "y": 590,
+     "has": [
+      "instant_photo",
+      "wish_drawing",
+      "greeting_card"
+     ]
+    },
+    {
+     "item": "surprise_box",
+     "x": 120,
+     "y": 1152,
+     "has": [
+      "party_blower"
+     ]
+    },
+    {
+     "item": "magic_hat",
+     "x": 1010,
+     "y": 1150
+    },
+    {
+     "item": "party_drum",
+     "x": 1800,
+     "y": 1120
+    },
+    {
+     "item": "confetti_jar",
+     "x": 2080,
+     "y": 1100
+    },
+    {
+     "item": "balloon_pup",
+     "x": 2200,
+     "y": 1152
+    },
+    {
+     "item": "star_balloon",
+     "x": 1930,
+     "y": 1140
+    },
+    {
+     "item": "paper_lantern",
+     "x": 190,
+     "y": 300
+    },
+    {
+     "item": "star_lantern",
+     "x": 1665,
+     "y": 340
+    },
+    {
+     "item": "balloon_drop",
+     "x": 2010,
+     "y": 270
+    }
+   ],
+   "dolls": [
+    "wren",
+    "marlo"
+   ],
+   "lights": [
+    [
+     1000,
+     450,
+     420,
+     "#ffd27a"
+    ],
+    [
+     1850,
+     330,
+     380,
+     "#ffc46a"
+    ],
+    [
+     420,
+     420,
+     360,
+     "#ffd998"
+    ],
+    [
+     2280,
+     620,
+     340,
+     "#ffb884"
+    ]
+   ],
+   "ambient": "party",
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "party_hall": {
+   "day": [
+    {
+     "file": "scene-party_hall-day-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-party_hall-day-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-party_hall-day-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-party_hall-dusk-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-party_hall-dusk-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-party_hall-dusk-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-party_hall-night-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-party_hall-night-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-party_hall-night-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/party_hall": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_new_year-0"
+  }
+ },
+ "sheets": {
+  "map_new_year": [
+   {
+    "name": "map_new_year-0",
+    "image": "map_new_year-0.webp",
+    "data": "map_new_year-0.json",
+    "w": 1236,
+    "h": 604
+   }
+  ]
+ }
+}

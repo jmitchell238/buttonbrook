@@ -1,0 +1,279 @@
+{
+ "format": 1,
+ "set": "home",
+ "scenes": [
+  {
+   "id": "kitchen",
+   "name": "Cottage kitchen",
+   "width": 2600,
+   "sets": [
+    "home"
+   ],
+   "theme": "day",
+   "place": [
+    {
+     "item": "fridge",
+     "x": 235,
+     "y": 864,
+     "has": [
+      "milk",
+      "egg",
+      "apple",
+      "cheese",
+      "dough",
+      "carrot"
+     ]
+    },
+    {
+     "item": "sink",
+     "x": 650,
+     "y": 864
+    },
+    {
+     "item": "stove",
+     "x": 1065,
+     "y": 864
+    },
+    {
+     "item": "wall_shelf",
+     "x": 870,
+     "y": 384
+    },
+    {
+     "item": "thread_spool",
+     "x": 690,
+     "y": 332
+    },
+    {
+     "item": "flour",
+     "x": 800,
+     "y": 332
+    },
+    {
+     "item": "jam_jar",
+     "x": 900,
+     "y": 332
+    },
+    {
+     "item": "home_cookie_jar",
+     "x": 994,
+     "y": 332
+    },
+    {
+     "item": "firefly_jar",
+     "x": 1090,
+     "y": 332
+    },
+    {
+     "item": "soap",
+     "x": 425,
+     "y": 576
+    },
+    {
+     "item": "mixing_bowl",
+     "x": 735,
+     "y": 576
+    },
+    {
+     "item": "home_toaster",
+     "x": 852,
+     "y": 576
+    },
+    {
+     "item": "home_soup_pot",
+     "x": 996,
+     "y": 576
+    },
+    {
+     "item": "frying_pan",
+     "x": 1128,
+     "y": 576
+    },
+    {
+     "item": "kitchen_chair",
+     "x": 1215,
+     "y": 1010
+    },
+    {
+     "item": "kitchen_table",
+     "x": 1461,
+     "y": 1010
+    },
+    {
+     "item": "kitchen_chair",
+     "x": 1705,
+     "y": 1010
+    },
+    {
+     "item": "teapot",
+     "x": 1410,
+     "y": 758
+    },
+    {
+     "item": "cup",
+     "x": 1548,
+     "y": 758
+    },
+    {
+     "item": "plate",
+     "x": 1322,
+     "y": 758
+    },
+    {
+     "item": "home_juice",
+     "x": 1612,
+     "y": 758
+    },
+    {
+     "item": "floor_lamp",
+     "x": 1871,
+     "y": 1012,
+     "state": "on"
+    },
+    {
+     "item": "sewing_table",
+     "x": 2230,
+     "y": 1006
+    },
+    {
+     "item": "stool",
+     "x": 2462,
+     "y": 1000
+    },
+    {
+     "item": "flower_pot",
+     "x": 2462,
+     "y": 844
+    },
+    {
+     "item": "blanket",
+     "x": 1905,
+     "y": 1125
+    },
+    {
+     "item": "teddy",
+     "x": 2350,
+     "y": 1120
+    },
+    {
+     "item": "ball",
+     "x": 2458,
+     "y": 1140
+    }
+   ],
+   "dolls": [
+    "marlo",
+    "wren",
+    "pip",
+    "fig"
+   ],
+   "lights": [
+    [
+     1871,
+     520,
+     520,
+     "#ffc870"
+    ],
+    [
+     1065,
+     700,
+     240,
+     "#ff9a5a"
+    ],
+    [
+     520,
+     400,
+     330,
+     "#ffd998"
+    ]
+   ],
+   "ambient": "indoor",
+   "order": 1,
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "kitchen": {
+   "day": [
+    {
+     "file": "scene-kitchen-day-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-kitchen-day-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-kitchen-day-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-kitchen-dusk-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-kitchen-dusk-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-kitchen-dusk-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-kitchen-night-0.webp",
+     "x": 0,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-kitchen-night-1.webp",
+     "x": 866.667,
+     "w": 866.667,
+     "h": 1200
+    },
+    {
+     "file": "scene-kitchen-night-2.webp",
+     "x": 1733.333,
+     "w": 866.667,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/kitchen": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_home-0"
+  }
+ },
+ "sheets": {
+  "map_home": [
+   {
+    "name": "map_home-0",
+    "image": "map_home-0.webp",
+    "data": "map_home-0.json",
+    "w": 998,
+    "h": 334
+   }
+  ]
+ }
+}

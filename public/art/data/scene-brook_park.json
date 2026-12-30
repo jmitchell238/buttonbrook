@@ -1,0 +1,246 @@
+{
+ "format": 1,
+ "set": "outdoors",
+ "scenes": [
+  {
+   "id": "brook_park",
+   "name": "Brook park",
+   "width": 2800,
+   "sets": [
+    "outdoors"
+   ],
+   "theme": "day",
+   "place": [
+    {
+     "item": "od_slide",
+     "x": 306,
+     "y": 926
+    },
+    {
+     "item": "od_swing",
+     "x": 752,
+     "y": 918
+    },
+    {
+     "item": "od_sandbox",
+     "x": 360,
+     "y": 1164
+    },
+    {
+     "item": "od_sand_pail",
+     "x": 270,
+     "y": 1128
+    },
+    {
+     "item": "od_sand_spade",
+     "x": 448,
+     "y": 1128
+    },
+    {
+     "item": "od_park_lamp",
+     "x": 1958,
+     "y": 906,
+     "state": "on"
+    },
+    {
+     "item": "od_bridge",
+     "x": 1482,
+     "y": 890
+    },
+    {
+     "item": "od_stepping_stones",
+     "x": 1490,
+     "y": 1060
+    },
+    {
+     "item": "od_frog",
+     "x": 1632,
+     "y": 1010
+    },
+    {
+     "item": "od_bench",
+     "x": 1148,
+     "y": 892
+    },
+    {
+     "item": "od_owl_tree",
+     "x": 2164,
+     "y": 932
+    },
+    {
+     "item": "od_pond",
+     "x": 2440,
+     "y": 1080
+    },
+    {
+     "item": "od_toy_boat",
+     "x": 2340,
+     "y": 1030
+    },
+    {
+     "item": "od_duck",
+     "x": 2480,
+     "y": 1030
+    },
+    {
+     "item": "od_lily_pad",
+     "x": 2572,
+     "y": 1030
+    },
+    {
+     "item": "od_duckling",
+     "x": 2196,
+     "y": 1090
+    },
+    {
+     "item": "od_duck_sign",
+     "x": 2696,
+     "y": 962
+    },
+    {
+     "item": "od_fishing_rod",
+     "x": 2040,
+     "y": 1180
+    },
+    {
+     "item": "od_net",
+     "x": 2660,
+     "y": 1176
+    },
+    {
+     "item": "od_kite",
+     "x": 640,
+     "y": 390
+    },
+    {
+     "item": "od_fish_kite",
+     "x": 2420,
+     "y": 360
+    },
+    {
+     "item": "od_tadpole_jar",
+     "x": 1840,
+     "y": 1060
+    },
+    {
+     "item": "od_bird_bath",
+     "x": 1800,
+     "y": 966
+    },
+    {
+     "item": "od_bluebird",
+     "x": 1800,
+     "y": 828
+    },
+    {
+     "item": "od_wagon",
+     "x": 850,
+     "y": 1110
+    },
+    {
+     "item": "od_pinwheel",
+     "x": 640,
+     "y": 1100
+    }
+   ],
+   "dolls": [
+    "otto"
+   ],
+   "lights": [
+    [
+     1958,
+     510,
+     330,
+     "#ffd27a"
+    ]
+   ],
+   "ambient": "garden",
+   "order": 9,
+   "height": 1200
+  }
+ ],
+ "backdrops": {
+  "brook_park": {
+   "day": [
+    {
+     "file": "scene-brook_park-day-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-brook_park-day-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-brook_park-day-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "dusk": [
+    {
+     "file": "scene-brook_park-dusk-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-brook_park-dusk-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-brook_park-dusk-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ],
+   "night": [
+    {
+     "file": "scene-brook_park-night-0.webp",
+     "x": 0,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-brook_park-night-1.webp",
+     "x": 933.333,
+     "w": 933.333,
+     "h": 1200
+    },
+    {
+     "file": "scene-brook_park-night-2.webp",
+     "x": 1866.667,
+     "w": 933.333,
+     "h": 1200
+    }
+   ]
+  }
+ },
+ "frames": {
+  "patch/brook_park": {
+   "x": 0,
+   "y": 0,
+   "w": 220,
+   "h": 220,
+   "sheet": "map_outdoors-0"
+  }
+ },
+ "sheets": {
+  "map_outdoors": [
+   {
+    "name": "map_outdoors-0",
+    "image": "map_outdoors-0.webp",
+    "data": "map_outdoors-0.json",
+    "w": 666,
+    "h": 334
+   }
+  ]
+ }
+}

@@ -30,5 +30,5 @@ export const COOK = ['fry', 'bake', 'mix', 'boil', 'toast'];
 export const POSES = ['sit', 'lie'];
 export const WEIGHTS = ['light', 'heavy'];
 export const ACTIONS = ['drop', 'tap', 'cook', 'near'];
-export const AMBIENT = ['indoor', 'garden', 'snow', 'party'];
+export const AMBIENT = ['indoor', 'garden', 'brook', 'snow', 'party'];
 export const TIMES = ['day', 'dusk', 'night'];

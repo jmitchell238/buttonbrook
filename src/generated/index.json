@@ -950,7 +950,7 @@
    "name": "Brook park",
    "width": 2800,
    "theme": "day",
-   "ambient": "garden",
+   "ambient": "brook",
    "sets": [
     "outdoors"
    ],
@@ -969,7 +969,7 @@
     "scene-brook_park-night-1.webp",
     "scene-brook_park-night-2.webp"
    ],
-   "bytes": 379538
+   "bytes": 379537
   },
   {
    "id": "market",

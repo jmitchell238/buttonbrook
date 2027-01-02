@@ -39,7 +39,7 @@ export default {
   order: 9,
   sets: ['outdoors'],
   theme: 'day',
-  ambient: 'garden',
+  ambient: 'brook',
   lights: LIGHTS,
   backdrop: (f, time) => {
     const c = shader(f, time);

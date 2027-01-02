@@ -94,7 +94,7 @@ export interface SceneDef {
   /** Wall areas [x1, y1, x2, y2] where wall things stay wherever they are let go. */
   board?: [number, number, number, number][];
   lights: [number, number, number, string][];
-  ambient: 'indoor' | 'garden' | 'snow' | 'party';
+  ambient: 'indoor' | 'garden' | 'brook' | 'snow' | 'party';
 }
 
 export interface DollLook {

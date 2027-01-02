@@ -113,7 +113,7 @@ nearby doll. At most 8 rules follow one action. Nothing matching still gives a w
   backdrop:(f,time)=>`...svg, everything that never moves...`,   // time: 'day'|'dusk'|'night'
   patch:f=>`...220x220 picture for the town map...`,
   place:[ {item:'fridge',x:240,y:864,has:['milk','egg']}, ... ],
-  dolls:['marlo'], lights:[[x,y,radius,color]], ambient:'indoor'|'garden'|'snow'|'party' }
+  dolls:['marlo'], lights:[[x,y,radius,color]], ambient:'indoor'|'garden'|'brook'|'snow'|'party' }
 ```
 
 ### Pack

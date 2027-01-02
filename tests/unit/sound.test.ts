@@ -25,7 +25,7 @@ describe('songs and recordings', () => {
     for (const clip of Object.values(CLIPS)) for (const f of clip!.files) expect(statSync(at(f)).size, f).toBeLessThan(45_000);
   });
   it('has three or more takes of what is heard most', () => {
-    for (const name of ['click', 'pick', 'drop', 'pop', 'cloth', 'giggle', 'tweet']) expect(CLIPS[name]!.files.length, name).toBeGreaterThanOrEqual(3);
+    for (const name of ['click', 'pick', 'drop', 'pop', 'cloth', 'rustle', 'wood', 'giggle', 'tweet']) expect(CLIPS[name]!.files.length, name).toBeGreaterThanOrEqual(3);
   });
   it('never plays the same take twice running', () => {
     expect(pickTake(['a', 'b'], 'a', 0)).toBe('b');

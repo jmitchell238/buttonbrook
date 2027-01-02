@@ -38,7 +38,8 @@
   "rustle": {
     "files": [
       "audio/sfx/rustle-1.mp3",
-      "audio/sfx/rustle-2.mp3"
+      "audio/sfx/rustle-2.mp3",
+      "audio/sfx/rustle-3.mp3"
     ],
     "gain": 0.4,
     "bend": 0.04
@@ -55,7 +56,8 @@
   "wood": {
     "files": [
       "audio/sfx/wood-1.mp3",
-      "audio/sfx/wood-2.mp3"
+      "audio/sfx/wood-2.mp3",
+      "audio/sfx/wood-3.mp3"
     ],
     "gain": 0.4,
     "bend": 0.04

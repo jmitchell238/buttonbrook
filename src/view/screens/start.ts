@@ -51,13 +51,7 @@ export class StartScene extends Screen {
     const person = this.button('person', 'Save places', () => void (this.places.hidden = false), 'small');
     this.play = h('button', { type: 'button', class: 'play-btn', 'aria-label': 'Play', 'data-id': 'play', onclick: () => this.go() });
     this.play.innerHTML = svgIcon('go');
-    const sound = this.button(this.app.audio.muted ? 'sound_off' : 'sound_on', 'Sound', () => {
-      this.app.audio.setMuted(!this.app.audio.muted);
-      this.setIcon(sound, this.app.audio.muted ? 'sound_off' : 'sound_on');
-      sound.setAttribute('aria-pressed', String(!this.app.audio.muted));
-    });
-    sound.dataset.id = 'sound';
-    sound.setAttribute('aria-pressed', String(!this.app.audio.muted));
+    const sound = this.soundButton();
     const gear = h('button', { type: 'button', class: 'btn gear', 'aria-label': 'For grown-ups: press and hold', 'data-id': 'gear' });
     this.setIcon(gear, 'gear');
     holdable(gear, 1500, () => this.root.append(grownUps(this.app, () => void this.refresh())));

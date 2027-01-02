@@ -334,6 +334,9 @@ test('remembers mute', async ({ page }) => {
   await page.goto('./');
   await ready(page, 'start');
   await page.click('[data-id="sound"]');
+  await page.click('[data-id="music"]');
+  await page.click('[data-id="sounds"]');
+  await page.click('.sounds [data-id="cross"]');
   await page.reload();
   await ready(page, 'start');
   await expect(page.locator('[data-id="sound"]')).toHaveAttribute('aria-pressed', 'false');

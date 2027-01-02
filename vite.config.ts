@@ -75,9 +75,10 @@ export default defineConfig({
         cacheId: 'buttonbrook',
         cleanupOutdatedCaches: true,
         clientsClaim: true,
-        // The code is kept at install. Pictures are kept as they arrive, so one failed picture fails nothing else.
-        globPatterns: ['**/*.{js,css,html,webmanifest}', 'icons/*.png'],
-        globIgnores: ['art/**'],
+        // Songs are fetched later into their own cache (src/platform/jukebox.ts), not at install.
+        // The code and sound effects are kept at install. Pictures are kept as they arrive, so one failed picture fails nothing else.
+        globPatterns: ['**/*.{js,css,html,webmanifest}', 'icons/*.png', 'audio/sfx/*.mp3'],
+        globIgnores: ['art/**', 'audio/music/**'],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         dontCacheBustURLsMatching: /-[A-Za-z0-9_-]{8}\.(?:js|css)$/,
         navigateFallbackDenylist: [/\/art\//],

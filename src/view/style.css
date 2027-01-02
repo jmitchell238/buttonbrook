@@ -206,3 +206,14 @@ canvas.placed { position: absolute; display: block; max-width: none; max-height:
 
 .perf { position: fixed; left: 4px; bottom: 40%; z-index: 200; margin: 0; padding: 4px 8px; background: rgba(0,0,0,.72); color: #fff; font: 12px monospace; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .001s !important; animation-iteration-count: 1 !important; animation-delay: 0s !important; transition: none !important; } .busy .spool { animation: none; } .btn.holding::after { animation: ring var(--hold, 1s) linear forwards !important; animation-duration: var(--hold, 1s) !important; } }
+
+/* ---- music, sounds and credits ---- */
+.switch { display: flex; flex-direction: column; align-items: center; gap: 4px; font-weight: 800; min-width: 110px; }
+.btn[aria-pressed="false"] svg { opacity: .55; }
+.sounds .words { min-height: 44px; padding: 8px 20px; border-radius: 12px; border: 3px solid var(--ink); background: #f6d9a0; font-weight: 700; flex: none; }
+.sounds .card { min-width: min(320px, 100%); }
+.card.credits { width: min(640px, 100%); touch-action: pan-y; user-select: text; -webkit-user-select: text; }
+.card.credits > * { flex: none; margin: 0; }
+.credit { font-size: 13px; text-align: left; align-self: stretch; }
+.credit a { color: var(--berry); font-weight: 800; }
+@media (max-height: 500px) { .sounds .card { gap: 6px; padding: 8px 12px; } }

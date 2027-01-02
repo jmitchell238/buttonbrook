@@ -1,6 +1,8 @@
 /** A screen: a Phaser scene with a layer of buttons over it. */
 import Phaser from 'phaser';
 import type { App } from '../app';
+import { bedsFor } from '../../platform/ambience';
+import { soundPanel } from '../soundpanel';
 import { h, svgIcon } from '../dom';
 
 export abstract class Screen extends Phaser.Scene {
@@ -18,6 +20,10 @@ export abstract class Screen extends Phaser.Scene {
     this.alive = true;
     this.root = h('div', { class: `screen ${name}`, 'data-screen': name });
     this.app.ui.append(this.root);
+    // Outside a place the songs follow the town's clock, and the birds are heard over the town itself.
+    const time = this.app.game?.world.time ?? 'day';
+    this.app.audio.setTime(time === 'night');
+    this.app.audio.setBeds(name === 'start' || name === 'map' ? bedsFor(undefined, time) : []);
     const layout = (): void => this.layout();
     this.game.events.on('layout', layout);
     this.cleanups = [() => this.game.events.off('layout', layout)];
@@ -50,6 +56,20 @@ export abstract class Screen extends Phaser.Scene {
     const el = h('button', { type: 'button', class: `btn ${cls}`, 'aria-label': label, 'data-id': icon, onclick: () => { this.app.audio.play('click'); onclick(); } });
     this.setIcon(el, icon);
     return el;
+  }
+
+  /** Opens the sound panel; shows the crossed-out speaker when both switches are off. */
+  protected soundButton(): HTMLButtonElement {
+    const el = this.button('sound_on', 'Music and sounds', () => this.root.append(soundPanel(this.app, () => this.showSpeaker(el))));
+    el.dataset.id = 'sound';
+    this.showSpeaker(el);
+    return el;
+  }
+
+  private showSpeaker(el: HTMLButtonElement): void {
+    const any = this.app.audio.isOn('music') || this.app.audio.isOn('sounds');
+    this.setIcon(el, any ? 'sound_on' : 'sound_off');
+    el.setAttribute('aria-pressed', String(any));
   }
 
   protected setIcon(el: HTMLElement, icon: string): void {

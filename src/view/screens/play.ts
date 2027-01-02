@@ -7,6 +7,7 @@ import { ALWAYS_SETS, hex } from '../art';
 import { h, holdable, svgIcon, virtualGrid, type VirtualList } from '../dom';
 import { Fx } from '../fx';
 import { MOTIONS } from '../motions';
+import { bedsFor } from '../../platform/ambience';
 import { ThingView, type Sway } from '../things';
 import { Screen } from './screen';
 
@@ -112,6 +113,7 @@ export class PlayScene extends Screen {
     this.velocity = 0;
     const id = data.scene && this.sim.content.scenes[data.scene] ? data.scene : this.sim.world.scene;
     this.def = this.sim.content.scenes[id]!;
+    this.setMood(this.sim.world.time);
     this.sim.world.scene = id;
     this.sim.revision++;
     this.shownTime = this.lightFrom = this.sim.world.time;
@@ -218,11 +220,17 @@ export class PlayScene extends Screen {
     this.sim.cycleTime();
     const time = this.sim.world.time;
     this.app.audio.play(time === 'night' ? 'lullaby' : 'chime');
+    this.setMood(time);
     this.shownTime = time;
     void this.busy(async () => {
       await this.app.art.useSets(this.sets(), [...this.tileFiles(this.lightFrom), ...this.tileFiles(time)]);
     }).then((ok) => ok && this.showBackdrop(true));
     this.updateTimeButton();
+  }
+
+  private setMood(time: Time): void {
+    this.app.audio.setTime(time === 'night');
+    this.app.audio.setBeds(bedsFor(this.def, time));
   }
 
   /* ------------------------------------------------------------ buttons */
@@ -237,13 +245,7 @@ export class PlayScene extends Screen {
     time.dataset.id = 'time';
     const hand = this.button('hand', 'Tap to pick up, tap to put down', () => this.setHandMode(!this.handMode), 'hand');
     hand.setAttribute('aria-pressed', 'false');
-    const sound = this.button(this.app.audio.muted ? 'sound_off' : 'sound_on', 'Sound', () => {
-      this.app.audio.setMuted(!this.app.audio.muted);
-      this.setIcon(sound, this.app.audio.muted ? 'sound_off' : 'sound_on');
-      sound.setAttribute('aria-pressed', String(!this.app.audio.muted));
-    });
-    sound.dataset.id = 'sound';
-    sound.setAttribute('aria-pressed', String(!this.app.audio.muted));
+    const sound = this.soundButton();
     const top = h('div', { class: 'hud top' }, map, h('span', { class: 'gap' }), bird, drawer, time, hand, sound);
 
     this.basketEl = h('div', { class: 'basket', 'data-drop': 'basket', role: 'group', 'aria-label': 'Basket' });
@@ -390,7 +392,7 @@ export class PlayScene extends Screen {
     };
     for (const [tag, list] of shown) {
       const first = list[0]!;
-      const tab = h('button', { type: 'button', class: 'tab', role: 'tab', 'aria-label': tag.replace(/_/g, ' '), onclick: () => show(tag, list, tab) }, this.app.art.picture(`item/${first.id}/base`, 40, [first.set]));
+      const tab = h('button', { type: 'button', class: 'tab', role: 'tab', 'aria-label': tag.replace(/_/g, ' '), onclick: () => { this.app.audio.play('click'); show(tag, list, tab); } }, this.app.art.picture(`item/${first.id}/base`, 40, [first.set]));
       tabs.append(tab);
     }
     this.drawerEl.replaceChildren(tabs, grid.el);

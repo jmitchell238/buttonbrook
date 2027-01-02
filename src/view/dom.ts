@@ -24,6 +24,8 @@ export const ICONS: Record<string, string> = {
   dusk: `<path d="M22 66a28 28 0 0 1 56 0z" fill="#e58b45"/><path d="M12 66h76M24 80h52M50 20v10M20 34l8 8M80 34l-8 8" ${stroke}/>`,
   night: `<path d="M62 16a36 36 0 1 0 22 56a30 30 0 0 1-22-56z" fill="#48578c"/><circle cx="74" cy="30" r="5" fill="#e8ae4a"/><circle cx="56" cy="44" r="3" fill="#e8ae4a"/>`,
   hand: `<path d="M34 86q-20-22-18-32q6-6 14 6V26q6-8 12 0v-6q6-8 12 0v6q6-8 12 0v10q8-6 12 2v26q0 14-12 22z" fill="#f0c7a0" stroke="#5b3a52" stroke-width="5" stroke-linejoin="round"/>`,
+  music_on: `<ellipse cx="32" cy="72" rx="13" ry="10" fill="#c8506b"/><ellipse cx="70" cy="64" rx="13" ry="10" fill="#c8506b"/><path d="M43 72V30l40-9v43" ${stroke}/>`,
+  music_off: `<ellipse cx="32" cy="72" rx="13" ry="10" fill="#b9b3b8"/><ellipse cx="70" cy="64" rx="13" ry="10" fill="#b9b3b8"/><path d="M43 72V30l40-9v43" ${stroke}/><path d="M16 18l68 66" ${stroke}/>`,
   sound_on: `<path d="M18 40h16l20-18v56L34 60H18z" fill="#c8506b"/><path d="M66 36q12 14 0 28M76 26q22 24 0 48" ${stroke}/>`,
   sound_off: `<path d="M18 40h16l20-18v56L34 60H18z" fill="#b9b3b8"/><path d="M66 38l22 24M88 38L66 62" ${stroke}/>`,
   store: `<rect x="20" y="40" width="60" height="42" rx="6" fill="#c8506b"/><rect x="14" y="30" width="72" height="16" rx="5" fill="#d56b82"/><path d="M50 30v52" stroke="#e8ae4a" stroke-width="10"/><path d="M50 30q-26-24-20-2zM50 30q26-24 20-2z" fill="#e8ae4a"/>`,

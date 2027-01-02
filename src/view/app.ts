@@ -67,6 +67,7 @@ export class App {
       void this.save();
     });
     phaser.canvas.addEventListener('webglcontextrestored', () => setTimeout(() => this.restart(), 50));
+    this.audio.jukebox.listen();
     phaser.events.on(Phaser.Core.Events.POST_STEP, (_t: number, delta: number) => this.frame(delta));
   }
 
